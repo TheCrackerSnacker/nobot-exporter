@@ -1,0 +1,9 @@
+NOTES:
+
+The model was exported from "https://cad.onshape.com/documents/e91e36c63cca54bfbdc0405b/w/75d71b4a23595941e0bd4c86/e/d906dc673fe307f1dceaff19"
+
+It contains many of the things that we will want to support: gear relations, rack and pinion relations, linear and revolute mates, different document colors, materials, subassemblies and parts from other documents.
+
+The assembly.json was exported from "/assemblies/d/d906dc673fe307f1dceaff19/w/75d71b4a23595941e0bd4c86/e/d906dc673fe307f1dceaff19/", with "includeMateFeatures" set to true. Suppressed instances should also not be exported.
+
+metadata.json was exported from "metadata/.../assembly-debug". This model has no top level configuration options, and so configuration was not set for this export.
