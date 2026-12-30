@@ -5,6 +5,7 @@ from __future__ import annotations
 import math
 import re
 import shutil
+import struct
 import zipfile
 from collections import defaultdict
 from pathlib import Path
@@ -14,7 +15,7 @@ from xml.etree import ElementTree as ET
 import numpy as np
 
 from .mathhelpers import inverse_rigid_transform, quaternion_from_matrix
-from .onshape import Asset, ExportError, ExportModel, Mate, MateType
+from .onshape import Asset, ExportError, ExportModel, Mate, MateType, Occurrence
 
 
 def _fmt(values: tuple[float, ...] | list[float] | np.ndarray) -> str:
@@ -48,6 +49,7 @@ def write_mjcf(
     model_data: ExportModel,
     output_xml: Path,
     mesh_scale: float = 1.0,
+    root_bodies_static: bool = False,
 ) -> dict[str, Any]:
     """Write MJCF and copy its mesh assets from the source geometry ZIP."""
     if not math.isfinite(mesh_scale) or mesh_scale <= 0:
@@ -119,6 +121,8 @@ def write_mjcf(
                 "quat": _fmt(quaternion_from_matrix(local_transform)),
             },
         )
+        if parent_transform is None and not root_bodies_static:
+            ET.SubElement(body, "freejoint")
         mate = model_data.mate_for_child.get(key)
         if mate is not None and mate.mate_type is not MateType.FASTENED:
             joint_attributes = _joint_attributes(mate, key)
@@ -127,7 +131,7 @@ def write_mjcf(
             else:
                 model_data.warnings.append(
                     f"Mate '{mate.name}' was exported as a fixed attachment because "
-                    "the part has no usable mass or connector data."
+                    "the mate has no usable connector data."
                 )
         asset = occurrence.asset
         if asset is not None:
@@ -137,17 +141,18 @@ def write_mjcf(
                 "mesh": asset.mesh_name,
                 "contype": "0",
                 "conaffinity": "0",
-                "mass": f"{asset.mass:.12g}" if asset.mass is not None else "0",
+                "mass": f"{asset.mass:.12g}",
                 "density": "0",
             }
             if asset.material_name:
                 attributes["material"] = asset.material_name
             ET.SubElement(body, "geom", attributes)
-            if asset.mass is not None and asset.mesh_name not in inertia_warnings:
+            if asset.mesh_name not in inertia_warnings:
                 inertia_warnings.add(asset.mesh_name)
+                mass_source = "fallback" if asset.mass_is_fallback else "source"
                 model_data.warnings.append(
                     f"Inertia for part '{asset.name}' uses MuJoCo's "
-                    "uniform mesh density assumption with the source mass."
+                    f"uniform mesh density assumption with the {mass_source} mass."
                 )
         for child_key in children.get(key, []):
             add_body(body, child_key, global_transform)
@@ -167,14 +172,183 @@ def write_mjcf(
             with archive.open(asset.archive_member) as source, destination.open("wb") as target:
                 shutil.copyfileobj(source, target)
     ET.ElementTree(model).write(output_xml, encoding="utf-8", xml_declaration=True)
+    scene_path = write_scene(model_data, output_xml, mesh_scale)
 
     return {
         "model": output_xml.name,
+        "scene": scene_path.name,
         "occurrences_exported": len(occurrences),
         "unique_meshes": len(used_assets),
         "joints_exported": sum(1 for element in model.iter("joint")),
         "warnings": model_data.warnings,
     }
+
+
+def _stl_vertices(data: bytes, mesh_name: str) -> np.ndarray:
+    if len(data) >= 84:
+        triangle_count = struct.unpack_from("<I", data, 80)[0]
+        if triangle_count and len(data) >= 84 + 50 * triangle_count:
+            triangle_dtype = np.dtype(
+                [
+                    ("normal", "<f4", 3),
+                    ("vertices", "<f4", (3, 3)),
+                    ("attribute", "<u2"),
+                ]
+            )
+            triangles = np.frombuffer(
+                data,
+                dtype=triangle_dtype,
+                count=triangle_count,
+                offset=84,
+            )
+            return triangles["vertices"].reshape(-1, 3).astype(np.float64)
+    try:
+        text = data.decode("utf-8")
+    except UnicodeDecodeError as exc:
+        raise ExportError(f"Mesh '{mesh_name}' is not a readable STL file.") from exc
+    vertices: list[list[float]] = []
+    for line in text.splitlines():
+        fields = line.split()
+        if len(fields) == 4 and fields[0] == "vertex":
+            try:
+                vertices.append([float(value) for value in fields[1:]])
+            except ValueError as exc:
+                raise ExportError(
+                    f"Mesh '{mesh_name}' contains an invalid STL vertex."
+                ) from exc
+    if not vertices:
+        raise ExportError(f"Mesh '{mesh_name}' contains no readable STL vertices.")
+    return np.asarray(vertices, dtype=np.float64)
+
+
+def _lowest_robot_z(model_data: ExportModel, mesh_scale: float) -> float:
+    occurrences_by_member: dict[str, list[Occurrence]] = defaultdict(list)
+    for occurrence in model_data.occurrences:
+        if occurrence.asset is not None and occurrence.asset.archive_member is not None:
+            occurrences_by_member[occurrence.asset.archive_member].append(occurrence)
+
+    lowest_z: float | None = None
+    with zipfile.ZipFile(model_data.geometry_zip) as archive:
+        for member, occurrences in occurrences_by_member.items():
+            mesh_name = str(occurrences[0].asset.mesh_name)
+            vertices = _stl_vertices(archive.read(member), mesh_name)
+            for occurrence in occurrences:
+                coefficients = occurrence.transform[2, :3] * mesh_scale
+                world_z = (
+                    float(np.min(vertices @ coefficients)) + occurrence.transform[2, 3]
+                )
+                lowest_z = world_z if lowest_z is None else min(lowest_z, world_z)
+    return 0.0 if lowest_z is None else lowest_z
+
+
+def write_scene(
+    model_data: ExportModel,
+    model_xml: Path,
+    mesh_scale: float = 1.0,
+) -> Path:
+    """Write a scene that includes the robot model and adds a supporting floor."""
+    scene_name = (
+        "scene.xml" if model_xml.name.lower() != "scene.xml" else "onshape_scene.xml"
+    )
+    scene_path = model_xml.with_name(scene_name)
+    floor_z = _lowest_robot_z(model_data, mesh_scale)
+
+    scene = ET.Element("mujoco", {"model": "onshape_scene"})
+    ET.SubElement(scene, "include", {"file": model_xml.name})
+    ET.SubElement(
+        scene,
+        "statistic",
+        {"center": _fmt((0.0, 0.0, floor_z + 0.1)), "extent": "0.3"},
+    )
+    visual = ET.SubElement(scene, "visual")
+    ET.SubElement(
+        visual,
+        "headlight",
+        {
+            "diffuse": "0.6 0.6 0.6",
+            "ambient": "0.3 0.3 0.3",
+            "specular": "0.1 0.1 0.1",
+        },
+    )
+    ET.SubElement(visual, "rgba", {"haze": "0.15 0.25 0.35 1"})
+    ET.SubElement(
+        visual,
+        "global",
+        {"azimuth": "-130", "elevation": "-20", "offwidth": "1280", "offheight": "720"},
+    )
+    asset = ET.SubElement(scene, "asset")
+    ET.SubElement(
+        asset,
+        "texture",
+        {
+            "type": "skybox",
+            "builtin": "gradient",
+            "rgb1": "0.3 0.5 0.7",
+            "rgb2": "0 0 0",
+            "width": "512",
+            "height": "3072",
+        },
+    )
+    ET.SubElement(
+        asset,
+        "texture",
+        {
+            "type": "2d",
+            "name": "scene_groundplane",
+            "builtin": "checker",
+            "mark": "edge",
+            "rgb1": "0.2 0.3 0.4",
+            "rgb2": "0.1 0.2 0.3",
+            "markrgb": "0.8 0.8 0.8",
+            "width": "300",
+            "height": "300",
+        },
+    )
+    ET.SubElement(
+        asset,
+        "material",
+        {
+            "name": "scene_groundplane",
+            "texture": "scene_groundplane",
+            "texuniform": "true",
+            "texrepeat": "5 5",
+            "reflectance": "0.2",
+        },
+    )
+    worldbody = ET.SubElement(scene, "worldbody")
+    ET.SubElement(
+        worldbody,
+        "light",
+        {
+            "name": "scene_light",
+            "pos": "0 0 1.5",
+            "dir": "0 0 -1",
+            "directional": "true",
+        },
+    )
+    ET.SubElement(
+        worldbody,
+        "geom",
+        {
+            "name": "floor",
+            "type": "plane",
+            "size": "1.5 1.5 0.05",
+            "pos": _fmt((0.0, 0.0, floor_z)),
+            "material": "scene_groundplane",
+        },
+    )
+    contact = ET.SubElement(scene, "contact")
+    for occurrence in sorted(model_data.occurrences, key=lambda item: item.key):
+        if occurrence.asset is not None:
+            ET.SubElement(
+                contact,
+                "pair",
+                {"geom1": "floor", "geom2": "geom_" + occurrence.key},
+            )
+
+    ET.indent(scene, space="  ")
+    ET.ElementTree(scene).write(scene_path, encoding="utf-8", xml_declaration=True)
+    return scene_path
 
 
 def validate_xml(xml_path: Path) -> None:

@@ -9,11 +9,11 @@ description = "Offline MVP exporter for Onshape assembly data and STL geometry"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
-    "mujoco>=3.17.0",
     "numpy>=1.23",
 ]
 
 [project.optional-dependencies]
+# Verification only: compiles generated MJCF with MuJoCo when installed.
 simulation = ["mujoco>=3.2"]
 
 [dependency-groups]

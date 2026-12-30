@@ -19,7 +19,13 @@ def _parser() -> argparse.ArgumentParser:
     export_parser = subparsers.add_parser("export", help="Export local assembly data to MJCF.")
     export_parser.add_argument("--assembly", type=Path, default=Path("export/assembly.json"))
     export_parser.add_argument("--metadata", type=Path, default=Path("export/metadata.json"))
-    export_parser.add_argument("--geometry", type=Path, default=Path("export/Robot(24).zip"))
+    export_parser.add_argument("--geometry", type=Path, default=Path("export/Robot.zip"))
+    export_parser.add_argument(
+        "--config",
+        type=Path,
+        default=Path("export/export_config.json"),
+        help="Export configuration JSON. Must define export_hidden and may define root_bodies_static.",
+    )
     export_parser.add_argument("--output", type=Path, default=Path("build/Robot.xml"))
     export_parser.add_argument(
         "--mesh-scale",
@@ -42,8 +48,10 @@ def main(argv: list[str] | None = None) -> int:
                 args.geometry,
                 args.output,
                 args.mesh_scale,
+                config_path=args.config,
             )
             validate_xml(args.output)
+            validate_xml(args.output.with_name(report["scene"]))
             print(json.dumps(report, indent=2))
             print(f"\nWrote {args.output}")
             return 0

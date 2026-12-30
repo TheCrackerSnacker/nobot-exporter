@@ -21,6 +21,9 @@ MATERIAL_PROPERTY = "57f3fb8efa3416c06701d615"
 COLOR_PROPERTY = "57f3fb8efa3416c06701d60c"
 MASS_PROPERTY = "57f3fb8efa3416c06701d626"
 
+FALLBACK_MASS_KG = 0.0001
+STANDARD_CONTENT_RGBA = (137.0 / 255.0, 137.0 / 255.0, 137.0 / 255.0, 1.0)
+
 class ExportError(Exception):
     """Raised when the input cannot produce a valid export."""
 
@@ -38,6 +41,8 @@ class Identity:
     part_id: str
     configuration: str
     microversion: str
+    document_version: str = ""
+    is_standard_content: bool = False
 
     @classmethod
     def from_data(cls, data: dict[str, Any]) -> "Identity":
@@ -47,6 +52,8 @@ class Identity:
             part_id=str(data.get("partId") or ""),
             configuration=str(data.get("fullConfiguration") or data.get("configuration") or "default"),
             microversion=str(data.get("documentMicroversion") or data.get("documentVersion") or ""),
+            document_version=str(data.get("documentVersion") or ""),
+            is_standard_content=bool(data.get("isStandardContent")),
         )
 
     def geometry_group(self) -> tuple[str, str, str]:
@@ -60,7 +67,8 @@ class Asset:
     archive_member: str | None
     mesh_name: str
     material_name: str | None
-    mass: float | None
+    mass: float
+    mass_is_fallback: bool
     rgba: tuple[float, float, float, float] | None
 
 
@@ -78,6 +86,7 @@ class _SourceOccurrence:
     instance: dict[str, Any]
     transform: np.ndarray
     asset: Asset | None
+    hidden: bool = False
 
 
 @dataclass
@@ -252,6 +261,130 @@ def _instance_numbers(assembly: dict[str, Any]) -> dict[Identity, int]:
     return numbers
 
 
+def _metadata_groups(metadata: dict[str, Any]) -> dict[tuple[str, str], list[dict[str, Any]]]:
+    """Index part metadata globally by document/element, deduplicating identical entries."""
+    groups: dict[tuple[str, str], list[dict[str, Any]]] = defaultdict(list)
+    seen: set[str] = set()
+    for entry in _metadata_entries(metadata):
+        info = entry.get("requestInfo", {})
+        group = (
+            str(info.get("documentId") or ""),
+            str(info.get("elementId") or ""),
+            str(info.get("partId") or ""),
+        )
+        if not all(group):
+            continue
+        canonical = json.dumps(entry, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
+        if canonical in seen:
+            continue
+        seen.add(canonical)
+        groups[(group[0], group[1])].append(entry)
+    return groups
+
+
+def _workspace_ids(assembly: dict[str, Any], metadata: dict[str, Any]) -> dict[str, str]:
+    workspaces: dict[str, str] = {}
+    scopes = [assembly.get("rootAssembly", {})] + list(assembly.get("subAssemblies", []))
+    for scope in scopes:
+        document_id = str(scope.get("documentId") or "")
+        href = str(scope.get("metadataHref") or "")
+        match = re.search(r"/w/([^/]+)/", href)
+        if document_id and match:
+            workspaces.setdefault(document_id, match.group(1))
+    request_info = metadata.get("requestInfo", {})
+    if request_info.get("wvmType") == "w" and request_info.get("wvmId"):
+        document_id = str(request_info.get("documentId") or "")
+        if document_id:
+            workspaces.setdefault(document_id, str(request_info.get("wvmId")))
+    return workspaces
+
+
+def _metadata_version(entry: dict[str, Any]) -> tuple[str, str]:
+    info = entry.get("requestInfo", {})
+    return (str(info.get("wvmType") or ""), str(info.get("wvmId") or ""))
+
+
+def _matches_identity_version(
+    entry: dict[str, Any],
+    identity: Identity,
+    workspace_id: str | None,
+) -> bool:
+    wvm_type, wvm_id = _metadata_version(entry)
+    if identity.document_version:
+        return wvm_type == "v" and wvm_id == identity.document_version
+    if wvm_type != "w":
+        return False
+    if workspace_id and wvm_id and wvm_id != workspace_id:
+        return False
+    return True
+
+
+def _is_default_configuration(configuration: str) -> bool:
+    if configuration.strip().lower() == "default":
+        return True
+    arguments = [part.strip() for part in configuration.split(";") if part.strip()]
+    return len(arguments) == 1 and "=" in arguments[0] and (
+        arguments[0].split("=", 1)[1].strip().lower() == "default"
+    )
+
+
+def _configuration_matches(identity_configuration: str, metadata_configuration: str) -> bool:
+    if metadata_configuration == identity_configuration:
+        return True
+    return metadata_configuration == "default" and _is_default_configuration(identity_configuration)
+
+
+def _select_metadata(
+    candidates: list[dict[str, Any]],
+    identity: Identity,
+    workspace_id: str | None,
+) -> tuple[dict[str, Any] | None, dict[str, Any] | None]:
+    """Return entries for properties and mass, respecting version/config merging rules."""
+    if not candidates:
+        return None, None
+
+    matching_part = [
+        entry
+        for entry in candidates
+        if str(entry.get("requestInfo", {}).get("partId") or "") == identity.part_id
+    ]
+    pool = matching_part or candidates
+    same_version = [
+        entry
+        for entry in pool
+        if _matches_identity_version(entry, identity, workspace_id)
+    ]
+    if same_version:
+        exact = [
+            entry
+            for entry in same_version
+            if _configuration_matches(
+                identity.configuration,
+                str(entry.get("requestInfo", {}).get("apiConfig") or ""),
+            )
+        ]
+        if exact:
+            return exact[0], exact[0]
+        # Missing configuration entries may share color/material with another
+        # configuration of the same element and version, but not mass.
+        return same_version[0], None
+
+    # Keep older/exported metadata usable for color and material when there is
+    # exactly one version available, while never borrowing its mass.
+    versions = {_metadata_version(entry) for entry in pool}
+    if len(versions) != 1:
+        return None, None
+    exact = [
+        entry
+        for entry in pool
+        if _configuration_matches(
+            identity.configuration,
+            str(entry.get("requestInfo", {}).get("apiConfig") or ""),
+        )
+    ]
+    return (exact[0] if exact else pool[0]), None
+
+
 def _build_assets(
     assembly: dict[str, Any],
     metadata: dict[str, Any],
@@ -260,49 +393,56 @@ def _build_assets(
 ) -> tuple[dict[Identity, Asset], dict[str, str]]:
     members = _archive_members(geometry_zip)
     assembly_name = _part_name(metadata) or "Robot"
-    metadata_groups: dict[tuple[str, str, str], list[dict[str, Any]]] = defaultdict(list)
-    for entry in _metadata_entries(metadata):
-        info = entry.get("requestInfo", {})
-        identity_group = (
-            str(info.get("documentId") or ""),
-            str(info.get("elementId") or ""),
-            str(info.get("partId") or ""),
-        )
-        if identity_group[0] and identity_group[1] and identity_group[2]:
-            metadata_groups[identity_group].append(entry)
+    metadata_groups = _metadata_groups(metadata)
+    workspace_ids = _workspace_ids(assembly, metadata)
+
+    scopes = [assembly.get("rootAssembly", {})] + list(assembly.get("subAssemblies", []))
+    instance_labels: dict[Identity, str] = {}
+    for scope in scopes:
+        for instance in scope.get("instances", []):
+            if instance.get("type") != "Part" or instance.get("suppressed"):
+                continue
+            identity = Identity.from_data(instance)
+            instance_labels.setdefault(identity, _instance_label(instance))
 
     identities = _identities(assembly)
     instance_numbers = _instance_numbers(assembly)
-    variants_by_group: dict[tuple[str, str, str], list[Identity]] = defaultdict(list)
-    for identity in identities:
-        variants_by_group[identity.geometry_group()].append(identity)
-    variant_indexes = {
-        identity: index
-        for variants in variants_by_group.values()
-        for index, identity in enumerate(variants)
-    }
     grouped: dict[str, list[Identity]] = defaultdict(list)
-    metadata_for: dict[Identity, dict[str, Any] | None] = {}
+    property_metadata: dict[Identity, dict[str, Any] | None] = {}
+    mass_metadata: dict[Identity, dict[str, Any] | None] = {}
     for identity in identities:
-        candidates = metadata_groups.get(identity.geometry_group(), [])
-        variant_index = variant_indexes[identity]
-        entry = candidates[min(variant_index, len(candidates) - 1)] if candidates else None
-        metadata_for[identity] = entry
-        name = _part_name(entry)
+        candidates = metadata_groups.get((identity.document_id, identity.element_id), [])
+        property_entry, mass_entry = _select_metadata(
+            candidates,
+            identity,
+            workspace_ids.get(identity.document_id),
+        )
+        property_metadata[identity] = property_entry
+        mass_metadata[identity] = mass_entry
+        name = _part_name(property_entry)
         if not name:
-            matching_instances = [
-                instance
-                for scope in [assembly.get("rootAssembly", {})] + list(assembly.get("subAssemblies", []))
-                for instance in scope.get("instances", [])
-                if Identity.from_data(instance) == identity
-            ]
-            name = _instance_label(matching_instances[0]) if matching_instances else identity.element_id
+            name = instance_labels.get(identity) or identity.element_id
             warnings.append(f"Part name for '{identity.element_id}' came from the assembly instance.")
+        if property_entry is None and not identity.is_standard_content:
+            warnings.append(
+                f"No usable metadata was found for part '{name}' "
+                f"({identity.document_id}/{identity.element_id}/{identity.configuration})."
+            )
         grouped[name].append(identity)
 
     assets: dict[Identity, Asset] = {}
     for name, group in grouped.items():
-        group.sort(key=lambda identity: instance_numbers.get(identity, math.inf))
+        group.sort(
+            key=lambda identity: (
+                instance_numbers.get(identity, math.inf),
+                identity.document_id,
+                identity.element_id,
+                identity.part_id,
+                identity.configuration,
+                identity.document_version,
+                identity.microversion,
+            )
+        )
         # Onshape adds a numbered suffix when distinct geometry has the same name.
         for index, identity in enumerate(group):
             suffix = f" ({index})" if index else ""
@@ -324,31 +464,40 @@ def _build_assets(
                     (
                         identity.document_id,
                         identity.microversion,
+                        identity.document_version,
                         identity.element_id,
                         identity.configuration,
                         identity.part_id,
                     )
                 ).encode("utf-8")
             ).hexdigest()[:12]
-            entry = metadata_for.get(identity)
-            rgba = _rgba(entry)
+            property_entry = property_metadata.get(identity)
+            rgba = _rgba(property_entry)
+            if rgba is None and identity.is_standard_content:
+                rgba = STANDARD_CONTENT_RGBA
             material_name = None
             if rgba is not None:
                 material_name = "mat_" + hashlib.sha256(_fmt(rgba).encode("ascii")).hexdigest()[:10]
+            mass = _mass(mass_metadata.get(identity))
+            mass_is_fallback = mass is None
+            if mass_is_fallback:
+                mass = FALLBACK_MASS_KG
+                if archive_member is not None:
+                    warnings.append(
+                        f"Part '{name}' ({identity.document_id}/{identity.element_id}/"
+                        f"{identity.part_id}) has no usable source mass; using fallback "
+                        f"mass {FALLBACK_MASS_KG:g} kg."
+                    )
             assets[identity] = Asset(
                 identity=identity,
                 name=name,
                 archive_member=members.get(archive_member) if archive_member else None,
                 mesh_name=f"mesh_{stable_id}",
                 material_name=material_name,
-                mass=_mass(entry),
+                mass=mass,
+                mass_is_fallback=mass_is_fallback,
                 rgba=rgba,
             )
-            if archive_member is not None and assets[identity].mass is None:
-                warnings.append(
-                    f"No usable source mass was found for '{name}' "
-                    f"({identity.document_id}/{identity.element_id})."
-                )
 
     return assets, members
 
@@ -364,6 +513,11 @@ def _occurrences(
     for scope in scopes:
         for instance in scope.get("instances", []):
             instances.setdefault(str(instance.get("id") or ""), instance)
+    occurrence_entries: dict[tuple[str, ...], dict[str, Any]] = {}
+    for occurrence in root.get("occurrences", []):
+        path = tuple(str(value) for value in occurrence.get("path", []))
+        if path:
+            occurrence_entries.setdefault(path, occurrence)
 
     output: list[_SourceOccurrence] = []
     for index, occurrence in enumerate(root.get("occurrences", []), start=1):
@@ -371,6 +525,10 @@ def _occurrences(
         if not path:
             warnings.append(f"Occurrence {index} has no path and was skipped.")
             continue
+        hidden = bool(occurrence.get("hidden")) or any(
+            bool(occurrence_entries.get(path[:prefix_length], {}).get("hidden"))
+            for prefix_length in range(1, len(path) + 1)
+        )
         instance = instances.get(path[-1])
         if instance is None:
             warnings.append(f"Occurrence path {'/'.join(path)} has no matching instance and was skipped.")
@@ -388,23 +546,9 @@ def _occurrences(
                 instance=instance,
                 transform=_matrix(occurrence.get("transform")),
                 asset=asset,
+                hidden=hidden,
             )
         )
-    return output
-
-
-def _scope_prefixes(assembly: dict[str, Any]) -> dict[int, set[str]]:
-    root_instances = assembly.get("rootAssembly", {}).get("instances", [])
-    output: dict[int, set[str]] = {0: set()}
-    for scope_index, scope in enumerate(assembly.get("subAssemblies", []), start=1):
-        candidates = {
-            str(instance.get("id"))
-            for instance in root_instances
-            if instance.get("type") == "Assembly"
-            and instance.get("documentId") == scope.get("documentId")
-            and instance.get("elementId") == scope.get("elementId")
-        }
-        output[scope_index] = candidates
     return output
 
 
@@ -450,13 +594,45 @@ def _joint_from_data(
     )
 
 
+def _mate_occurrence_candidates(
+    occurrence: _SourceOccurrence,
+    ids: list[Any],
+    scope_index: int,
+    scope: dict[str, Any],
+    instances_by_id: dict[str, dict[str, Any]],
+) -> bool:
+    id_path = tuple(str(value) for value in ids)
+    if not id_path or occurrence.path[-1] != id_path[-1]:
+        return False
+    if scope_index == 0:
+        return occurrence.path == id_path
+    if occurrence.path[-len(id_path):] != id_path:
+        return False
+    scope_document = str(scope.get("documentId") or "")
+    scope_element = str(scope.get("elementId") or "")
+    for segment in occurrence.path[:-len(id_path)]:
+        instance = instances_by_id.get(segment)
+        if (
+            instance
+            and instance.get("type") == "Assembly"
+            and str(instance.get("documentId") or "") == scope_document
+            and str(instance.get("elementId") or "") == scope_element
+        ):
+            return True
+    return False
+
+
 def _mates(
     assembly: dict[str, Any],
     occurrences: list[_SourceOccurrence],
     warnings: list[str],
+    export_hidden: bool,
 ) -> list[Mate]:
     scopes = [assembly.get("rootAssembly", {})] + list(assembly.get("subAssemblies", []))
-    prefixes = _scope_prefixes(assembly)
+    instances_by_id: dict[str, dict[str, Any]] = {}
+    for scope in scopes:
+        for instance in scope.get("instances", []):
+            instances_by_id.setdefault(str(instance.get("id") or ""), instance)
     by_path_id: dict[str, list[_SourceOccurrence]] = defaultdict(list)
     for occurrence in occurrences:
         by_path_id[occurrence.path[-1]].append(occurrence)
@@ -466,10 +642,21 @@ def _mates(
         for feature in scope.get("features", []):
             if feature.get("suppressed"):
                 continue
-            if feature.get("featureType") != "mate":
-                if feature.get("featureType"):
+            feature_type = feature.get("featureType")
+            if feature_type != "mate":
+                if feature_type == "mateRelation":
+                    data = feature.get("featureData", {}) or {}
+                    relation_name = str(
+                        data.get("name") or feature.get("name") or feature.get("id") or "relation"
+                    )
+                    relation_type = str(data.get("relationType") or "unknown")
                     warnings.append(
-                        f"Unsupported assembly feature '{feature.get('featureType')}' "
+                        f"Unsupported mate relation '{relation_name}' of type "
+                        f"'{relation_type}' was not converted."
+                    )
+                elif feature_type:
+                    warnings.append(
+                        f"Unsupported assembly feature '{feature_type}' "
                         f"'{feature.get('name', feature.get('id', 'unknown'))}' was not converted."
                     )
                 continue
@@ -493,21 +680,27 @@ def _mates(
                 if not ids:
                     valid = False
                     break
-                candidates = by_path_id.get(str(ids[-1]), [])
-                if scope_index == 0:
-                    candidates = [candidate for candidate in candidates if len(candidate.path) == 1]
-                else:
-                    candidates = [
-                        candidate
-                        for candidate in candidates
-                        if candidate.path[0] in prefixes.get(scope_index, set())
-                    ]
+                candidates = [
+                    candidate
+                    for candidate in by_path_id.get(str(ids[-1]), [])
+                    if _mate_occurrence_candidates(
+                        candidate,
+                        ids,
+                        scope_index,
+                        scope,
+                        instances_by_id,
+                    )
+                ]
                 if not candidates:
                     valid = False
                     break
                 entity_occurrences.append(candidates[0])
             if not valid or entity_occurrences[0].key == entity_occurrences[1].key:
                 warnings.append(f"Mate '{name}' could not be mapped to two exported parts.")
+                continue
+            if not export_hidden and (
+                entity_occurrences[0].hidden or entity_occurrences[1].hidden
+            ):
                 continue
 
             child_entity = entities[0]
@@ -571,6 +764,7 @@ def parse_model(
     assembly_path: Path,
     metadata_path: Path,
     geometry_zip: Path,
+    export_hidden: bool = True,
 ) -> ExportModel:
     """Convert Onshape JSON and geometry references to the intermediate model."""
     assembly = load_json(assembly_path)
@@ -590,10 +784,17 @@ def parse_model(
     warnings: list[str] = []
     assets, _members = _build_assets(assembly, metadata, geometry_zip, warnings)
 
-    occurrences = _occurrences(assembly, assets, warnings)
-    if not occurrences:
+    all_occurrences = _occurrences(assembly, assets, warnings)
+    if not all_occurrences:
         raise ExportError("No assembly occurrences matched an STL file in the geometry ZIP.")
-    mates = _mates(assembly, occurrences, warnings)
+    mates = _mates(assembly, all_occurrences, warnings, export_hidden)
+    occurrences = [
+        occurrence
+        for occurrence in all_occurrences
+        if export_hidden or not occurrence.hidden
+    ]
+    if not occurrences:
+        raise ExportError("No assembly occurrences remain after hidden filtering.")
     parent_of, mate_for_child, _roots = _build_tree(occurrences, mates, warnings)
     return ExportModel(
         occurrences=[

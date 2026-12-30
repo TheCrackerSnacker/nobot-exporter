@@ -489,8 +489,6 @@ name = "onshape-mujoco-exporter"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
-    { name = "mujoco", version = "3.17.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
-    { name = "mujoco", version = "4.2.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
     { name = "numpy", version = "2.2.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
     { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version == '3.11.*'" },
     { name = "numpy", version = "2.5.5", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
@@ -509,7 +507,6 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "mujoco", specifier = ">=3.17.0" },
     { name = "mujoco", marker = "extra == 'simulation'", specifier = ">=3.2" },
     { name = "numpy", specifier = ">=1.23" },
 ]

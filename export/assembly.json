@@ -2,7 +2,9 @@
   "rootAssembly": {
     "occurrences": [
       {
+        "fixed": false,
         "mateStatuses": null,
+        "hidden": false,
         "transform": [
           0.9999999995491203,
           0.00003002927327406965,
@@ -21,14 +23,14 @@
           0,
           1
         ],
-        "fixed": false,
-        "hidden": false,
         "path": [
           "M3fj44sc2WKyiZGWx"
         ]
       },
       {
+        "fixed": false,
         "mateStatuses": null,
+        "hidden": false,
         "transform": [
           -1.1561308610743835e-11,
           0.9999999995491213,
@@ -47,14 +49,14 @@
           0,
           1
         ],
-        "fixed": false,
-        "hidden": false,
         "path": [
           "M80yCYKv57Uj/UgCd"
         ]
       },
       {
+        "fixed": false,
         "mateStatuses": null,
+        "hidden": false,
         "transform": [
           -0.00003002927327356435,
           1.1560865355738188e-11,
@@ -73,14 +75,14 @@
           0,
           1
         ],
-        "fixed": false,
-        "hidden": false,
         "path": [
           "M8NYj2JUwbJEb7+J/"
         ]
       },
       {
+        "fixed": false,
         "mateStatuses": null,
+        "hidden": true,
         "transform": [
           1.1561186244940343e-11,
           0.000030029273263479316,
@@ -99,14 +101,14 @@
           0,
           1
         ],
-        "fixed": false,
-        "hidden": true,
         "path": [
           "MI2PFMW1lLxlbqc7/"
         ]
       },
       {
+        "fixed": false,
         "mateStatuses": null,
+        "hidden": true,
         "transform": [
           1,
           0,
@@ -125,14 +127,14 @@
           0,
           1
         ],
-        "fixed": false,
-        "hidden": true,
         "path": [
           "ML1z0ZC5UA+6c8PYe"
         ]
       },
       {
+        "fixed": false,
         "mateStatuses": null,
+        "hidden": false,
         "transform": [
           0.9999999995491214,
           -0.000030029273273650023,
@@ -151,14 +153,14 @@
           0,
           1
         ],
-        "fixed": false,
-        "hidden": false,
         "path": [
           "MMXRx+tEagHcYDhih"
         ]
       },
       {
+        "fixed": false,
         "mateStatuses": null,
+        "hidden": false,
         "transform": [
           0.9999999995491203,
           0.00003002927327406965,
@@ -177,14 +179,14 @@
           0,
           1
         ],
-        "fixed": false,
-        "hidden": false,
         "path": [
           "MO7iIUv9R/HGbbZpf"
         ]
       },
       {
+        "fixed": false,
         "mateStatuses": null,
+        "hidden": false,
         "transform": [
           -0.00003002927327367799,
           1.1562581722406104e-11,
@@ -203,14 +205,14 @@
           0,
           1
         ],
-        "fixed": false,
-        "hidden": false,
         "path": [
           "MYUDwfnbFPaX1snaK"
         ]
       },
       {
+        "fixed": false,
         "mateStatuses": null,
+        "hidden": false,
         "transform": [
           -1.1561470116554925e-11,
           -0.999999999549118,
@@ -229,14 +231,14 @@
           0,
           1
         ],
-        "fixed": false,
-        "hidden": false,
         "path": [
           "MZRttunJLnIpiSJ/p"
         ]
       },
       {
+        "fixed": true,
         "mateStatuses": null,
+        "hidden": false,
         "transform": [
           -0.00003002927327365001,
           -0.999999999549121,
@@ -255,14 +257,14 @@
           0,
           1
         ],
-        "fixed": true,
-        "hidden": false,
         "path": [
           "MbwuCrWPZcDAfTcYe"
         ]
       },
       {
+        "fixed": false,
         "mateStatuses": null,
+        "hidden": true,
         "transform": [
           0.9921184278028746,
           0.1253037318436786,
@@ -281,14 +283,14 @@
           0,
           1
         ],
-        "fixed": false,
-        "hidden": true,
         "path": [
           "MfxJT78GnGjgzG/wa"
         ]
       },
       {
+        "fixed": false,
         "mateStatuses": null,
+        "hidden": false,
         "transform": [
           -0.000030029273273514914,
           1.1560408336991948e-11,
@@ -307,40 +309,40 @@
           0,
           1
         ],
-        "fixed": false,
-        "hidden": false,
         "path": [
           "Mg2ButwydoeNFgg4b"
         ]
       },
       {
+        "fixed": false,
         "mateStatuses": null,
+        "hidden": false,
         "transform": [
-          0.9921184278028746,
-          0.1253037318436786,
-          0,
-          -0.09306761493813853,
-          -0.1253037318436786,
-          0.9921184278028746,
-          0,
-          -0.12012656350905916,
-          0,
-          0,
+          0.9921184251037489,
+          0.12530375321456838,
+          -1.4375128028220409e-8,
+          -0.08417512172651823,
+          -0.1253037532145684,
+          0.992118425103749,
+          2.5435631032537356e-11,
+          -0.11389014560785025,
+          1.4265016572980351e-8,
+          1.7760222328704466e-9,
           1,
-          -0.0209526894117179,
+          -0.01929917882680136,
           0,
           0,
           0,
           1
         ],
-        "fixed": false,
-        "hidden": false,
         "path": [
           "MmTWg+aU56KLcJfc5"
         ]
       },
       {
+        "fixed": false,
         "mateStatuses": null,
+        "hidden": false,
         "transform": [
           1,
           0,
@@ -359,14 +361,14 @@
           0,
           1
         ],
-        "fixed": false,
-        "hidden": false,
         "path": [
           "Mt4I2Pbmnsp95f2p6"
         ]
       },
       {
+        "fixed": false,
         "mateStatuses": null,
+        "hidden": true,
         "transform": [
           1,
           0,
@@ -385,14 +387,14 @@
           0,
           1
         ],
-        "fixed": false,
-        "hidden": true,
         "path": [
           "MtZP+l9e9J/5SgwN6"
         ]
       },
       {
+        "fixed": false,
         "mateStatuses": null,
+        "hidden": true,
         "transform": [
           -0.000030029273273897,
           -1.1560888994042496e-11,
@@ -411,14 +413,14 @@
           0,
           1
         ],
-        "fixed": false,
-        "hidden": true,
         "path": [
           "MwHBZt4Cd0y1QTJE8"
         ]
       },
       {
+        "fixed": false,
         "mateStatuses": null,
+        "hidden": false,
         "transform": [
           0.000030029273273057774,
           -1.1561338254929247e-11,
@@ -437,2385 +439,2383 @@
           0,
           1
         ],
-        "fixed": false,
-        "hidden": false,
         "path": [
           "MzHkXsFGV4P2qUREu"
         ]
       },
       {
+        "fixed": false,
         "mateStatuses": null,
+        "hidden": false,
         "transform": [
-          0.9921184278028746,
-          0.1253037318436786,
-          -6.228818961972596e-17,
-          -0.08181215030763465,
-          -0.1253037318436786,
-          0.9921184278028746,
-          7.866946516075721e-18,
-          -0.10874722817792822,
-          6.278301851288874e-17,
-          0,
+          0.9921184251037489,
+          0.12530375321456838,
+          -1.4375128090508598e-8,
+          -0.07291965721602416,
+          -0.1253037532145684,
+          0.992118425103749,
+          2.5435638899480787e-11,
+          -0.10251081051852341,
+          1.426501663576337e-8,
+          1.7760222328704466e-9,
           1,
-          0.004447310588282103,
+          0.006100821334707952,
           0,
           0,
           0,
           1
         ],
-        "fixed": false,
-        "hidden": false,
         "path": [
           "MfxJT78GnGjgzG/wa",
           "MCyP+zcQ56zYafCrP"
         ]
       },
       {
+        "fixed": false,
         "mateStatuses": null,
+        "hidden": false,
         "transform": [
-          -0.17256496230389878,
-          0.12530373184367857,
-          0.9769955519709922,
-          -0.10927681566606874,
-          0.0217948111396622,
-          0.9921184278028744,
-          -0.12339372521055925,
-          -0.10527846379778169,
-          -0.9847569852468386,
-          -1.1102230246251565e-16,
-          -0.17393585026543432,
-          0.025836060304078895,
+          -0.17256494767841635,
+          0.12530375321456835,
+          0.9769955518133594,
+          -0.10038432280720479,
+          0.02179481483177817,
+          0.9921184251037488,
+          -0.12339374626011643,
+          -0.09904204554622571,
+          -0.9847569877280363,
+          1.7760221218481421e-9,
+          -0.1739358362178596,
+          0.02748957065560843,
           0,
           0,
           0,
           1
         ],
-        "fixed": false,
-        "hidden": false,
         "path": [
           "MfxJT78GnGjgzG/wa",
           "MN85GxWkWiyU77yCB"
         ]
       },
       {
+        "fixed": false,
         "mateStatuses": null,
+        "hidden": false,
         "transform": [
-          0.6357466027704893,
-          -0.1253037318436786,
-          -0.7616595248874852,
-          -0.035836914813925355,
-          -0.08029426689563625,
-          -0.9921184278028745,
-          0.0961969641810221,
-          -0.12735475331042354,
-          -0.767710288956371,
-          0,
-          -0.640797091309352,
-          0.047716152644609676,
+          0.6357466120768309,
+          -0.12530375321456833,
+          -0.7616595136037986,
+          -0.02694442274512841,
+          -0.08029428060956746,
+          -0.9921184251037486,
+          0.09619698057137496,
+          -0.12111833664025527,
+          -0.7677102798153896,
+          -1.7760222328704466e-9,
+          -0.6407971022607516,
+          0.049369664052408634,
           0,
           0,
           0,
           1
         ],
-        "fixed": false,
-        "hidden": false,
         "path": [
           "MfxJT78GnGjgzG/wa",
           "MQ5HLlycl8p6qSd9i"
         ]
       },
       {
+        "fixed": false,
         "mateStatuses": null,
+        "hidden": false,
         "transform": [
           0.9921184278028746,
           0.1253037318436786,
           -6.228818961972596e-17,
-          0.0008130652380986536,
+          0.009705557500792439,
           -0.1253037318436786,
           0.9921184278028746,
           7.866946516075721e-18,
-          -0.1264399985483154,
+          -0.12020357704754792,
           6.278301851288874e-17,
           0,
           1.0000000000000002,
-          0.03141640888052393,
+          0.03306991706440131,
           0,
           0,
           0,
           1
         ],
-        "fixed": false,
-        "hidden": false,
         "path": [
           "MfxJT78GnGjgzG/wa",
           "Mx4r3ToYIM0U39vA5"
         ]
       },
       {
+        "fixed": false,
         "mateStatuses": null,
+        "hidden": false,
         "transform": [
           0.8660254037844421,
           0.5000000000000022,
           -5.3028761936245494e-17,
-          0.040206128476265354,
+          0.04909861548580837,
           -0.5000000000000022,
           0.8660254037844421,
           3.0616169978683984e-17,
-          -0.05715233422746525,
+          -0.05091591479270181,
           6.123233995736796e-17,
           2.2364546261108774e-31,
           1,
-          -0.006594629958271981,
+          -0.00494112038944711,
           0,
           0,
           0,
           1
         ],
-        "fixed": false,
-        "hidden": false,
         "path": [
           "Mt4I2Pbmnsp95f2p6",
           "MEfWuisNqO111wquD"
         ]
       },
       {
+        "fixed": false,
         "mateStatuses": null,
+        "hidden": false,
         "transform": [
           1,
           0,
           0,
-          0.04020612847626533,
+          0.04909861548580837,
           0,
           1,
           0,
-          -0.05715233422746525,
+          -0.05091591479270181,
           0,
           0,
           1,
-          -0.031994629958271986,
+          -0.030341120389447113,
           0,
           0,
           0,
           1
         ],
-        "fixed": false,
-        "hidden": false,
         "path": [
           "Mt4I2Pbmnsp95f2p6",
           "MeQ3/83XAl7QbiWi4"
         ]
       }
     ],
-    "features": [
-      {
-        "id": "MPgmPPlV/cs7bBnh0",
-        "suppressed": false,
-        "featureType": "mate",
-        "featureData": {
-          "matedEntities": [
-            {
-              "matedCS": {
-                "origin": [
-                  0,
-                  0.006350000000000001,
-                  7.776507174585694e-19
-                ],
-                "zAxis": [
-                  0,
-                  1,
-                  0
-                ],
-                "yAxis": [
-                  0,
-                  0,
-                  -1
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              },
-              "matedOccurrence": [
-                "MYUDwfnbFPaX1snaK"
-              ],
-              "mateConnectorCS": {
-                "origin": [
-                  0,
-                  0.006350000000000001,
-                  7.776507174585694e-19
-                ],
-                "zAxis": [
-                  0,
-                  1,
-                  0
-                ],
-                "yAxis": [
-                  0,
-                  0,
-                  -1
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              }
-            },
-            {
-              "matedCS": {
-                "origin": [
-                  0,
-                  0,
-                  0.029521917924284935
-                ],
-                "zAxis": [
-                  0,
-                  0,
-                  -1
-                ],
-                "yAxis": [
-                  0,
-                  -1,
-                  0
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              },
-              "matedOccurrence": [
-                "MbwuCrWPZcDAfTcYe"
-              ],
-              "mateConnectorCS": {
-                "origin": [
-                  0,
-                  0,
-                  0.029521917924284935
-                ],
-                "zAxis": [
-                  0,
-                  0,
-                  1
-                ],
-                "yAxis": [
-                  0,
-                  1,
-                  0
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              }
-            }
-          ],
-          "mateLimits": {},
-          "mateType": "REVOLUTE",
-          "name": "dof_pinion"
-        }
-      },
-      {
-        "id": "M9PP6n4/4QIKAGL8V",
-        "suppressed": false,
-        "featureType": "mate",
-        "featureData": {
-          "matedEntities": [
-            {
-              "matedCS": {
-                "origin": [
-                  3.938711082154659e-18,
-                  -1.312903694051553e-18,
-                  0.050800000000000005
-                ],
-                "zAxis": [
-                  0,
-                  0,
-                  1
-                ],
-                "yAxis": [
-                  0,
-                  1,
-                  0
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              },
-              "matedOccurrence": [
-                "MzHkXsFGV4P2qUREu"
-              ],
-              "mateConnectorCS": {
-                "origin": [
-                  3.938711082154659e-18,
-                  -1.312903694051553e-18,
-                  0.050800000000000005
-                ],
-                "zAxis": [
-                  0,
-                  0,
-                  1
-                ],
-                "yAxis": [
-                  0,
-                  1,
-                  0
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              }
-            },
-            {
-              "matedCS": {
-                "origin": [
-                  0.019049999999999997,
-                  0.0508,
-                  0.035871917924284936
-                ],
-                "zAxis": [
-                  0,
-                  1,
-                  0
-                ],
-                "yAxis": [
-                  0,
-                  0,
-                  1
-                ],
-                "xAxis": [
-                  -1,
-                  0,
-                  0
-                ]
-              },
-              "matedOccurrence": [
-                "MbwuCrWPZcDAfTcYe"
-              ],
-              "mateConnectorCS": {
-                "origin": [
-                  0.019049999999999997,
-                  0.0508,
-                  0.035871917924284936
-                ],
-                "zAxis": [
-                  0,
-                  -1,
-                  0
-                ],
-                "yAxis": [
-                  0,
-                  0,
-                  1
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              }
-            }
-          ],
-          "mateLimits": {
-            "limitZMin": -0.045720000000000004,
-            "limitZMax": 0
-          },
-          "mateType": "SLIDER",
-          "name": "dof_rack"
-        }
-      },
-      {
-        "id": "M/6GqiETtXlvIFCTj",
-        "suppressed": false,
-        "featureType": "mateRelation",
-        "featureData": {
-          "reverseDirection": false,
-          "relationLength": 0.15957296,
-          "mates": [
-            {
-              "occurrence": [],
-              "featureId": "MPgmPPlV/cs7bBnh0"
-            },
-            {
-              "occurrence": [],
-              "featureId": "M9PP6n4/4QIKAGL8V"
-            }
-          ],
-          "relationType": "RACK_AND_PINION",
-          "name": "Rack and pinion 1"
-        }
-      },
-      {
-        "id": "Mbcl9Gj0PVs9JSoGe",
-        "suppressed": false,
-        "featureType": "mate",
-        "featureData": {
-          "matedEntities": [
-            {
-              "matedCS": {
-                "origin": [
-                  0,
-                  0.006350000000000001,
-                  3.888253587292847e-19
-                ],
-                "zAxis": [
-                  0,
-                  1,
-                  0
-                ],
-                "yAxis": [
-                  0,
-                  0,
-                  -1
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              },
-              "matedOccurrence": [
-                "Mg2ButwydoeNFgg4b"
-              ],
-              "mateConnectorCS": {
-                "origin": [
-                  0,
-                  0.006350000000000001,
-                  3.888253587292847e-19
-                ],
-                "zAxis": [
-                  0,
-                  1,
-                  0
-                ],
-                "yAxis": [
-                  0,
-                  0,
-                  -1
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              }
-            },
-            {
-              "matedCS": {
-                "origin": [
-                  -0.01347038418160373,
-                  0.013470384181603727,
-                  0.029521917924284935
-                ],
-                "zAxis": [
-                  0,
-                  0,
-                  -1
-                ],
-                "yAxis": [
-                  0,
-                  -1,
-                  0
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              },
-              "matedOccurrence": [
-                "MbwuCrWPZcDAfTcYe"
-              ],
-              "mateConnectorCS": {
-                "origin": [
-                  -0.01347038418160373,
-                  0.013470384181603727,
-                  0.029521917924284935
-                ],
-                "zAxis": [
-                  0,
-                  0,
-                  1
-                ],
-                "yAxis": [
-                  0,
-                  1,
-                  0
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              }
-            }
-          ],
-          "mateLimits": {},
-          "mateType": "REVOLUTE",
-          "name": "dof_secondary"
-        }
-      },
-      {
-        "id": "M89nT8pbccjT58b2L",
-        "suppressed": false,
-        "featureType": "mateRelation",
-        "featureData": {
-          "reverseDirection": false,
-          "relationRatio": 2,
-          "mates": [
-            {
-              "occurrence": [],
-              "featureId": "MPgmPPlV/cs7bBnh0"
-            },
-            {
-              "occurrence": [],
-              "featureId": "Mbcl9Gj0PVs9JSoGe"
-            }
-          ],
-          "relationType": "GEAR",
-          "name": "Gear ratio"
-        }
-      },
-      {
-        "id": "MhSEoDwizKtwmHW6t",
-        "suppressed": false,
-        "featureType": "mate",
-        "featureData": {
-          "matedEntities": [
-            {
-              "matedCS": {
-                "origin": [
-                  3.938711082154659e-18,
-                  -1.312903694051553e-18,
-                  0.050800000000000005
-                ],
-                "zAxis": [
-                  0,
-                  0,
-                  1
-                ],
-                "yAxis": [
-                  0,
-                  1,
-                  0
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              },
-              "matedOccurrence": [
-                "M8NYj2JUwbJEb7+J/"
-              ],
-              "mateConnectorCS": {
-                "origin": [
-                  3.938711082154659e-18,
-                  -1.312903694051553e-18,
-                  0.050800000000000005
-                ],
-                "zAxis": [
-                  0,
-                  0,
-                  1
-                ],
-                "yAxis": [
-                  0,
-                  1,
-                  0
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              }
-            },
-            {
-              "matedCS": {
-                "origin": [
-                  0.019049999999999997,
-                  0.050800000000000005,
-                  0.04857191792428494
-                ],
-                "zAxis": [
-                  0,
-                  1,
-                  0
-                ],
-                "yAxis": [
-                  0,
-                  0,
-                  -1
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              },
-              "matedOccurrence": [
-                "MbwuCrWPZcDAfTcYe"
-              ],
-              "mateConnectorCS": {
-                "origin": [
-                  0.019049999999999997,
-                  0.050800000000000005,
-                  0.04857191792428494
-                ],
-                "zAxis": [
-                  0,
-                  -1,
-                  0
-                ],
-                "yAxis": [
-                  0,
-                  0,
-                  1
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              }
-            }
-          ],
-          "mateLimits": {
-            "limitZMin": -0.1524,
-            "limitZMax": 0
-          },
-          "mateType": "SLIDER",
-          "name": "dof_upper_rack"
-        }
-      },
-      {
-        "id": "MDKCEKHRrhQSj7GR1",
-        "suppressed": false,
-        "featureType": "mateRelation",
-        "featureData": {
-          "reverseDirection": true,
-          "relationRatio": 0.5,
-          "mates": [
-            {
-              "occurrence": [],
-              "featureId": "MhSEoDwizKtwmHW6t"
-            },
-            {
-              "occurrence": [],
-              "featureId": "M9PP6n4/4QIKAGL8V"
-            }
-          ],
-          "relationType": "LINEAR",
-          "name": "Linear 1"
-        }
-      },
-      {
-        "id": "McrRI9uLAmT4JJmFo",
-        "suppressed": false,
-        "featureType": "mate",
-        "featureData": {
-          "matedEntities": [
-            {
-              "matedCS": {
-                "origin": [
-                  0,
-                  -0.012700000000000001,
-                  3.888253587292846e-18
-                ],
-                "zAxis": [
-                  0,
-                  -1,
-                  0
-                ],
-                "yAxis": [
-                  0,
-                  0,
-                  1
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              },
-              "matedOccurrence": [
-                "MMXRx+tEagHcYDhih"
-              ],
-              "mateConnectorCS": {
-                "origin": [
-                  0,
-                  -0.012700000000000001,
-                  3.888253587292846e-18
-                ],
-                "zAxis": [
-                  0,
-                  -1,
-                  0
-                ],
-                "yAxis": [
-                  0,
-                  0,
-                  1
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              }
-            },
-            {
-              "matedCS": {
-                "origin": [
-                  0.03916679322719574,
-                  -6.099689332783565e-17,
-                  0
-                ],
-                "zAxis": [
-                  -1,
-                  0,
-                  0
-                ],
-                "yAxis": [
-                  0,
-                  0,
-                  1
-                ],
-                "xAxis": [
-                  0,
-                  -1,
-                  0
-                ]
-              },
-              "matedOccurrence": [
-                "MbwuCrWPZcDAfTcYe"
-              ],
-              "mateConnectorCS": {
-                "origin": [
-                  0.03916679322719574,
-                  -6.099689332783565e-17,
-                  0
-                ],
-                "zAxis": [
-                  1,
-                  0,
-                  0
-                ],
-                "yAxis": [
-                  0,
-                  0,
-                  1
-                ],
-                "xAxis": [
-                  0,
-                  1,
-                  0
-                ]
-              }
-            }
-          ],
-          "mateLimits": {},
-          "mateType": "REVOLUTE",
-          "name": "dof_wheel_left"
-        }
-      },
-      {
-        "id": "MVay9kcUD4yxtdxvJ",
-        "suppressed": false,
-        "featureType": "mate",
-        "featureData": {
-          "matedEntities": [
-            {
-              "matedCS": {
-                "origin": [
-                  0,
-                  -0.012700000000000001,
-                  3.888253587292846e-18
-                ],
-                "zAxis": [
-                  0,
-                  -1,
-                  0
-                ],
-                "yAxis": [
-                  0,
-                  0,
-                  1
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              },
-              "matedOccurrence": [
-                "MO7iIUv9R/HGbbZpf"
-              ],
-              "mateConnectorCS": {
-                "origin": [
-                  0,
-                  -0.012700000000000001,
-                  3.888253587292846e-18
-                ],
-                "zAxis": [
-                  0,
-                  -1,
-                  0
-                ],
-                "yAxis": [
-                  0,
-                  0,
-                  1
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              }
-            },
-            {
-              "matedCS": {
-                "origin": [
-                  -0.03916679322719574,
-                  -5.405799942392842e-17,
-                  5.891656760390095e-19
-                ],
-                "zAxis": [
-                  1,
-                  0,
-                  0
-                ],
-                "yAxis": [
-                  0,
-                  0,
-                  -1
-                ],
-                "xAxis": [
-                  0,
-                  -1,
-                  0
-                ]
-              },
-              "matedOccurrence": [
-                "MbwuCrWPZcDAfTcYe"
-              ],
-              "mateConnectorCS": {
-                "origin": [
-                  -0.03916679322719574,
-                  -5.405799942392842e-17,
-                  5.891656760390095e-19
-                ],
-                "zAxis": [
-                  -1,
-                  0,
-                  0
-                ],
-                "yAxis": [
-                  0,
-                  0,
-                  -1
-                ],
-                "xAxis": [
-                  0,
-                  1,
-                  0
-                ]
-              }
-            }
-          ],
-          "mateLimits": {},
-          "mateType": "REVOLUTE",
-          "name": "dof_wheel_right"
-        }
-      },
-      {
-        "id": "MGKBMShmgesYjYoNQ",
-        "suppressed": false,
-        "featureType": "mate",
-        "featureData": {
-          "matedEntities": [
-            {
-              "matedCS": {
-                "origin": [
-                  0,
-                  0,
-                  0
-                ],
-                "zAxis": [
-                  0,
-                  0,
-                  1
-                ],
-                "yAxis": [
-                  0,
-                  1,
-                  0
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              },
-              "matedOccurrence": [
-                "MwHBZt4Cd0y1QTJE8"
-              ],
-              "mateConnectorCS": {
-                "origin": [
-                  0,
-                  0,
-                  0
-                ],
-                "zAxis": [
-                  0,
-                  0,
-                  1
-                ],
-                "yAxis": [
-                  0,
-                  1,
-                  0
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              }
-            },
-            {
-              "matedCS": {
-                "origin": [
-                  3.5349743812405565e-19,
-                  -0.0762,
-                  1.3256153929652086e-19
-                ],
-                "zAxis": [
-                  0,
-                  -1,
-                  0
-                ],
-                "yAxis": [
-                  0,
-                  0,
-                  1
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              },
-              "matedOccurrence": [
-                "MbwuCrWPZcDAfTcYe"
-              ],
-              "mateConnectorCS": {
-                "origin": [
-                  3.5349743812405565e-19,
-                  -0.0762,
-                  1.3256153929652086e-19
-                ],
-                "zAxis": [
-                  0,
-                  -1,
-                  0
-                ],
-                "yAxis": [
-                  0,
-                  0,
-                  1
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              }
-            }
-          ],
-          "mateLimits": {},
-          "mateType": "FASTENED",
-          "name": "Fastened 1"
-        }
-      },
-      {
-        "id": "M6LkPypyJSgxenq/4",
-        "suppressed": false,
-        "featureType": "mate",
-        "featureData": {
-          "matedEntities": [
-            {
-              "matedCS": {
-                "origin": [
-                  0,
-                  0,
-                  0
-                ],
-                "zAxis": [
-                  0,
-                  0,
-                  1
-                ],
-                "yAxis": [
-                  0,
-                  1,
-                  0
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              },
-              "matedOccurrence": [
-                "MI2PFMW1lLxlbqc7/"
-              ],
-              "mateConnectorCS": {
-                "origin": [
-                  0,
-                  0,
-                  0
-                ],
-                "zAxis": [
-                  0,
-                  0,
-                  1
-                ],
-                "yAxis": [
-                  0,
-                  1,
-                  0
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              }
-            },
-            {
-              "matedCS": {
-                "origin": [
-                  3.5349743812405565e-19,
-                  0.0762,
-                  0
-                ],
-                "zAxis": [
-                  0,
-                  1,
-                  0
-                ],
-                "yAxis": [
-                  -1,
-                  0,
-                  0
-                ],
-                "xAxis": [
-                  0,
-                  0,
-                  -1
-                ]
-              },
-              "matedOccurrence": [
-                "MbwuCrWPZcDAfTcYe"
-              ],
-              "mateConnectorCS": {
-                "origin": [
-                  3.5349743812405565e-19,
-                  0.0762,
-                  0
-                ],
-                "zAxis": [
-                  0,
-                  1,
-                  0
-                ],
-                "yAxis": [
-                  0,
-                  0,
-                  -1
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              }
-            }
-          ],
-          "mateLimits": {},
-          "mateType": "FASTENED",
-          "name": "Fastened 2"
-        }
-      },
-      {
-        "id": "ME6tW7c38t38R31f9",
-        "suppressed": false,
-        "featureType": "mate",
-        "featureData": {
-          "matedEntities": [
-            {
-              "matedCS": {
-                "origin": [
-                  0,
-                  0,
-                  0
-                ],
-                "zAxis": [
-                  0,
-                  0,
-                  1
-                ],
-                "yAxis": [
-                  0,
-                  1,
-                  0
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              },
-              "matedOccurrence": [
-                "M80yCYKv57Uj/UgCd"
-              ],
-              "mateConnectorCS": {
-                "origin": [
-                  0,
-                  0,
-                  0
-                ],
-                "zAxis": [
-                  0,
-                  0,
-                  1
-                ],
-                "yAxis": [
-                  0,
-                  1,
-                  0
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              }
-            },
-            {
-              "matedCS": {
-                "origin": [
-                  0,
-                  0.012700000000000001,
-                  3.888253587292846e-18
-                ],
-                "zAxis": [
-                  0,
-                  1,
-                  0
-                ],
-                "yAxis": [
-                  1,
-                  0,
-                  0
-                ],
-                "xAxis": [
-                  0,
-                  0,
-                  1
-                ]
-              },
-              "matedOccurrence": [
-                "MMXRx+tEagHcYDhih"
-              ],
-              "mateConnectorCS": {
-                "origin": [
-                  0,
-                  0.012700000000000001,
-                  3.888253587292846e-18
-                ],
-                "zAxis": [
-                  0,
-                  1,
-                  0
-                ],
-                "yAxis": [
-                  0,
-                  0,
-                  -1
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              }
-            }
-          ],
-          "mateLimits": {},
-          "mateType": "FASTENED",
-          "name": "Fastened 3"
-        }
-      },
-      {
-        "id": "MPlGT4FEn1ldqLzQK",
-        "suppressed": false,
-        "featureType": "mate",
-        "featureData": {
-          "matedEntities": [
-            {
-              "matedCS": {
-                "origin": [
-                  0,
-                  0,
-                  0
-                ],
-                "zAxis": [
-                  0,
-                  0,
-                  1
-                ],
-                "yAxis": [
-                  0,
-                  1,
-                  0
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              },
-              "matedOccurrence": [
-                "MZRttunJLnIpiSJ/p"
-              ],
-              "mateConnectorCS": {
-                "origin": [
-                  0,
-                  0,
-                  0
-                ],
-                "zAxis": [
-                  0,
-                  0,
-                  1
-                ],
-                "yAxis": [
-                  0,
-                  1,
-                  0
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              }
-            },
-            {
-              "matedCS": {
-                "origin": [
-                  0,
-                  0.012700000000000001,
-                  3.888253587292846e-18
-                ],
-                "zAxis": [
-                  0,
-                  1,
-                  0
-                ],
-                "yAxis": [
-                  -1,
-                  0,
-                  0
-                ],
-                "xAxis": [
-                  0,
-                  0,
-                  -1
-                ]
-              },
-              "matedOccurrence": [
-                "MO7iIUv9R/HGbbZpf"
-              ],
-              "mateConnectorCS": {
-                "origin": [
-                  0,
-                  0.012700000000000001,
-                  3.888253587292846e-18
-                ],
-                "zAxis": [
-                  0,
-                  1,
-                  0
-                ],
-                "yAxis": [
-                  0,
-                  0,
-                  -1
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              }
-            }
-          ],
-          "mateLimits": {},
-          "mateType": "FASTENED",
-          "name": "Fastened 4"
-        }
-      },
-      {
-        "id": "MkYNUWki2L2cQKMOo",
-        "suppressed": false,
-        "featureType": "mate",
-        "featureData": {
-          "matedEntities": [
-            {
-              "matedCS": {
-                "origin": [
-                  -0.009740880690515045,
-                  -0.012700000000000006,
-                  5.359801973769418e-34
-                ],
-                "zAxis": [
-                  -6.278301851288874e-17,
-                  0,
-                  -1
-                ],
-                "yAxis": [
-                  0,
-                  -1,
-                  0
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  -6.278301851288874e-17
-                ]
-              },
-              "matedOccurrence": [
-                "M3fj44sc2WKyiZGWx"
-              ],
-              "mateConnectorCS": {
-                "origin": [
-                  -0.009740880690515045,
-                  -0.012700000000000006,
-                  5.359801973769418e-34
-                ],
-                "zAxis": [
-                  -6.278301851288874e-17,
-                  0,
-                  -1
-                ],
-                "yAxis": [
-                  0,
-                  -1,
-                  0
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  -6.278301851288874e-17
-                ]
-              }
-            },
-            {
-              "matedCS": {
-                "origin": [
-                  -4.803840739363964e-18,
-                  -5.3461404933745314e-17,
-                  -0.029521917924284935
-                ],
-                "zAxis": [
-                  0,
-                  0,
-                  1
-                ],
-                "yAxis": [
-                  1,
-                  0,
-                  0
-                ],
-                "xAxis": [
-                  0,
-                  -1,
-                  0
-                ]
-              },
-              "matedOccurrence": [
-                "MbwuCrWPZcDAfTcYe"
-              ],
-              "mateConnectorCS": {
-                "origin": [
-                  -4.803840739363964e-18,
-                  -5.3461404933745314e-17,
-                  -0.029521917924284935
-                ],
-                "zAxis": [
-                  0,
-                  0,
-                  -1
-                ],
-                "yAxis": [
-                  0,
-                  -1,
-                  0
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              }
-            }
-          ],
-          "mateLimits": {},
-          "mateType": "FASTENED",
-          "name": "Fastened 5"
-        }
-      },
-      {
-        "id": "M+CUTAvBF3GV2YGmL",
-        "suppressed": false,
-        "featureType": "mate",
-        "featureData": {
-          "matedEntities": [
-            {
-              "matedCS": {
-                "origin": [
-                  -0.009740880690515045,
-                  -0.012700000000000006,
-                  5.359801973769418e-34
-                ],
-                "zAxis": [
-                  -6.278301851288874e-17,
-                  0,
-                  -1
-                ],
-                "yAxis": [
-                  0,
-                  -1,
-                  0
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  -6.278301851288874e-17
-                ]
-              },
-              "matedOccurrence": [
-                "MfxJT78GnGjgzG/wa",
-                "MCyP+zcQ56zYafCrP"
-              ],
-              "mateConnectorCS": {
-                "origin": [
-                  -0.009740880690515045,
-                  -0.012700000000000006,
-                  5.359801973769418e-34
-                ],
-                "zAxis": [
-                  -6.278301851288874e-17,
-                  0,
-                  -1
-                ],
-                "yAxis": [
-                  0,
-                  -1,
-                  0
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  -6.278301851288874e-17
-                ]
-              }
-            },
-            {
-              "matedCS": {
-                "origin": [
-                  -1.8915275856739208e-18,
-                  0,
-                  0.025400000000000002
-                ],
-                "zAxis": [
-                  0,
-                  0,
-                  -1
-                ],
-                "yAxis": [
-                  0,
-                  -1,
-                  0
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              },
-              "matedOccurrence": [
-                "MmTWg+aU56KLcJfc5"
-              ],
-              "mateConnectorCS": {
-                "origin": [
-                  -1.8915275856739208e-18,
-                  0,
-                  0.025400000000000002
-                ],
-                "zAxis": [
-                  0,
-                  0,
-                  1
-                ],
-                "yAxis": [
-                  0,
-                  1,
-                  0
-                ],
-                "xAxis": [
-                  1,
-                  0,
-                  0
-                ]
-              }
-            }
-          ],
-          "mateLimits": {},
-          "mateType": "FASTENED",
-          "name": "Fastened 6"
-        }
-      }
-    ],
-    "isRigid": false,
     "parametricInstances": [],
+    "isRigid": false,
     "patterns": [],
     "metadataHref": "https://cad.onshape.com/api/metadata/d/e91e36c63cca54bfbdc0405b/w/75d71b4a23595941e0bd4c86/e/d906dc673fe307f1dceaff19?configuration=default",
     "instances": [
       {
         "id": "MbwuCrWPZcDAfTcYe",
+        "type": "Part",
         "isStandardContent": false,
         "name": "Body <1>",
         "suppressed": false,
-        "type": "Part",
         "partId": "JHD",
         "configuration": "default",
         "fullConfiguration": "default",
-        "documentMicroversion": "e2482f584292ab327efda066",
+        "documentMicroversion": "1029afb2cc37676ac88b0fc0",
         "documentId": "e91e36c63cca54bfbdc0405b",
         "elementId": "121b72b74aacbcffed4d1ab2"
       },
       {
         "id": "MzHkXsFGV4P2qUREu",
+        "type": "Part",
         "isStandardContent": false,
         "name": "Rack <1>",
         "suppressed": false,
-        "type": "Part",
         "partId": "JHD",
         "configuration": "default",
         "fullConfiguration": "default",
-        "documentMicroversion": "e2482f584292ab327efda066",
+        "documentMicroversion": "1029afb2cc37676ac88b0fc0",
         "documentId": "e91e36c63cca54bfbdc0405b",
         "elementId": "04e9373af621278a01c09fde"
       },
       {
         "id": "MYUDwfnbFPaX1snaK",
+        "type": "Part",
         "isStandardContent": false,
         "name": "Pinion <1>",
         "suppressed": false,
-        "type": "Part",
         "partId": "JHD",
         "configuration": "default",
         "fullConfiguration": "default",
-        "documentMicroversion": "e2482f584292ab327efda066",
+        "documentMicroversion": "1029afb2cc37676ac88b0fc0",
         "documentId": "e91e36c63cca54bfbdc0405b",
         "elementId": "751fd505884f0e10ec0376f3"
       },
       {
         "id": "Mg2ButwydoeNFgg4b",
+        "type": "Part",
         "isStandardContent": false,
         "name": "Small Pinion <1>",
         "suppressed": false,
-        "type": "Part",
         "partId": "JHD",
         "configuration": "default",
         "fullConfiguration": "default",
-        "documentMicroversion": "e2482f584292ab327efda066",
+        "documentMicroversion": "1029afb2cc37676ac88b0fc0",
         "documentId": "e91e36c63cca54bfbdc0405b",
         "elementId": "f3af82fb0a99afbafc918c7b"
       },
       {
         "id": "M8NYj2JUwbJEb7+J/",
+        "type": "Part",
         "isStandardContent": false,
         "name": "Rack <2>",
         "suppressed": false,
-        "type": "Part",
         "partId": "JHD",
         "configuration": "default",
         "fullConfiguration": "default",
-        "documentMicroversion": "e2482f584292ab327efda066",
+        "documentMicroversion": "1029afb2cc37676ac88b0fc0",
         "documentId": "e91e36c63cca54bfbdc0405b",
         "elementId": "04e9373af621278a01c09fde"
       },
       {
         "id": "MO7iIUv9R/HGbbZpf",
+        "type": "Part",
         "isStandardContent": false,
         "name": "Wheel <1>",
         "suppressed": false,
-        "type": "Part",
         "partId": "JHD",
         "configuration": "List_U9vrYKEYNDO9zp=Default",
         "fullConfiguration": "List_U9vrYKEYNDO9zp=Default",
-        "documentMicroversion": "e2482f584292ab327efda066",
+        "documentMicroversion": "1029afb2cc37676ac88b0fc0",
         "documentId": "e91e36c63cca54bfbdc0405b",
         "elementId": "3177f86693ebc69db9aedd58"
       },
       {
         "id": "MMXRx+tEagHcYDhih",
+        "type": "Part",
         "isStandardContent": false,
         "name": "Wheel <2>",
         "suppressed": false,
-        "type": "Part",
         "partId": "JHD",
         "configuration": "List_U9vrYKEYNDO9zp=Spicy",
         "fullConfiguration": "List_U9vrYKEYNDO9zp=Spicy",
-        "documentMicroversion": "e2482f584292ab327efda066",
+        "documentMicroversion": "1029afb2cc37676ac88b0fc0",
         "documentId": "e91e36c63cca54bfbdc0405b",
         "elementId": "3177f86693ebc69db9aedd58"
       },
       {
         "id": "MtZP+l9e9J/5SgwN6",
+        "type": "Part",
         "isStandardContent": false,
         "name": "Rack <3>",
         "suppressed": false,
-        "type": "Part",
         "partId": "JHD",
         "configuration": "default",
         "fullConfiguration": "default",
-        "documentMicroversion": "e2482f584292ab327efda066",
+        "documentMicroversion": "1029afb2cc37676ac88b0fc0",
         "documentId": "e91e36c63cca54bfbdc0405b",
         "elementId": "04e9373af621278a01c09fde"
       },
       {
         "id": "MwHBZt4Cd0y1QTJE8",
+        "type": "Part",
         "isStandardContent": false,
         "name": "Stud <1>",
         "suppressed": false,
-        "type": "Part",
         "partId": "JHD",
         "configuration": "default",
         "fullConfiguration": "default",
-        "documentMicroversion": "e2482f584292ab327efda066",
+        "documentMicroversion": "1029afb2cc37676ac88b0fc0",
         "documentId": "e91e36c63cca54bfbdc0405b",
         "elementId": "9dfac1a50de4d157865692b7"
       },
       {
         "id": "MI2PFMW1lLxlbqc7/",
+        "type": "Part",
         "isStandardContent": false,
         "name": "Stud <2>",
         "suppressed": false,
-        "type": "Part",
         "partId": "JHD",
         "configuration": "default",
         "fullConfiguration": "default",
-        "documentMicroversion": "e2482f584292ab327efda066",
+        "documentMicroversion": "1029afb2cc37676ac88b0fc0",
         "documentId": "e91e36c63cca54bfbdc0405b",
         "elementId": "9dfac1a50de4d157865692b7"
       },
       {
         "id": "M80yCYKv57Uj/UgCd",
+        "type": "Part",
         "isStandardContent": false,
         "name": "Stud <3>",
         "suppressed": false,
-        "type": "Part",
         "partId": "JHD",
         "configuration": "default",
         "fullConfiguration": "default",
-        "documentMicroversion": "e2482f584292ab327efda066",
+        "documentMicroversion": "1029afb2cc37676ac88b0fc0",
         "documentId": "e91e36c63cca54bfbdc0405b",
         "elementId": "9dfac1a50de4d157865692b7"
       },
       {
         "id": "MZRttunJLnIpiSJ/p",
+        "type": "Part",
         "isStandardContent": false,
         "name": "Stud <4>",
         "suppressed": false,
-        "type": "Part",
         "partId": "JHD",
         "configuration": "default",
         "fullConfiguration": "default",
-        "documentMicroversion": "e2482f584292ab327efda066",
+        "documentMicroversion": "1029afb2cc37676ac88b0fc0",
         "documentId": "e91e36c63cca54bfbdc0405b",
         "elementId": "9dfac1a50de4d157865692b7"
       },
       {
         "id": "ML1z0ZC5UA+6c8PYe",
+        "type": "Part",
         "isStandardContent": false,
         "name": "TestComponent <2>",
         "suppressed": false,
-        "type": "Part",
         "partId": "JKD",
         "configuration": "default",
-        "fullConfiguration": "default",
         "documentVersion": "eece5174431a2bcb4e7ab1b0",
+        "fullConfiguration": "default",
         "documentMicroversion": "7ec4b1ee9ebd6576b3449bbd",
         "documentId": "642e071aced29f66b5c03e97",
         "elementId": "24791aa70a2084328c001160"
       },
       {
         "id": "MmTWg+aU56KLcJfc5",
+        "type": "Part",
         "isStandardContent": false,
         "name": "TestComponent <3>",
         "suppressed": false,
-        "type": "Part",
         "partId": "JHD",
         "configuration": "TestCheckbox=true",
+        "documentVersion": "1d26bec1e8e23ab57dc8f321",
         "fullConfiguration": "TestCheckbox=true",
-        "documentVersion": "eece5174431a2bcb4e7ab1b0",
-        "documentMicroversion": "7ec4b1ee9ebd6576b3449bbd",
+        "documentMicroversion": "e7f30ec5ed65407333196a88",
         "documentId": "642e071aced29f66b5c03e97",
         "elementId": "60bd3f1b85c8e35cc203f0be"
       },
       {
         "id": "M3fj44sc2WKyiZGWx",
+        "type": "Part",
         "isStandardContent": false,
         "name": "rack <1>",
         "suppressed": false,
-        "type": "Part",
         "partId": "JHD",
         "configuration": "default",
         "fullConfiguration": "default",
-        "documentMicroversion": "e2482f584292ab327efda066",
+        "documentMicroversion": "1029afb2cc37676ac88b0fc0",
         "documentId": "e91e36c63cca54bfbdc0405b",
         "elementId": "35cfe484527bdeda83496410"
       },
       {
         "id": "MfxJT78GnGjgzG/wa",
+        "type": "Assembly",
         "name": "Subassembly <1>",
         "suppressed": false,
-        "type": "Assembly",
         "configuration": "default",
         "fullConfiguration": "default",
-        "documentMicroversion": "e2482f584292ab327efda066",
+        "documentMicroversion": "1029afb2cc37676ac88b0fc0",
         "documentId": "e91e36c63cca54bfbdc0405b",
         "elementId": "52fa8fb2186baf1b2e20d32e"
       },
       {
         "id": "Mt4I2Pbmnsp95f2p6",
+        "type": "Assembly",
         "name": "Assembly 1 <1>",
         "suppressed": false,
-        "type": "Assembly",
         "configuration": "default",
+        "documentVersion": "1d26bec1e8e23ab57dc8f321",
         "fullConfiguration": "default",
-        "documentVersion": "1c8de72f818b321eb2785592",
-        "documentMicroversion": "8367351269ae0502e3916319",
+        "documentMicroversion": "e7f30ec5ed65407333196a88",
         "documentId": "642e071aced29f66b5c03e97",
         "elementId": "6c095d0328c7e1445e4102da"
       }
     ],
+    "features": [
+      {
+        "id": "MPgmPPlV/cs7bBnh0",
+        "featureData": {
+          "mateLimits": {},
+          "mateType": "REVOLUTE",
+          "matedEntities": [
+            {
+              "matedOccurrence": [
+                "MYUDwfnbFPaX1snaK"
+              ],
+              "matedCS": {
+                "origin": [
+                  0,
+                  0.006350000000000001,
+                  7.776507174585694e-19
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "zAxis": [
+                  0,
+                  1,
+                  0
+                ]
+              },
+              "mateConnectorCS": {
+                "origin": [
+                  0,
+                  0.006350000000000001,
+                  7.776507174585694e-19
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "zAxis": [
+                  0,
+                  1,
+                  0
+                ]
+              }
+            },
+            {
+              "matedOccurrence": [
+                "MbwuCrWPZcDAfTcYe"
+              ],
+              "matedCS": {
+                "origin": [
+                  0,
+                  0,
+                  0.029521917924284935
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  -1,
+                  0
+                ],
+                "zAxis": [
+                  0,
+                  0,
+                  -1
+                ]
+              },
+              "mateConnectorCS": {
+                "origin": [
+                  0,
+                  0,
+                  0.029521917924284935
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  1,
+                  0
+                ],
+                "zAxis": [
+                  0,
+                  0,
+                  1
+                ]
+              }
+            }
+          ],
+          "name": "dof_pinion"
+        },
+        "suppressed": false,
+        "featureType": "mate"
+      },
+      {
+        "id": "M9PP6n4/4QIKAGL8V",
+        "featureData": {
+          "mateLimits": {
+            "limitZMin": -0.045720000000000004,
+            "limitZMax": 0
+          },
+          "mateType": "SLIDER",
+          "matedEntities": [
+            {
+              "matedOccurrence": [
+                "MzHkXsFGV4P2qUREu"
+              ],
+              "matedCS": {
+                "origin": [
+                  3.938711082154659e-18,
+                  -1.312903694051553e-18,
+                  0.050800000000000005
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  1,
+                  0
+                ],
+                "zAxis": [
+                  0,
+                  0,
+                  1
+                ]
+              },
+              "mateConnectorCS": {
+                "origin": [
+                  3.938711082154659e-18,
+                  -1.312903694051553e-18,
+                  0.050800000000000005
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  1,
+                  0
+                ],
+                "zAxis": [
+                  0,
+                  0,
+                  1
+                ]
+              }
+            },
+            {
+              "matedOccurrence": [
+                "MbwuCrWPZcDAfTcYe"
+              ],
+              "matedCS": {
+                "origin": [
+                  0.019049999999999997,
+                  0.0508,
+                  0.035871917924284936
+                ],
+                "xAxis": [
+                  -1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  0,
+                  1
+                ],
+                "zAxis": [
+                  0,
+                  1,
+                  0
+                ]
+              },
+              "mateConnectorCS": {
+                "origin": [
+                  0.019049999999999997,
+                  0.0508,
+                  0.035871917924284936
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  0,
+                  1
+                ],
+                "zAxis": [
+                  0,
+                  -1,
+                  0
+                ]
+              }
+            }
+          ],
+          "name": "dof_rack"
+        },
+        "suppressed": false,
+        "featureType": "mate"
+      },
+      {
+        "id": "M/6GqiETtXlvIFCTj",
+        "featureData": {
+          "reverseDirection": false,
+          "relationLength": 0.15957296,
+          "relationType": "RACK_AND_PINION",
+          "mates": [
+            {
+              "featureId": "MPgmPPlV/cs7bBnh0",
+              "occurrence": []
+            },
+            {
+              "featureId": "M9PP6n4/4QIKAGL8V",
+              "occurrence": []
+            }
+          ],
+          "name": "Rack and pinion 1"
+        },
+        "suppressed": false,
+        "featureType": "mateRelation"
+      },
+      {
+        "id": "Mbcl9Gj0PVs9JSoGe",
+        "featureData": {
+          "mateLimits": {},
+          "mateType": "REVOLUTE",
+          "matedEntities": [
+            {
+              "matedOccurrence": [
+                "Mg2ButwydoeNFgg4b"
+              ],
+              "matedCS": {
+                "origin": [
+                  0,
+                  0.006350000000000001,
+                  3.888253587292847e-19
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "zAxis": [
+                  0,
+                  1,
+                  0
+                ]
+              },
+              "mateConnectorCS": {
+                "origin": [
+                  0,
+                  0.006350000000000001,
+                  3.888253587292847e-19
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "zAxis": [
+                  0,
+                  1,
+                  0
+                ]
+              }
+            },
+            {
+              "matedOccurrence": [
+                "MbwuCrWPZcDAfTcYe"
+              ],
+              "matedCS": {
+                "origin": [
+                  -0.01347038418160373,
+                  0.013470384181603727,
+                  0.029521917924284935
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  -1,
+                  0
+                ],
+                "zAxis": [
+                  0,
+                  0,
+                  -1
+                ]
+              },
+              "mateConnectorCS": {
+                "origin": [
+                  -0.01347038418160373,
+                  0.013470384181603727,
+                  0.029521917924284935
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  1,
+                  0
+                ],
+                "zAxis": [
+                  0,
+                  0,
+                  1
+                ]
+              }
+            }
+          ],
+          "name": "dof_secondary"
+        },
+        "suppressed": false,
+        "featureType": "mate"
+      },
+      {
+        "id": "M89nT8pbccjT58b2L",
+        "featureData": {
+          "reverseDirection": false,
+          "relationRatio": 2,
+          "relationType": "GEAR",
+          "mates": [
+            {
+              "featureId": "MPgmPPlV/cs7bBnh0",
+              "occurrence": []
+            },
+            {
+              "featureId": "Mbcl9Gj0PVs9JSoGe",
+              "occurrence": []
+            }
+          ],
+          "name": "Gear ratio"
+        },
+        "suppressed": false,
+        "featureType": "mateRelation"
+      },
+      {
+        "id": "MhSEoDwizKtwmHW6t",
+        "featureData": {
+          "mateLimits": {
+            "limitZMin": -0.1524,
+            "limitZMax": 0
+          },
+          "mateType": "SLIDER",
+          "matedEntities": [
+            {
+              "matedOccurrence": [
+                "M8NYj2JUwbJEb7+J/"
+              ],
+              "matedCS": {
+                "origin": [
+                  3.938711082154659e-18,
+                  -1.312903694051553e-18,
+                  0.050800000000000005
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  1,
+                  0
+                ],
+                "zAxis": [
+                  0,
+                  0,
+                  1
+                ]
+              },
+              "mateConnectorCS": {
+                "origin": [
+                  3.938711082154659e-18,
+                  -1.312903694051553e-18,
+                  0.050800000000000005
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  1,
+                  0
+                ],
+                "zAxis": [
+                  0,
+                  0,
+                  1
+                ]
+              }
+            },
+            {
+              "matedOccurrence": [
+                "MbwuCrWPZcDAfTcYe"
+              ],
+              "matedCS": {
+                "origin": [
+                  0.019049999999999997,
+                  0.050800000000000005,
+                  0.04857191792428494
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "zAxis": [
+                  0,
+                  1,
+                  0
+                ]
+              },
+              "mateConnectorCS": {
+                "origin": [
+                  0.019049999999999997,
+                  0.050800000000000005,
+                  0.04857191792428494
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  0,
+                  1
+                ],
+                "zAxis": [
+                  0,
+                  -1,
+                  0
+                ]
+              }
+            }
+          ],
+          "name": "dof_upper_rack"
+        },
+        "suppressed": false,
+        "featureType": "mate"
+      },
+      {
+        "id": "MDKCEKHRrhQSj7GR1",
+        "featureData": {
+          "reverseDirection": true,
+          "relationRatio": 0.5,
+          "relationType": "LINEAR",
+          "mates": [
+            {
+              "featureId": "MhSEoDwizKtwmHW6t",
+              "occurrence": []
+            },
+            {
+              "featureId": "M9PP6n4/4QIKAGL8V",
+              "occurrence": []
+            }
+          ],
+          "name": "Linear 1"
+        },
+        "suppressed": false,
+        "featureType": "mateRelation"
+      },
+      {
+        "id": "McrRI9uLAmT4JJmFo",
+        "featureData": {
+          "mateLimits": {},
+          "mateType": "REVOLUTE",
+          "matedEntities": [
+            {
+              "matedOccurrence": [
+                "MMXRx+tEagHcYDhih"
+              ],
+              "matedCS": {
+                "origin": [
+                  0,
+                  -0.012700000000000001,
+                  3.888253587292846e-18
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  0,
+                  1
+                ],
+                "zAxis": [
+                  0,
+                  -1,
+                  0
+                ]
+              },
+              "mateConnectorCS": {
+                "origin": [
+                  0,
+                  -0.012700000000000001,
+                  3.888253587292846e-18
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  0,
+                  1
+                ],
+                "zAxis": [
+                  0,
+                  -1,
+                  0
+                ]
+              }
+            },
+            {
+              "matedOccurrence": [
+                "MbwuCrWPZcDAfTcYe"
+              ],
+              "matedCS": {
+                "origin": [
+                  0.03916679322719574,
+                  -6.099689332783565e-17,
+                  0
+                ],
+                "xAxis": [
+                  0,
+                  -1,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  0,
+                  1
+                ],
+                "zAxis": [
+                  -1,
+                  0,
+                  0
+                ]
+              },
+              "mateConnectorCS": {
+                "origin": [
+                  0.03916679322719574,
+                  -6.099689332783565e-17,
+                  0
+                ],
+                "xAxis": [
+                  0,
+                  1,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  0,
+                  1
+                ],
+                "zAxis": [
+                  1,
+                  0,
+                  0
+                ]
+              }
+            }
+          ],
+          "name": "dof_wheel_left"
+        },
+        "suppressed": false,
+        "featureType": "mate"
+      },
+      {
+        "id": "MVay9kcUD4yxtdxvJ",
+        "featureData": {
+          "mateLimits": {},
+          "mateType": "REVOLUTE",
+          "matedEntities": [
+            {
+              "matedOccurrence": [
+                "MO7iIUv9R/HGbbZpf"
+              ],
+              "matedCS": {
+                "origin": [
+                  0,
+                  -0.012700000000000001,
+                  3.888253587292846e-18
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  0,
+                  1
+                ],
+                "zAxis": [
+                  0,
+                  -1,
+                  0
+                ]
+              },
+              "mateConnectorCS": {
+                "origin": [
+                  0,
+                  -0.012700000000000001,
+                  3.888253587292846e-18
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  0,
+                  1
+                ],
+                "zAxis": [
+                  0,
+                  -1,
+                  0
+                ]
+              }
+            },
+            {
+              "matedOccurrence": [
+                "MbwuCrWPZcDAfTcYe"
+              ],
+              "matedCS": {
+                "origin": [
+                  -0.03916679322719574,
+                  -5.405799942392842e-17,
+                  5.891656760390095e-19
+                ],
+                "xAxis": [
+                  0,
+                  -1,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "zAxis": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              "mateConnectorCS": {
+                "origin": [
+                  -0.03916679322719574,
+                  -5.405799942392842e-17,
+                  5.891656760390095e-19
+                ],
+                "xAxis": [
+                  0,
+                  1,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "zAxis": [
+                  -1,
+                  0,
+                  0
+                ]
+              }
+            }
+          ],
+          "name": "dof_wheel_right"
+        },
+        "suppressed": false,
+        "featureType": "mate"
+      },
+      {
+        "id": "MGKBMShmgesYjYoNQ",
+        "featureData": {
+          "mateLimits": {},
+          "mateType": "FASTENED",
+          "matedEntities": [
+            {
+              "matedOccurrence": [
+                "MwHBZt4Cd0y1QTJE8"
+              ],
+              "matedCS": {
+                "origin": [
+                  0,
+                  0,
+                  0
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  1,
+                  0
+                ],
+                "zAxis": [
+                  0,
+                  0,
+                  1
+                ]
+              },
+              "mateConnectorCS": {
+                "origin": [
+                  0,
+                  0,
+                  0
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  1,
+                  0
+                ],
+                "zAxis": [
+                  0,
+                  0,
+                  1
+                ]
+              }
+            },
+            {
+              "matedOccurrence": [
+                "MbwuCrWPZcDAfTcYe"
+              ],
+              "matedCS": {
+                "origin": [
+                  3.5349743812405565e-19,
+                  -0.0762,
+                  1.3256153929652086e-19
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  0,
+                  1
+                ],
+                "zAxis": [
+                  0,
+                  -1,
+                  0
+                ]
+              },
+              "mateConnectorCS": {
+                "origin": [
+                  3.5349743812405565e-19,
+                  -0.0762,
+                  1.3256153929652086e-19
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  0,
+                  1
+                ],
+                "zAxis": [
+                  0,
+                  -1,
+                  0
+                ]
+              }
+            }
+          ],
+          "name": "Fastened 1"
+        },
+        "suppressed": false,
+        "featureType": "mate"
+      },
+      {
+        "id": "M6LkPypyJSgxenq/4",
+        "featureData": {
+          "mateLimits": {},
+          "mateType": "FASTENED",
+          "matedEntities": [
+            {
+              "matedOccurrence": [
+                "MI2PFMW1lLxlbqc7/"
+              ],
+              "matedCS": {
+                "origin": [
+                  0,
+                  0,
+                  0
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  1,
+                  0
+                ],
+                "zAxis": [
+                  0,
+                  0,
+                  1
+                ]
+              },
+              "mateConnectorCS": {
+                "origin": [
+                  0,
+                  0,
+                  0
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  1,
+                  0
+                ],
+                "zAxis": [
+                  0,
+                  0,
+                  1
+                ]
+              }
+            },
+            {
+              "matedOccurrence": [
+                "MbwuCrWPZcDAfTcYe"
+              ],
+              "matedCS": {
+                "origin": [
+                  3.5349743812405565e-19,
+                  0.0762,
+                  0
+                ],
+                "xAxis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "yAxis": [
+                  -1,
+                  0,
+                  0
+                ],
+                "zAxis": [
+                  0,
+                  1,
+                  0
+                ]
+              },
+              "mateConnectorCS": {
+                "origin": [
+                  3.5349743812405565e-19,
+                  0.0762,
+                  0
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "zAxis": [
+                  0,
+                  1,
+                  0
+                ]
+              }
+            }
+          ],
+          "name": "Fastened 2"
+        },
+        "suppressed": false,
+        "featureType": "mate"
+      },
+      {
+        "id": "ME6tW7c38t38R31f9",
+        "featureData": {
+          "mateLimits": {},
+          "mateType": "FASTENED",
+          "matedEntities": [
+            {
+              "matedOccurrence": [
+                "M80yCYKv57Uj/UgCd"
+              ],
+              "matedCS": {
+                "origin": [
+                  0,
+                  0,
+                  0
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  1,
+                  0
+                ],
+                "zAxis": [
+                  0,
+                  0,
+                  1
+                ]
+              },
+              "mateConnectorCS": {
+                "origin": [
+                  0,
+                  0,
+                  0
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  1,
+                  0
+                ],
+                "zAxis": [
+                  0,
+                  0,
+                  1
+                ]
+              }
+            },
+            {
+              "matedOccurrence": [
+                "MMXRx+tEagHcYDhih"
+              ],
+              "matedCS": {
+                "origin": [
+                  0,
+                  0.012700000000000001,
+                  3.888253587292846e-18
+                ],
+                "xAxis": [
+                  0,
+                  0,
+                  1
+                ],
+                "yAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "zAxis": [
+                  0,
+                  1,
+                  0
+                ]
+              },
+              "mateConnectorCS": {
+                "origin": [
+                  0,
+                  0.012700000000000001,
+                  3.888253587292846e-18
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "zAxis": [
+                  0,
+                  1,
+                  0
+                ]
+              }
+            }
+          ],
+          "name": "Fastened 3"
+        },
+        "suppressed": false,
+        "featureType": "mate"
+      },
+      {
+        "id": "MPlGT4FEn1ldqLzQK",
+        "featureData": {
+          "mateLimits": {},
+          "mateType": "FASTENED",
+          "matedEntities": [
+            {
+              "matedOccurrence": [
+                "MZRttunJLnIpiSJ/p"
+              ],
+              "matedCS": {
+                "origin": [
+                  0,
+                  0,
+                  0
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  1,
+                  0
+                ],
+                "zAxis": [
+                  0,
+                  0,
+                  1
+                ]
+              },
+              "mateConnectorCS": {
+                "origin": [
+                  0,
+                  0,
+                  0
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  1,
+                  0
+                ],
+                "zAxis": [
+                  0,
+                  0,
+                  1
+                ]
+              }
+            },
+            {
+              "matedOccurrence": [
+                "MO7iIUv9R/HGbbZpf"
+              ],
+              "matedCS": {
+                "origin": [
+                  0,
+                  0.012700000000000001,
+                  3.888253587292846e-18
+                ],
+                "xAxis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "yAxis": [
+                  -1,
+                  0,
+                  0
+                ],
+                "zAxis": [
+                  0,
+                  1,
+                  0
+                ]
+              },
+              "mateConnectorCS": {
+                "origin": [
+                  0,
+                  0.012700000000000001,
+                  3.888253587292846e-18
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "zAxis": [
+                  0,
+                  1,
+                  0
+                ]
+              }
+            }
+          ],
+          "name": "Fastened 4"
+        },
+        "suppressed": false,
+        "featureType": "mate"
+      },
+      {
+        "id": "MkYNUWki2L2cQKMOo",
+        "featureData": {
+          "mateLimits": {},
+          "mateType": "FASTENED",
+          "matedEntities": [
+            {
+              "matedOccurrence": [
+                "M3fj44sc2WKyiZGWx"
+              ],
+              "matedCS": {
+                "origin": [
+                  -0.009740880690515045,
+                  -0.012700000000000006,
+                  5.359801973769418e-34
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  -6.278301851288874e-17
+                ],
+                "yAxis": [
+                  0,
+                  -1,
+                  0
+                ],
+                "zAxis": [
+                  -6.278301851288874e-17,
+                  0,
+                  -1
+                ]
+              },
+              "mateConnectorCS": {
+                "origin": [
+                  -0.009740880690515045,
+                  -0.012700000000000006,
+                  5.359801973769418e-34
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  -6.278301851288874e-17
+                ],
+                "yAxis": [
+                  0,
+                  -1,
+                  0
+                ],
+                "zAxis": [
+                  -6.278301851288874e-17,
+                  0,
+                  -1
+                ]
+              }
+            },
+            {
+              "matedOccurrence": [
+                "MbwuCrWPZcDAfTcYe"
+              ],
+              "matedCS": {
+                "origin": [
+                  -4.803840739363964e-18,
+                  -5.3461404933745314e-17,
+                  -0.029521917924284935
+                ],
+                "xAxis": [
+                  0,
+                  -1,
+                  0
+                ],
+                "yAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "zAxis": [
+                  0,
+                  0,
+                  1
+                ]
+              },
+              "mateConnectorCS": {
+                "origin": [
+                  -4.803840739363964e-18,
+                  -5.3461404933745314e-17,
+                  -0.029521917924284935
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  -1,
+                  0
+                ],
+                "zAxis": [
+                  0,
+                  0,
+                  -1
+                ]
+              }
+            }
+          ],
+          "name": "Fastened 5"
+        },
+        "suppressed": false,
+        "featureType": "mate"
+      },
+      {
+        "id": "M+CUTAvBF3GV2YGmL",
+        "featureData": {
+          "mateLimits": {},
+          "mateType": "FASTENED",
+          "matedEntities": [
+            {
+              "matedOccurrence": [
+                "MfxJT78GnGjgzG/wa",
+                "MCyP+zcQ56zYafCrP"
+              ],
+              "matedCS": {
+                "origin": [
+                  -0.009740880690515045,
+                  -0.012700000000000006,
+                  5.359801973769418e-34
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  -6.278301851288874e-17
+                ],
+                "yAxis": [
+                  0,
+                  -1,
+                  0
+                ],
+                "zAxis": [
+                  -6.278301851288874e-17,
+                  0,
+                  -1
+                ]
+              },
+              "mateConnectorCS": {
+                "origin": [
+                  -0.009740880690515045,
+                  -0.012700000000000006,
+                  5.359801973769418e-34
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  -6.278301851288874e-17
+                ],
+                "yAxis": [
+                  0,
+                  -1,
+                  0
+                ],
+                "zAxis": [
+                  -6.278301851288874e-17,
+                  0,
+                  -1
+                ]
+              }
+            },
+            {
+              "matedOccurrence": [
+                "MmTWg+aU56KLcJfc5"
+              ],
+              "matedCS": {
+                "origin": [
+                  -1.8915275856739208e-18,
+                  0,
+                  0.025400000000000002
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  -1,
+                  0
+                ],
+                "zAxis": [
+                  0,
+                  0,
+                  -1
+                ]
+              },
+              "mateConnectorCS": {
+                "origin": [
+                  -1.8915275856739208e-18,
+                  0,
+                  0.025400000000000002
+                ],
+                "xAxis": [
+                  1,
+                  0,
+                  0
+                ],
+                "yAxis": [
+                  0,
+                  1,
+                  0
+                ],
+                "zAxis": [
+                  0,
+                  0,
+                  1
+                ]
+              }
+            }
+          ],
+          "name": "Fastened 6"
+        },
+        "suppressed": false,
+        "featureType": "mate"
+      }
+    ],
     "configuration": "default",
     "fullConfiguration": "default",
-    "documentMicroversion": "e2482f584292ab327efda066",
+    "documentMicroversion": "1029afb2cc37676ac88b0fc0",
     "documentId": "e91e36c63cca54bfbdc0405b",
     "elementId": "d906dc673fe307f1dceaff19"
   },
   "subAssemblies": [
     {
-      "features": [
-        {
-          "id": "MDsNUdeCOqkFJNJIA",
-          "suppressed": false,
-          "featureType": "mate",
-          "featureData": {
-            "matedEntities": [
-              {
-                "matedCS": {
-                  "origin": [
-                    0,
-                    0,
-                    0
-                  ],
-                  "zAxis": [
-                    0,
-                    0,
-                    -1
-                  ],
-                  "yAxis": [
-                    0,
-                    -1,
-                    0
-                  ],
-                  "xAxis": [
-                    1,
-                    0,
-                    0
-                  ]
-                },
-                "matedOccurrence": [
-                  "MEfWuisNqO111wquD"
-                ],
-                "mateConnectorCS": {
-                  "origin": [
-                    0,
-                    0,
-                    0
-                  ],
-                  "zAxis": [
-                    0,
-                    0,
-                    -1
-                  ],
-                  "yAxis": [
-                    0,
-                    -1,
-                    0
-                  ],
-                  "xAxis": [
-                    1,
-                    0,
-                    0
-                  ]
-                }
-              },
-              {
-                "matedCS": {
-                  "origin": [
-                    0,
-                    0,
-                    0.025400000000000002
-                  ],
-                  "zAxis": [
-                    0,
-                    0,
-                    -1
-                  ],
-                  "yAxis": [
-                    0,
-                    -1,
-                    0
-                  ],
-                  "xAxis": [
-                    1,
-                    0,
-                    0
-                  ]
-                },
-                "matedOccurrence": [
-                  "MeQ3/83XAl7QbiWi4"
-                ],
-                "mateConnectorCS": {
-                  "origin": [
-                    0,
-                    0,
-                    0.025400000000000002
-                  ],
-                  "zAxis": [
-                    0,
-                    0,
-                    1
-                  ],
-                  "yAxis": [
-                    0,
-                    1,
-                    0
-                  ],
-                  "xAxis": [
-                    1,
-                    0,
-                    0
-                  ]
-                }
-              }
-            ],
-            "mateLimits": {
-              "limitAxialZMax": 2.0943951023931953,
-              "limitAxialZMin": -2.0943951023931953
-            },
-            "mateType": "REVOLUTE",
-            "name": "Revolute 1"
-          }
-        }
-      ],
-      "isRigid": false,
       "parametricInstances": [],
+      "isRigid": false,
       "patterns": [],
-      "metadataHref": "https://cad.onshape.com/api/metadata/d/642e071aced29f66b5c03e97/v/1c8de72f818b321eb2785592/e/6c095d0328c7e1445e4102da?configuration=default&linkDocumentId=e91e36c63cca54bfbdc0405b",
+      "metadataHref": "https://cad.onshape.com/api/metadata/d/e91e36c63cca54bfbdc0405b/w/75d71b4a23595941e0bd4c86/e/52fa8fb2186baf1b2e20d32e?configuration=default",
       "instances": [
         {
-          "id": "MeQ3/83XAl7QbiWi4",
-          "isStandardContent": false,
-          "name": "TestComponent <1>",
-          "suppressed": false,
+          "id": "MCyP+zcQ56zYafCrP",
           "type": "Part",
+          "isStandardContent": false,
+          "name": "rack <1>",
+          "suppressed": false,
           "partId": "JHD",
-          "configuration": "TestCheckbox=false",
-          "fullConfiguration": "TestCheckbox=false",
-          "documentVersion": "1c8de72f818b321eb2785592",
-          "documentMicroversion": "8367351269ae0502e3916319",
-          "documentId": "642e071aced29f66b5c03e97",
-          "elementId": "60bd3f1b85c8e35cc203f0be"
+          "configuration": "default",
+          "fullConfiguration": "default",
+          "documentMicroversion": "1029afb2cc37676ac88b0fc0",
+          "documentId": "e91e36c63cca54bfbdc0405b",
+          "elementId": "35cfe484527bdeda83496410"
         },
         {
-          "id": "MEfWuisNqO111wquD",
-          "isStandardContent": false,
-          "name": "TestComponent <2>",
-          "suppressed": false,
+          "id": "MQ5HLlycl8p6qSd9i",
           "type": "Part",
+          "isStandardContent": false,
+          "name": "Rack <1>",
+          "suppressed": false,
           "partId": "JHD",
-          "configuration": "TestCheckbox=false",
-          "fullConfiguration": "TestCheckbox=false",
-          "documentVersion": "1c8de72f818b321eb2785592",
-          "documentMicroversion": "8367351269ae0502e3916319",
-          "documentId": "642e071aced29f66b5c03e97",
-          "elementId": "60bd3f1b85c8e35cc203f0be"
+          "configuration": "default",
+          "fullConfiguration": "default",
+          "documentMicroversion": "1029afb2cc37676ac88b0fc0",
+          "documentId": "e91e36c63cca54bfbdc0405b",
+          "elementId": "04e9373af621278a01c09fde"
+        },
+        {
+          "id": "MN85GxWkWiyU77yCB",
+          "type": "Part",
+          "isStandardContent": false,
+          "name": "rack <2>",
+          "suppressed": false,
+          "partId": "JHD",
+          "configuration": "default",
+          "fullConfiguration": "default",
+          "documentMicroversion": "1029afb2cc37676ac88b0fc0",
+          "documentId": "e91e36c63cca54bfbdc0405b",
+          "elementId": "35cfe484527bdeda83496410"
+        },
+        {
+          "id": "Mx4r3ToYIM0U39vA5",
+          "type": "Part",
+          "isStandardContent": true,
+          "name": "Countersunk Bolt #10-24 x 0.25 <1>",
+          "suppressed": false,
+          "partId": "JHD",
+          "configuration": "JTQwc2NwPVJwQ3FERnBvQ2M5dk1ocCUyQmdycmNKbEtxT054UVhSOW94WGw3dEE3ZGJEQSUzRDtCYXNpY0RpYW1ldGVyPTAuMDA0ODI2K21ldGVyO0hlYWREaWFtZXRlcj0wLjAwOTE5NDgwMDAwMDAwMDAwMSttZXRlcjtIZWFkSGVpZ2h0PTAuMDAyMDU3NDAwMDAwMDAwMDAwNSttZXRlcjtMZW5ndGg9MC4wMDYzNTAwMDAwMDAwMDAwMDErbWV0ZXI7UGl0Y2g9MC4wMDEwNTY2NCttZXRlcjtTbG90PXRydWU7U2xvdERlcHRoPTAuMDAxNzI3MjAwMDAwMDAwMDAwMyttZXRlcjtTbG90V2lkdGg9MC4wMDE5MDUrbWV0ZXI7VGhyZWFkTGVuZ3RoPTAuMDA2MzUwMDAwMDAwMDAwMDAxK21ldGVyO1RyaWFuZ2xlSGVpZ2h0PTkuMTUwNzcwNzg2NTU5OTk5RS00K21ldGVy",
+          "documentVersion": "b77cf337187233c8295b3282",
+          "fullConfiguration": "JTQwc2NwPVJwQ3FERnBvQ2M5dk1ocCUyQmdycmNKbEtxT054UVhSOW94WGw3dEE3ZGJEQSUzRDtCYXNpY0RpYW1ldGVyPTAuMDA0ODI2K21ldGVyO0hlYWREaWFtZXRlcj0wLjAwOTE5NDgwMDAwMDAwMDAwMSttZXRlcjtIZWFkSGVpZ2h0PTAuMDAyMDU3NDAwMDAwMDAwMDAwNSttZXRlcjtMZW5ndGg9MC4wMDYzNTAwMDAwMDAwMDAwMDErbWV0ZXI7UGl0Y2g9MC4wMDEwNTY2NCttZXRlcjtTbG90PXRydWU7U2xvdERlcHRoPTAuMDAxNzI3MjAwMDAwMDAwMDAwMyttZXRlcjtTbG90V2lkdGg9MC4wMDE5MDUrbWV0ZXI7VGhyZWFkTGVuZ3RoPTAuMDA2MzUwMDAwMDAwMDAwMDAxK21ldGVyO1RyaWFuZ2xlSGVpZ2h0PTkuMTUwNzcwNzg2NTU5OTk5RS00K21ldGVy",
+          "documentMicroversion": "81d2f222d971cb0e2a4c75dd",
+          "documentId": "bcd39df52bab78c0b9f19c14",
+          "elementId": "1f0efbc4c0af2bac61438350"
         }
       ],
-      "configuration": "default",
-      "fullConfiguration": "default",
-      "documentVersion": "1c8de72f818b321eb2785592",
-      "documentMicroversion": "8367351269ae0502e3916319",
-      "documentId": "642e071aced29f66b5c03e97",
-      "elementId": "6c095d0328c7e1445e4102da"
-    },
-    {
       "features": [
         {
           "id": "MI2HIsjVkKkVfzff4",
-          "suppressed": false,
-          "featureType": "mate",
           "featureData": {
+            "mateLimits": {},
+            "mateType": "FASTENED",
             "matedEntities": [
               {
+                "matedOccurrence": [
+                  "MN85GxWkWiyU77yCB"
+                ],
                 "matedCS": {
                   "origin": [
                     0.00894478801637888,
                     -0.012699999999999998,
                     0.010716349817812441
                   ],
-                  "zAxis": [
-                    0.7677102889563708,
+                  "xAxis": [
+                    0.6407970913093518,
                     0,
-                    0.6407970913093518
+                    -0.7677102889563708
                   ],
                   "yAxis": [
                     0,
                     1.0000000000000002,
                     0
                   ],
-                  "xAxis": [
-                    0.6407970913093518,
+                  "zAxis": [
+                    0.7677102889563708,
                     0,
-                    -0.7677102889563708
+                    0.6407970913093518
                   ]
                 },
-                "matedOccurrence": [
-                  "MN85GxWkWiyU77yCB"
-                ],
                 "mateConnectorCS": {
                   "origin": [
                     0.00894478801637888,
                     -0.012699999999999998,
                     0.010716349817812441
+                  ],
+                  "xAxis": [
+                    0.6407970913093518,
+                    0,
+                    -0.7677102889563708
+                  ],
+                  "yAxis": [
+                    0,
+                    1,
+                    0
                   ],
                   "zAxis": [
                     0.7677102889563708,
                     0,
                     0.6407970913093518
-                  ],
-                  "yAxis": [
-                    0,
-                    1,
-                    0
-                  ],
-                  "xAxis": [
-                    0.6407970913093518,
-                    0,
-                    -0.7677102889563708
                   ]
                 }
               },
               {
+                "matedOccurrence": [
+                  "MCyP+zcQ56zYafCrP"
+                ],
                 "matedCS": {
                   "origin": [
                     -0.018685668706893924,
                     -0.012700000000000001,
                     0.010716349817812443
-                  ],
-                  "zAxis": [
-                    0.49749706992559134,
-                    0,
-                    -0.8674656566201634
-                  ],
-                  "yAxis": [
-                    0,
-                    1,
-                    0
                   ],
                   "xAxis": [
                     -0.8674656566201634,
                     0,
                     -0.49749706992559134
+                  ],
+                  "yAxis": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "zAxis": [
+                    0.49749706992559134,
+                    0,
+                    -0.8674656566201634
                   ]
                 },
-                "matedOccurrence": [
-                  "MCyP+zcQ56zYafCrP"
-                ],
                 "mateConnectorCS": {
                   "origin": [
                     -0.018685668706893924,
                     -0.012700000000000001,
                     0.010716349817812443
                   ],
-                  "zAxis": [
-                    -0.49749706992559134,
+                  "xAxis": [
+                    0.8674656566201634,
                     0,
-                    0.8674656566201634
+                    0.49749706992559134
                   ],
                   "yAxis": [
                     0,
                     1,
                     0
                   ],
-                  "xAxis": [
-                    0.8674656566201634,
+                  "zAxis": [
+                    -0.49749706992559134,
                     0,
-                    0.49749706992559134
+                    0.8674656566201634
                   ]
                 }
               }
             ],
-            "mateLimits": {},
-            "mateType": "FASTENED",
             "name": "Fastened 2"
-          }
+          },
+          "suppressed": false,
+          "featureType": "mate"
         },
         {
           "id": "MRZOeYwCRDRHboWXU",
-          "suppressed": false,
-          "featureType": "mate",
           "featureData": {
+            "mateLimits": {
+              "limitZMin": -0.025400000000000002,
+              "limitZMax": 0
+            },
+            "mateType": "SLIDER",
             "matedEntities": [
               {
+                "matedOccurrence": [
+                  "MQ5HLlycl8p6qSd9i"
+                ],
                 "matedCS": {
                   "origin": [
                     3.938711082154659e-18,
                     -1.312903694051553e-18,
                     0.050800000000000005
                   ],
-                  "zAxis": [
+                  "xAxis": [
+                    1,
                     0,
-                    0,
-                    1
+                    0
                   ],
                   "yAxis": [
                     0,
                     1,
                     0
                   ],
-                  "xAxis": [
-                    1,
+                  "zAxis": [
                     0,
-                    0
+                    0,
+                    1
                   ]
                 },
-                "matedOccurrence": [
-                  "MQ5HLlycl8p6qSd9i"
-                ],
                 "mateConnectorCS": {
                   "origin": [
                     3.938711082154659e-18,
                     -1.312903694051553e-18,
                     0.050800000000000005
                   ],
-                  "zAxis": [
+                  "xAxis": [
+                    1,
                     0,
-                    0,
-                    1
+                    0
                   ],
                   "yAxis": [
                     0,
                     1,
                     0
                   ],
-                  "xAxis": [
-                    1,
+                  "zAxis": [
                     0,
-                    0
+                    0,
+                    1
                   ]
                 }
               },
               {
+                "matedOccurrence": [
+                  "MCyP+zcQ56zYafCrP"
+                ],
                 "matedCS": {
                   "origin": [
                     0.00894478801637888,
                     -0.012699999999999998,
                     0.010716349817812441
                   ],
-                  "zAxis": [
-                    -0.7677102889563708,
+                  "xAxis": [
+                    0.6407970913093518,
                     0,
-                    -0.6407970913093518
+                    -0.7677102889563708
                   ],
                   "yAxis": [
                     0,
                     -1.0000000000000002,
                     0
                   ],
-                  "xAxis": [
-                    0.6407970913093518,
+                  "zAxis": [
+                    -0.7677102889563708,
                     0,
-                    -0.7677102889563708
+                    -0.6407970913093518
                   ]
                 },
-                "matedOccurrence": [
-                  "MCyP+zcQ56zYafCrP"
-                ],
                 "mateConnectorCS": {
                   "origin": [
                     0.00894478801637888,
                     -0.012699999999999998,
                     0.010716349817812441
                   ],
-                  "zAxis": [
-                    0.7677102889563708,
+                  "xAxis": [
+                    0.6407970913093518,
                     0,
-                    0.6407970913093518
+                    -0.7677102889563708
                   ],
                   "yAxis": [
                     0,
                     1,
                     0
                   ],
-                  "xAxis": [
-                    0.6407970913093518,
+                  "zAxis": [
+                    0.7677102889563708,
                     0,
-                    -0.7677102889563708
+                    0.6407970913093518
                   ]
                 }
               }
             ],
-            "mateLimits": {
-              "limitZMin": -0.025400000000000002,
-              "limitZMax": 0
-            },
-            "mateType": "SLIDER",
             "name": "dof_supaslida"
-          }
-        }
-      ],
-      "isRigid": false,
-      "parametricInstances": [],
-      "patterns": [],
-      "metadataHref": "https://cad.onshape.com/api/metadata/d/e91e36c63cca54bfbdc0405b/w/75d71b4a23595941e0bd4c86/e/52fa8fb2186baf1b2e20d32e?configuration=default",
-      "instances": [
-        {
-          "id": "MCyP+zcQ56zYafCrP",
-          "isStandardContent": false,
-          "name": "rack <1>",
+          },
           "suppressed": false,
-          "type": "Part",
-          "partId": "JHD",
-          "configuration": "default",
-          "fullConfiguration": "default",
-          "documentMicroversion": "e2482f584292ab327efda066",
-          "documentId": "e91e36c63cca54bfbdc0405b",
-          "elementId": "35cfe484527bdeda83496410"
-        },
-        {
-          "id": "MQ5HLlycl8p6qSd9i",
-          "isStandardContent": false,
-          "name": "Rack <1>",
-          "suppressed": false,
-          "type": "Part",
-          "partId": "JHD",
-          "configuration": "default",
-          "fullConfiguration": "default",
-          "documentMicroversion": "e2482f584292ab327efda066",
-          "documentId": "e91e36c63cca54bfbdc0405b",
-          "elementId": "04e9373af621278a01c09fde"
-        },
-        {
-          "id": "MN85GxWkWiyU77yCB",
-          "isStandardContent": false,
-          "name": "rack <2>",
-          "suppressed": false,
-          "type": "Part",
-          "partId": "JHD",
-          "configuration": "default",
-          "fullConfiguration": "default",
-          "documentMicroversion": "e2482f584292ab327efda066",
-          "documentId": "e91e36c63cca54bfbdc0405b",
-          "elementId": "35cfe484527bdeda83496410"
-        },
-        {
-          "id": "Mx4r3ToYIM0U39vA5",
-          "isStandardContent": true,
-          "name": "Countersunk Bolt #10-24 x 0.25 <1>",
-          "suppressed": false,
-          "type": "Part",
-          "partId": "JHD",
-          "configuration": "JTQwc2NwPVJwQ3FERnBvQ2M5dk1ocCUyQmdycmNKbEtxT054UVhSOW94WGw3dEE3ZGJEQSUzRDtCYXNpY0RpYW1ldGVyPTAuMDA0ODI2K21ldGVyO0hlYWREaWFtZXRlcj0wLjAwOTE5NDgwMDAwMDAwMDAwMSttZXRlcjtIZWFkSGVpZ2h0PTAuMDAyMDU3NDAwMDAwMDAwMDAwNSttZXRlcjtMZW5ndGg9MC4wMDYzNTAwMDAwMDAwMDAwMDErbWV0ZXI7UGl0Y2g9MC4wMDEwNTY2NCttZXRlcjtTbG90PXRydWU7U2xvdERlcHRoPTAuMDAxNzI3MjAwMDAwMDAwMDAwMyttZXRlcjtTbG90V2lkdGg9MC4wMDE5MDUrbWV0ZXI7VGhyZWFkTGVuZ3RoPTAuMDA2MzUwMDAwMDAwMDAwMDAxK21ldGVyO1RyaWFuZ2xlSGVpZ2h0PTkuMTUwNzcwNzg2NTU5OTk5RS00K21ldGVy",
-          "fullConfiguration": "JTQwc2NwPVJwQ3FERnBvQ2M5dk1ocCUyQmdycmNKbEtxT054UVhSOW94WGw3dEE3ZGJEQSUzRDtCYXNpY0RpYW1ldGVyPTAuMDA0ODI2K21ldGVyO0hlYWREaWFtZXRlcj0wLjAwOTE5NDgwMDAwMDAwMDAwMSttZXRlcjtIZWFkSGVpZ2h0PTAuMDAyMDU3NDAwMDAwMDAwMDAwNSttZXRlcjtMZW5ndGg9MC4wMDYzNTAwMDAwMDAwMDAwMDErbWV0ZXI7UGl0Y2g9MC4wMDEwNTY2NCttZXRlcjtTbG90PXRydWU7U2xvdERlcHRoPTAuMDAxNzI3MjAwMDAwMDAwMDAwMyttZXRlcjtTbG90V2lkdGg9MC4wMDE5MDUrbWV0ZXI7VGhyZWFkTGVuZ3RoPTAuMDA2MzUwMDAwMDAwMDAwMDAxK21ldGVyO1RyaWFuZ2xlSGVpZ2h0PTkuMTUwNzcwNzg2NTU5OTk5RS00K21ldGVy",
-          "documentVersion": "b77cf337187233c8295b3282",
-          "documentMicroversion": "81d2f222d971cb0e2a4c75dd",
-          "documentId": "bcd39df52bab78c0b9f19c14",
-          "elementId": "1f0efbc4c0af2bac61438350"
+          "featureType": "mate"
         }
       ],
       "configuration": "default",
       "fullConfiguration": "default",
-      "documentMicroversion": "e2482f584292ab327efda066",
+      "documentMicroversion": "1029afb2cc37676ac88b0fc0",
       "documentId": "e91e36c63cca54bfbdc0405b",
       "elementId": "52fa8fb2186baf1b2e20d32e"
+    },
+    {
+      "parametricInstances": [],
+      "isRigid": false,
+      "patterns": [],
+      "metadataHref": "https://cad.onshape.com/api/metadata/d/642e071aced29f66b5c03e97/v/1d26bec1e8e23ab57dc8f321/e/6c095d0328c7e1445e4102da?configuration=default&linkDocumentId=e91e36c63cca54bfbdc0405b",
+      "instances": [
+        {
+          "id": "MeQ3/83XAl7QbiWi4",
+          "type": "Part",
+          "isStandardContent": false,
+          "name": "TestComponent <1>",
+          "suppressed": false,
+          "partId": "JHD",
+          "configuration": "TestCheckbox=false",
+          "documentVersion": "1d26bec1e8e23ab57dc8f321",
+          "fullConfiguration": "TestCheckbox=false",
+          "documentMicroversion": "e7f30ec5ed65407333196a88",
+          "documentId": "642e071aced29f66b5c03e97",
+          "elementId": "60bd3f1b85c8e35cc203f0be"
+        },
+        {
+          "id": "MEfWuisNqO111wquD",
+          "type": "Part",
+          "isStandardContent": false,
+          "name": "TestComponent <2>",
+          "suppressed": false,
+          "partId": "JHD",
+          "configuration": "TestCheckbox=false",
+          "documentVersion": "1d26bec1e8e23ab57dc8f321",
+          "fullConfiguration": "TestCheckbox=false",
+          "documentMicroversion": "e7f30ec5ed65407333196a88",
+          "documentId": "642e071aced29f66b5c03e97",
+          "elementId": "60bd3f1b85c8e35cc203f0be"
+        }
+      ],
+      "features": [
+        {
+          "id": "MDsNUdeCOqkFJNJIA",
+          "featureData": {
+            "mateLimits": {
+              "limitAxialZMax": 2.0943951023931953,
+              "limitAxialZMin": -2.0943951023931953
+            },
+            "mateType": "REVOLUTE",
+            "matedEntities": [
+              {
+                "matedOccurrence": [
+                  "MEfWuisNqO111wquD"
+                ],
+                "matedCS": {
+                  "origin": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "xAxis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "yAxis": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "zAxis": [
+                    0,
+                    0,
+                    -1
+                  ]
+                },
+                "mateConnectorCS": {
+                  "origin": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "xAxis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "yAxis": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "zAxis": [
+                    0,
+                    0,
+                    -1
+                  ]
+                }
+              },
+              {
+                "matedOccurrence": [
+                  "MeQ3/83XAl7QbiWi4"
+                ],
+                "matedCS": {
+                  "origin": [
+                    0,
+                    0,
+                    0.025400000000000002
+                  ],
+                  "xAxis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "yAxis": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "zAxis": [
+                    0,
+                    0,
+                    -1
+                  ]
+                },
+                "mateConnectorCS": {
+                  "origin": [
+                    0,
+                    0,
+                    0.025400000000000002
+                  ],
+                  "xAxis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "yAxis": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "zAxis": [
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              }
+            ],
+            "name": "Revolute 1"
+          },
+          "suppressed": false,
+          "featureType": "mate"
+        }
+      ],
+      "configuration": "default",
+      "documentVersion": "1d26bec1e8e23ab57dc8f321",
+      "fullConfiguration": "default",
+      "documentMicroversion": "e7f30ec5ed65407333196a88",
+      "documentId": "642e071aced29f66b5c03e97",
+      "elementId": "6c095d0328c7e1445e4102da"
     }
   ],
   "parts": [
     {
-      "metadataHref": "https://cad.onshape.com/api/metadata/d/e91e36c63cca54bfbdc0405b/w/75d71b4a23595941e0bd4c86/e/751fd505884f0e10ec0376f3/pi/bec6457edc9b834c7bda2d12?configuration=default",
       "isStandardContent": false,
-      "bodyType": "solid",
+      "metadataHref": "https://cad.onshape.com/api/metadata/d/e91e36c63cca54bfbdc0405b/w/75d71b4a23595941e0bd4c86/e/751fd505884f0e10ec0376f3/pi/bec6457edc9b834c7bda2d12?configuration=default",
       "partId": "JHD",
+      "bodyType": "solid",
       "configuration": "default",
       "fullConfiguration": "default",
-      "documentMicroversion": "e2482f584292ab327efda066",
+      "documentMicroversion": "1029afb2cc37676ac88b0fc0",
       "documentId": "e91e36c63cca54bfbdc0405b",
       "elementId": "751fd505884f0e10ec0376f3"
     },
     {
-      "metadataHref": "https://cad.onshape.com/api/metadata/d/e91e36c63cca54bfbdc0405b/w/75d71b4a23595941e0bd4c86/e/35cfe484527bdeda83496410/pi/9fa5365468ef2c976e49c7ee?configuration=default",
       "isStandardContent": false,
-      "bodyType": "solid",
+      "metadataHref": "https://cad.onshape.com/api/metadata/d/e91e36c63cca54bfbdc0405b/w/75d71b4a23595941e0bd4c86/e/35cfe484527bdeda83496410/pi/9fa5365468ef2c976e49c7ee?configuration=default",
       "partId": "JHD",
+      "bodyType": "solid",
       "configuration": "default",
       "fullConfiguration": "default",
-      "documentMicroversion": "e2482f584292ab327efda066",
+      "documentMicroversion": "1029afb2cc37676ac88b0fc0",
       "documentId": "e91e36c63cca54bfbdc0405b",
       "elementId": "35cfe484527bdeda83496410"
     },
     {
-      "metadataHref": "https://cad.onshape.com/api/metadata/d/e91e36c63cca54bfbdc0405b/w/75d71b4a23595941e0bd4c86/e/f3af82fb0a99afbafc918c7b/pi/b910952ad329023faaaaf080?configuration=default",
       "isStandardContent": false,
-      "bodyType": "solid",
+      "metadataHref": "https://cad.onshape.com/api/metadata/d/e91e36c63cca54bfbdc0405b/w/75d71b4a23595941e0bd4c86/e/f3af82fb0a99afbafc918c7b/pi/b910952ad329023faaaaf080?configuration=default",
       "partId": "JHD",
+      "bodyType": "solid",
       "configuration": "default",
       "fullConfiguration": "default",
-      "documentMicroversion": "e2482f584292ab327efda066",
+      "documentMicroversion": "1029afb2cc37676ac88b0fc0",
       "documentId": "e91e36c63cca54bfbdc0405b",
       "elementId": "f3af82fb0a99afbafc918c7b"
     },
     {
-      "metadataHref": "https://cad.onshape.com/api/metadata/standardcontent/d/bcd39df52bab78c0b9f19c14/v/b77cf337187233c8295b3282/e/1f0efbc4c0af2bac61438350/p/JHD?configuration=JTQwc2NwPVJwQ3FERnBvQ2M5dk1ocCUyQmdycmNKbEtxT054UVhSOW94WGw3dEE3ZGJEQSUzRDtCYXNpY0RpYW1ldGVyPTAuMDA0ODI2K21ldGVyO0hlYWREaWFtZXRlcj0wLjAwOTE5NDgwMDAwMDAwMDAwMSttZXRlcjtIZWFkSGVpZ2h0PTAuMDAyMDU3NDAwMDAwMDAwMDAwNSttZXRlcjtMZW5ndGg9MC4wMDYzNTAwMDAwMDAwMDAwMDErbWV0ZXI7UGl0Y2g9MC4wMDEwNTY2NCttZXRlcjtTbG90PXRydWU7U2xvdERlcHRoPTAuMDAxNzI3MjAwMDAwMDAwMDAwMyttZXRlcjtTbG90V2lkdGg9MC4wMDE5MDUrbWV0ZXI7VGhyZWFkTGVuZ3RoPTAuMDA2MzUwMDAwMDAwMDAwMDAxK21ldGVyO1RyaWFuZ2xlSGVpZ2h0PTkuMTUwNzcwNzg2NTU5OTk5RS00K21ldGVy&linkDocumentId=e91e36c63cca54bfbdc0405b",
       "isStandardContent": true,
-      "bodyType": "solid",
+      "metadataHref": "https://cad.onshape.com/api/metadata/standardcontent/d/bcd39df52bab78c0b9f19c14/v/b77cf337187233c8295b3282/e/1f0efbc4c0af2bac61438350/p/JHD?configuration=JTQwc2NwPVJwQ3FERnBvQ2M5dk1ocCUyQmdycmNKbEtxT054UVhSOW94WGw3dEE3ZGJEQSUzRDtCYXNpY0RpYW1ldGVyPTAuMDA0ODI2K21ldGVyO0hlYWREaWFtZXRlcj0wLjAwOTE5NDgwMDAwMDAwMDAwMSttZXRlcjtIZWFkSGVpZ2h0PTAuMDAyMDU3NDAwMDAwMDAwMDAwNSttZXRlcjtMZW5ndGg9MC4wMDYzNTAwMDAwMDAwMDAwMDErbWV0ZXI7UGl0Y2g9MC4wMDEwNTY2NCttZXRlcjtTbG90PXRydWU7U2xvdERlcHRoPTAuMDAxNzI3MjAwMDAwMDAwMDAwMyttZXRlcjtTbG90V2lkdGg9MC4wMDE5MDUrbWV0ZXI7VGhyZWFkTGVuZ3RoPTAuMDA2MzUwMDAwMDAwMDAwMDAxK21ldGVyO1RyaWFuZ2xlSGVpZ2h0PTkuMTUwNzcwNzg2NTU5OTk5RS00K21ldGVy&linkDocumentId=e91e36c63cca54bfbdc0405b",
       "partId": "JHD",
+      "bodyType": "solid",
       "configuration": "JTQwc2NwPVJwQ3FERnBvQ2M5dk1ocCUyQmdycmNKbEtxT054UVhSOW94WGw3dEE3ZGJEQSUzRDtCYXNpY0RpYW1ldGVyPTAuMDA0ODI2K21ldGVyO0hlYWREaWFtZXRlcj0wLjAwOTE5NDgwMDAwMDAwMDAwMSttZXRlcjtIZWFkSGVpZ2h0PTAuMDAyMDU3NDAwMDAwMDAwMDAwNSttZXRlcjtMZW5ndGg9MC4wMDYzNTAwMDAwMDAwMDAwMDErbWV0ZXI7UGl0Y2g9MC4wMDEwNTY2NCttZXRlcjtTbG90PXRydWU7U2xvdERlcHRoPTAuMDAxNzI3MjAwMDAwMDAwMDAwMyttZXRlcjtTbG90V2lkdGg9MC4wMDE5MDUrbWV0ZXI7VGhyZWFkTGVuZ3RoPTAuMDA2MzUwMDAwMDAwMDAwMDAxK21ldGVyO1RyaWFuZ2xlSGVpZ2h0PTkuMTUwNzcwNzg2NTU5OTk5RS00K21ldGVy",
-      "fullConfiguration": "JTQwc2NwPVJwQ3FERnBvQ2M5dk1ocCUyQmdycmNKbEtxT054UVhSOW94WGw3dEE3ZGJEQSUzRDtCYXNpY0RpYW1ldGVyPTAuMDA0ODI2K21ldGVyO0hlYWREaWFtZXRlcj0wLjAwOTE5NDgwMDAwMDAwMDAwMSttZXRlcjtIZWFkSGVpZ2h0PTAuMDAyMDU3NDAwMDAwMDAwMDAwNSttZXRlcjtMZW5ndGg9MC4wMDYzNTAwMDAwMDAwMDAwMDErbWV0ZXI7UGl0Y2g9MC4wMDEwNTY2NCttZXRlcjtTbG90PXRydWU7U2xvdERlcHRoPTAuMDAxNzI3MjAwMDAwMDAwMDAwMyttZXRlcjtTbG90V2lkdGg9MC4wMDE5MDUrbWV0ZXI7VGhyZWFkTGVuZ3RoPTAuMDA2MzUwMDAwMDAwMDAwMDAxK21ldGVyO1RyaWFuZ2xlSGVpZ2h0PTkuMTUwNzcwNzg2NTU5OTk5RS00K21ldGVy",
       "documentVersion": "b77cf337187233c8295b3282",
+      "fullConfiguration": "JTQwc2NwPVJwQ3FERnBvQ2M5dk1ocCUyQmdycmNKbEtxT054UVhSOW94WGw3dEE3ZGJEQSUzRDtCYXNpY0RpYW1ldGVyPTAuMDA0ODI2K21ldGVyO0hlYWREaWFtZXRlcj0wLjAwOTE5NDgwMDAwMDAwMDAwMSttZXRlcjtIZWFkSGVpZ2h0PTAuMDAyMDU3NDAwMDAwMDAwMDAwNSttZXRlcjtMZW5ndGg9MC4wMDYzNTAwMDAwMDAwMDAwMDErbWV0ZXI7UGl0Y2g9MC4wMDEwNTY2NCttZXRlcjtTbG90PXRydWU7U2xvdERlcHRoPTAuMDAxNzI3MjAwMDAwMDAwMDAwMyttZXRlcjtTbG90V2lkdGg9MC4wMDE5MDUrbWV0ZXI7VGhyZWFkTGVuZ3RoPTAuMDA2MzUwMDAwMDAwMDAwMDAxK21ldGVyO1RyaWFuZ2xlSGVpZ2h0PTkuMTUwNzcwNzg2NTU5OTk5RS00K21ldGVy",
       "documentMicroversion": "81d2f222d971cb0e2a4c75dd",
       "documentId": "bcd39df52bab78c0b9f19c14",
       "elementId": "1f0efbc4c0af2bac61438350"
     },
     {
-      "metadataHref": "https://cad.onshape.com/api/metadata/d/e91e36c63cca54bfbdc0405b/w/75d71b4a23595941e0bd4c86/e/121b72b74aacbcffed4d1ab2/pi/5e715a94795fd144abc0f4cf?configuration=default",
       "isStandardContent": false,
-      "bodyType": "solid",
+      "metadataHref": "https://cad.onshape.com/api/metadata/d/e91e36c63cca54bfbdc0405b/w/75d71b4a23595941e0bd4c86/e/121b72b74aacbcffed4d1ab2/pi/5e715a94795fd144abc0f4cf?configuration=default",
       "partId": "JHD",
+      "bodyType": "solid",
       "configuration": "default",
       "fullConfiguration": "default",
-      "documentMicroversion": "e2482f584292ab327efda066",
+      "documentMicroversion": "1029afb2cc37676ac88b0fc0",
       "documentId": "e91e36c63cca54bfbdc0405b",
       "elementId": "121b72b74aacbcffed4d1ab2"
     },
     {
-      "metadataHref": "https://cad.onshape.com/api/metadata/d/e91e36c63cca54bfbdc0405b/w/75d71b4a23595941e0bd4c86/e/9dfac1a50de4d157865692b7/pi/2fa595c66b6fbc277a602774?configuration=default",
       "isStandardContent": false,
-      "bodyType": "solid",
+      "metadataHref": "https://cad.onshape.com/api/metadata/d/e91e36c63cca54bfbdc0405b/w/75d71b4a23595941e0bd4c86/e/9dfac1a50de4d157865692b7/pi/2fa595c66b6fbc277a602774?configuration=default",
       "partId": "JHD",
+      "bodyType": "solid",
       "configuration": "default",
       "fullConfiguration": "default",
-      "documentMicroversion": "e2482f584292ab327efda066",
+      "documentMicroversion": "1029afb2cc37676ac88b0fc0",
       "documentId": "e91e36c63cca54bfbdc0405b",
       "elementId": "9dfac1a50de4d157865692b7"
     },
     {
-      "metadataHref": "https://cad.onshape.com/api/metadata/d/642e071aced29f66b5c03e97/v/eece5174431a2bcb4e7ab1b0/e/24791aa70a2084328c001160/p/JKD?configuration=default&linkDocumentId=e91e36c63cca54bfbdc0405b",
       "isStandardContent": false,
-      "bodyType": "solid",
+      "metadataHref": "https://cad.onshape.com/api/metadata/d/642e071aced29f66b5c03e97/v/eece5174431a2bcb4e7ab1b0/e/24791aa70a2084328c001160/p/JKD?configuration=default&linkDocumentId=e91e36c63cca54bfbdc0405b",
       "partId": "JKD",
+      "bodyType": "solid",
       "configuration": "default",
-      "fullConfiguration": "default",
       "documentVersion": "eece5174431a2bcb4e7ab1b0",
+      "fullConfiguration": "default",
       "documentMicroversion": "7ec4b1ee9ebd6576b3449bbd",
       "documentId": "642e071aced29f66b5c03e97",
       "elementId": "24791aa70a2084328c001160"
     },
     {
-      "metadataHref": "https://cad.onshape.com/api/metadata/d/e91e36c63cca54bfbdc0405b/w/75d71b4a23595941e0bd4c86/e/3177f86693ebc69db9aedd58/pi/0c0209e7b1bc70813f96d288?configuration=List_U9vrYKEYNDO9zp%3DDefault",
       "isStandardContent": false,
-      "bodyType": "solid",
+      "metadataHref": "https://cad.onshape.com/api/metadata/d/642e071aced29f66b5c03e97/v/1d26bec1e8e23ab57dc8f321/e/60bd3f1b85c8e35cc203f0be/pi/533489500ac56596a1afa98e?configuration=TestCheckbox%3Dtrue&linkDocumentId=e91e36c63cca54bfbdc0405b",
       "partId": "JHD",
+      "bodyType": "solid",
+      "configuration": "TestCheckbox=true",
+      "documentVersion": "1d26bec1e8e23ab57dc8f321",
+      "fullConfiguration": "TestCheckbox=true",
+      "documentMicroversion": "e7f30ec5ed65407333196a88",
+      "documentId": "642e071aced29f66b5c03e97",
+      "elementId": "60bd3f1b85c8e35cc203f0be"
+    },
+    {
+      "isStandardContent": false,
+      "metadataHref": "https://cad.onshape.com/api/metadata/d/642e071aced29f66b5c03e97/v/1d26bec1e8e23ab57dc8f321/e/60bd3f1b85c8e35cc203f0be/pi/533489500ac56596a1afa98e?configuration=TestCheckbox%3Dfalse&linkDocumentId=e91e36c63cca54bfbdc0405b",
+      "partId": "JHD",
+      "bodyType": "solid",
+      "configuration": "TestCheckbox=false",
+      "documentVersion": "1d26bec1e8e23ab57dc8f321",
+      "fullConfiguration": "TestCheckbox=false",
+      "documentMicroversion": "e7f30ec5ed65407333196a88",
+      "documentId": "642e071aced29f66b5c03e97",
+      "elementId": "60bd3f1b85c8e35cc203f0be"
+    },
+    {
+      "isStandardContent": false,
+      "metadataHref": "https://cad.onshape.com/api/metadata/d/e91e36c63cca54bfbdc0405b/w/75d71b4a23595941e0bd4c86/e/3177f86693ebc69db9aedd58/pi/0c0209e7b1bc70813f96d288?configuration=List_U9vrYKEYNDO9zp%3DDefault",
+      "partId": "JHD",
+      "bodyType": "solid",
       "configuration": "List_U9vrYKEYNDO9zp=Default",
       "fullConfiguration": "List_U9vrYKEYNDO9zp=Default",
-      "documentMicroversion": "e2482f584292ab327efda066",
+      "documentMicroversion": "1029afb2cc37676ac88b0fc0",
       "documentId": "e91e36c63cca54bfbdc0405b",
       "elementId": "3177f86693ebc69db9aedd58"
     },
     {
-      "metadataHref": "https://cad.onshape.com/api/metadata/d/e91e36c63cca54bfbdc0405b/w/75d71b4a23595941e0bd4c86/e/3177f86693ebc69db9aedd58/pi/0c0209e7b1bc70813f96d288?configuration=List_U9vrYKEYNDO9zp%3DSpicy",
       "isStandardContent": false,
-      "bodyType": "solid",
+      "metadataHref": "https://cad.onshape.com/api/metadata/d/e91e36c63cca54bfbdc0405b/w/75d71b4a23595941e0bd4c86/e/3177f86693ebc69db9aedd58/pi/0c0209e7b1bc70813f96d288?configuration=List_U9vrYKEYNDO9zp%3DSpicy",
       "partId": "JHD",
+      "bodyType": "solid",
       "configuration": "List_U9vrYKEYNDO9zp=Spicy",
       "fullConfiguration": "List_U9vrYKEYNDO9zp=Spicy",
-      "documentMicroversion": "e2482f584292ab327efda066",
+      "documentMicroversion": "1029afb2cc37676ac88b0fc0",
       "documentId": "e91e36c63cca54bfbdc0405b",
       "elementId": "3177f86693ebc69db9aedd58"
     },
     {
-      "metadataHref": "https://cad.onshape.com/api/metadata/d/e91e36c63cca54bfbdc0405b/w/75d71b4a23595941e0bd4c86/e/04e9373af621278a01c09fde/pi/14484e1b1e572418042e5e21?configuration=default",
       "isStandardContent": false,
-      "bodyType": "solid",
+      "metadataHref": "https://cad.onshape.com/api/metadata/d/e91e36c63cca54bfbdc0405b/w/75d71b4a23595941e0bd4c86/e/04e9373af621278a01c09fde/pi/14484e1b1e572418042e5e21?configuration=default",
       "partId": "JHD",
+      "bodyType": "solid",
       "configuration": "default",
       "fullConfiguration": "default",
-      "documentMicroversion": "e2482f584292ab327efda066",
+      "documentMicroversion": "1029afb2cc37676ac88b0fc0",
       "documentId": "e91e36c63cca54bfbdc0405b",
       "elementId": "04e9373af621278a01c09fde"
-    },
-    {
-      "metadataHref": "https://cad.onshape.com/api/metadata/d/642e071aced29f66b5c03e97/v/eece5174431a2bcb4e7ab1b0/e/60bd3f1b85c8e35cc203f0be/pi/533489500ac56596a1afa98e?configuration=TestCheckbox%3Dtrue&linkDocumentId=e91e36c63cca54bfbdc0405b",
-      "isStandardContent": false,
-      "bodyType": "solid",
-      "partId": "JHD",
-      "configuration": "TestCheckbox=true",
-      "fullConfiguration": "TestCheckbox=true",
-      "documentVersion": "eece5174431a2bcb4e7ab1b0",
-      "documentMicroversion": "7ec4b1ee9ebd6576b3449bbd",
-      "documentId": "642e071aced29f66b5c03e97",
-      "elementId": "60bd3f1b85c8e35cc203f0be"
-    },
-    {
-      "metadataHref": "https://cad.onshape.com/api/metadata/d/642e071aced29f66b5c03e97/v/1c8de72f818b321eb2785592/e/60bd3f1b85c8e35cc203f0be/pi/533489500ac56596a1afa98e?configuration=TestCheckbox%3Dfalse&linkDocumentId=e91e36c63cca54bfbdc0405b",
-      "isStandardContent": false,
-      "bodyType": "solid",
-      "partId": "JHD",
-      "configuration": "TestCheckbox=false",
-      "fullConfiguration": "TestCheckbox=false",
-      "documentVersion": "1c8de72f818b321eb2785592",
-      "documentMicroversion": "8367351269ae0502e3916319",
-      "documentId": "642e071aced29f66b5c03e97",
-      "elementId": "60bd3f1b85c8e35cc203f0be"
     }
   ],
   "partStudioFeatures": []
