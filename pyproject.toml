@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "onshape-mujoco-exporter"
 version = "0.1.0"
-description = "Offline MVP exporter for Onshape assembly data and STL geometry"
+description = "Onshape to MuJoCo exporter with direct acquisition and offline export"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [

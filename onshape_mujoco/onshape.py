@@ -1,4 +1,4 @@
-"""Convert cached Onshape data to an intermediate model."""
+"""Convert Onshape data to an intermediate model."""
 
 from __future__ import annotations
 
@@ -6,6 +6,7 @@ import hashlib
 import json
 import math
 import re
+import struct
 import zipfile
 from collections import defaultdict
 from dataclasses import dataclass
@@ -20,8 +21,9 @@ NAME_PROPERTY = "57f3fb8efa3416c06701d60d"
 MATERIAL_PROPERTY = "57f3fb8efa3416c06701d615"
 COLOR_PROPERTY = "57f3fb8efa3416c06701d60c"
 MASS_PROPERTY = "57f3fb8efa3416c06701d626"
+CENTER_OF_MASS_PROPERTY = "57f3fb8efa3416c06701d627"
+INERTIA_PROPERTY = "57f3fb8efa3416c06701d628"
 
-FALLBACK_MASS_KG = 0.0001
 STANDARD_CONTENT_RGBA = (137.0 / 255.0, 137.0 / 255.0, 137.0 / 255.0, 1.0)
 
 class ExportError(Exception):
@@ -67,9 +69,13 @@ class Asset:
     archive_member: str | None
     mesh_name: str
     material_name: str | None
-    mass: float
-    mass_is_fallback: bool
+    mass: float | None
+    mass_source: str
     rgba: tuple[float, float, float, float] | None
+    center_of_mass: tuple[float, float, float] | None = None
+    inertia: tuple[float, float, float, float, float, float] | None = None
+    inertia_source: str = "missing"
+    geometry_sha256: str | None = None
 
 
 @dataclass
@@ -167,6 +173,65 @@ def _mass(metadata: dict[str, Any] | None) -> float | None:
     return mass
 
 
+def _property_override_vector(
+    metadata: dict[str, Any] | None,
+    key: str,
+    count: int,
+) -> tuple[float, ...] | None:
+    """Read a numeric property from computed or override metadata payloads."""
+    if not metadata:
+        return None
+    raw = metadata.get("propertyIdToValue", {}).get(key)
+    value = _parse_json_value(raw)
+    if isinstance(value, dict):
+        if value.get("computed") is not None:
+            value = value.get("computed")
+        else:
+            value = value.get("override")
+    if not isinstance(value, (list, tuple)) or len(value) != count:
+        return None
+    try:
+        values = tuple(float(item) for item in value)
+    except (TypeError, ValueError):
+        return None
+    if not all(math.isfinite(item) for item in values):
+        return None
+    return values
+
+
+def _source_inertia(
+    metadata: dict[str, Any] | None,
+) -> tuple[tuple[float, float, float] | None, tuple[float, float, float, float, float, float] | None]:
+    """Return source COM and fullinertia components when metadata provides them."""
+    if not metadata:
+        return None, None
+    raw = _property_override_vector(metadata, INERTIA_PROPERTY, 9)
+    center = _property_override_vector(metadata, CENTER_OF_MASS_PROPERTY, 3)
+    if raw is None or center is None:
+        return None, None
+    scale = max(abs(item) for item in raw)
+    if scale <= 0:
+        return None, None
+    if (
+        abs(raw[1] - raw[3]) > 1e-9 * scale
+        or abs(raw[2] - raw[6]) > 1e-9 * scale
+        or abs(raw[5] - raw[7]) > 1e-9 * scale
+    ):
+        return None, None
+    ixx, iyy, izz = raw[0], raw[4], raw[8]
+    if ixx <= 0 or iyy <= 0 or izz <= 0:
+        return None, None
+    tolerance = 1e-12 * scale
+    if (
+        ixx + iyy + tolerance < izz
+        or ixx + izz + tolerance < iyy
+        or iyy + izz + tolerance < ixx
+    ):
+        return None, None
+    full_inertia = (ixx, iyy, izz, raw[1], raw[2], raw[5])
+    return (center[0], center[1], center[2]), full_inertia
+
+
 def _rgba(metadata: dict[str, Any] | None) -> tuple[float, float, float, float] | None:
     value = _property(metadata, COLOR_PROPERTY)
     if not isinstance(value, dict):
@@ -227,6 +292,22 @@ def _archive_members(geometry_zip: Path) -> dict[str, str]:
             return members
     except zipfile.BadZipFile as exc:
         raise ExportError(f"Geometry ZIP is not valid: '{geometry_zip}'.") from exc
+
+
+def _validate_stl(member: str, payload: bytes) -> None:
+    """Reject empty or structurally truncated STL members before matching them."""
+    if not payload:
+        raise ExportError(f"STL '{member}' in the geometry ZIP is empty.")
+    if len(payload) >= 84:
+        triangles = struct.unpack_from("<I", payload, 80)[0]
+        if triangles > 0 and len(payload) == 84 + 50 * triangles:
+            return
+    stripped = payload.strip()
+    if stripped[:5].lower() == b"solid" and b"endsolid" in stripped.lower():
+        return
+    raise ExportError(
+        f"STL '{member}' in the geometry ZIP is not a valid binary or ASCII STL."
+    )
 
 
 def _identities(assembly: dict[str, Any]) -> list[Identity]:
@@ -430,7 +511,15 @@ def _build_assets(
             )
         grouped[name].append(identity)
 
+    member_hashes: dict[str, str] = {}
+    with zipfile.ZipFile(geometry_zip) as archive:
+        for member_name, member_path in members.items():
+            payload = archive.read(member_path)
+            _validate_stl(member_name, payload)
+            member_hashes[member_path] = hashlib.sha256(payload).hexdigest()
+
     assets: dict[Identity, Asset] = {}
+    member_owners: dict[str, Identity] = {}
     for name, group in grouped.items():
         group.sort(
             key=lambda identity: (
@@ -459,6 +548,16 @@ def _build_assets(
                     f"with identity {identity.document_id}/{identity.element_id}/"
                     f"{identity.part_id}/{identity.configuration}."
                 )
+            else:
+                owner = member_owners.get(archive_member)
+                if owner is not None and owner != identity:
+                    raise ExportError(
+                        f"Geometry ZIP member '{archive_member}' was mapped to more than one "
+                        f"part identity: '{owner.document_id}/{owner.element_id}/{owner.part_id}/"
+                        f"{owner.configuration}' and '{identity.document_id}/{identity.element_id}/"
+                        f"{identity.part_id}/{identity.configuration}'."
+                    )
+                member_owners[archive_member] = identity
             stable_id = hashlib.sha256(
                 "\0".join(
                     (
@@ -479,27 +578,76 @@ def _build_assets(
             if rgba is not None:
                 material_name = "mat_" + hashlib.sha256(_fmt(rgba).encode("ascii")).hexdigest()[:10]
             mass = _mass(mass_metadata.get(identity))
-            mass_is_fallback = mass is None
-            if mass_is_fallback:
-                mass = FALLBACK_MASS_KG
-                if archive_member is not None:
-                    warnings.append(
-                        f"Part '{name}' ({identity.document_id}/{identity.element_id}/"
-                        f"{identity.part_id}) has no usable source mass; using fallback "
-                        f"mass {FALLBACK_MASS_KG:g} kg."
-                    )
+            if mass is None and archive_member is not None:
+                warnings.append(
+                    f"Part '{name}' ({identity.document_id}/{identity.element_id}/"
+                    f"{identity.part_id}) has no usable source mass; it is exported "
+                    "without mass instead of using a placeholder value."
+                )
+            center_of_mass, inertia = _source_inertia(mass_metadata.get(identity))
+            if mass is None:
+                center_of_mass, inertia = None, None
+            elif _property(mass_metadata.get(identity), INERTIA_PROPERTY) is not None and inertia is None:
+                warnings.append(
+                    f"Part '{name}' ({identity.document_id}/{identity.element_id}/"
+                    f"{identity.part_id}) has unusable source inertia metadata; "
+                    "treating source inertia as missing."
+                )
+            member_path = members.get(archive_member) if archive_member else None
             assets[identity] = Asset(
                 identity=identity,
                 name=name,
-                archive_member=members.get(archive_member) if archive_member else None,
+                archive_member=member_path,
                 mesh_name=f"mesh_{stable_id}",
                 material_name=material_name,
                 mass=mass,
-                mass_is_fallback=mass_is_fallback,
+                mass_source="metadata" if mass is not None else "missing",
                 rgba=rgba,
+                center_of_mass=center_of_mass,
+                inertia=inertia,
+                inertia_source="metadata" if inertia is not None else "missing",
+                geometry_sha256=member_hashes.get(member_path) if member_path else None,
+            )
+
+    _validate_identity_mapping(assets)
+    used_members = {
+        asset.archive_member for asset in assets.values() if asset.archive_member
+    }
+    for member in sorted(members):
+        if members[member] not in used_members:
+            warnings.append(
+                f"STL '{member}' in the geometry ZIP did not match any part identity."
             )
 
     return assets, members
+
+
+def _validate_identity_mapping(assets: dict[Identity, Asset]) -> None:
+    """Validate that identity keys map deterministically to unique mesh assets."""
+    mesh_owners: dict[str, Identity] = {}
+    member_owners: dict[str, Identity] = {}
+    for identity, asset in assets.items():
+        if not identity.document_id or not identity.element_id or not identity.part_id:
+            raise ExportError(
+                "Part identity is missing a required document, element, or part identifier."
+            )
+        previous_identity = mesh_owners.get(asset.mesh_name)
+        if previous_identity is not None and previous_identity != identity:
+            raise ExportError(
+                f"Mesh name collision '{asset.mesh_name}' for distinct part identities."
+            )
+        mesh_owners[asset.mesh_name] = identity
+        if asset.archive_member is not None:
+            previous_member_owner = member_owners.get(asset.archive_member)
+            if previous_member_owner is not None and previous_member_owner != identity:
+                raise ExportError(
+                    f"Geometry ZIP member '{asset.archive_member}' is assigned to multiple identities."
+                )
+            member_owners[asset.archive_member] = identity
+            if not asset.geometry_sha256:
+                raise ExportError(
+                    f"Missing geometry hash for ZIP member '{asset.archive_member}'."
+                )
 
 
 def _occurrences(

@@ -1,0 +1,754 @@
+{
+  "assets": [
+    {
+      "archiveMember": "Robot - Stud.stl",
+      "centerOfMassM": null,
+      "geometrySha256": "6e7390a53514f84ec6255d99198eb243f04550b0de4387583ce5ca861319ef31",
+      "identity": {
+        "configuration": "default",
+        "documentId": "e91e36c63cca54bfbdc0405b",
+        "documentVersion": "",
+        "elementId": "9dfac1a50de4d157865692b7",
+        "isStandardContent": false,
+        "microversion": "1029afb2cc37676ac88b0fc0",
+        "partId": "JHD"
+      },
+      "inertiaFull": null,
+      "inertiaSource": "missing",
+      "massKg": null,
+      "massSource": "missing",
+      "materialName": "mat_be29252b30",
+      "meshName": "mesh_03fc3540d7ab",
+      "partName": "Stud",
+      "rgba": [
+        0.615686274509804,
+        0.8117647058823529,
+        0.9294117647058824,
+        1.0
+      ]
+    },
+    {
+      "archiveMember": "Robot - Rack.stl",
+      "centerOfMassM": null,
+      "geometrySha256": "63a84396c7b71f29e42c5378a79b4638408f4062a982594f5986adf1ddcc13ac",
+      "identity": {
+        "configuration": "default",
+        "documentId": "e91e36c63cca54bfbdc0405b",
+        "documentVersion": "",
+        "elementId": "04e9373af621278a01c09fde",
+        "isStandardContent": false,
+        "microversion": "1029afb2cc37676ac88b0fc0",
+        "partId": "JHD"
+      },
+      "inertiaFull": null,
+      "inertiaSource": "missing",
+      "massKg": 0.017239191328000013,
+      "massSource": "metadata",
+      "materialName": "mat_be29252b30",
+      "meshName": "mesh_13d927eda8f7",
+      "partName": "Rack",
+      "rgba": [
+        0.615686274509804,
+        0.8117647058823529,
+        0.9294117647058824,
+        1.0
+      ]
+    },
+    {
+      "archiveMember": "Robot - Small Pinion.stl",
+      "centerOfMassM": null,
+      "geometrySha256": "de3e1df6f1539c94fd9198a7c90df603ea29549bbdc12b37121214d001a37317",
+      "identity": {
+        "configuration": "default",
+        "documentId": "e91e36c63cca54bfbdc0405b",
+        "documentVersion": "",
+        "elementId": "f3af82fb0a99afbafc918c7b",
+        "isStandardContent": false,
+        "microversion": "1029afb2cc37676ac88b0fc0",
+        "partId": "JHD"
+      },
+      "inertiaFull": null,
+      "inertiaSource": "missing",
+      "massKg": 0.001656113416180397,
+      "massSource": "metadata",
+      "materialName": "mat_be29252b30",
+      "meshName": "mesh_1fc8517ff83f",
+      "partName": "Small Pinion",
+      "rgba": [
+        0.615686274509804,
+        0.8117647058823529,
+        0.9294117647058824,
+        1.0
+      ]
+    },
+    {
+      "archiveMember": "Robot - TestComponent.stl",
+      "centerOfMassM": null,
+      "geometrySha256": "88ad0ca361abcd03c52ffdb322a8a30469d1d2ee2a54bd459fd2987c120456b8",
+      "identity": {
+        "configuration": "TestCheckbox=false",
+        "documentId": "642e071aced29f66b5c03e97",
+        "documentVersion": "1d26bec1e8e23ab57dc8f321",
+        "elementId": "60bd3f1b85c8e35cc203f0be",
+        "isStandardContent": false,
+        "microversion": "e7f30ec5ed65407333196a88",
+        "partId": "JHD"
+      },
+      "inertiaFull": null,
+      "inertiaSource": "missing",
+      "massKg": null,
+      "massSource": "missing",
+      "materialName": "mat_0331200fdc",
+      "meshName": "mesh_56b16ec6b833",
+      "partName": "TestComponent",
+      "rgba": [
+        1.0,
+        0.7568627450980392,
+        0.054901960784313725,
+        1.0
+      ]
+    },
+    {
+      "archiveMember": "Robot - Wheel (1).stl",
+      "centerOfMassM": null,
+      "geometrySha256": "7df6080b025491e0523a64b2331cac97b45b43d93a427b242902b9582747645f",
+      "identity": {
+        "configuration": "List_U9vrYKEYNDO9zp=Spicy",
+        "documentId": "e91e36c63cca54bfbdc0405b",
+        "documentVersion": "",
+        "elementId": "3177f86693ebc69db9aedd58",
+        "isStandardContent": false,
+        "microversion": "1029afb2cc37676ac88b0fc0",
+        "partId": "JHD"
+      },
+      "inertiaFull": null,
+      "inertiaSource": "missing",
+      "massKg": 0.3283108432777188,
+      "massSource": "metadata",
+      "materialName": "mat_be29252b30",
+      "meshName": "mesh_67baacd971a0",
+      "partName": "Wheel",
+      "rgba": [
+        0.615686274509804,
+        0.8117647058823529,
+        0.9294117647058824,
+        1.0
+      ]
+    },
+    {
+      "archiveMember": "Robot - rack.stl",
+      "centerOfMassM": null,
+      "geometrySha256": "a0a1fc45ab761940dac779dac5fe7d9997c853c6beecd45395f05f2560415c8f",
+      "identity": {
+        "configuration": "default",
+        "documentId": "e91e36c63cca54bfbdc0405b",
+        "documentVersion": "",
+        "elementId": "35cfe484527bdeda83496410",
+        "isStandardContent": false,
+        "microversion": "1029afb2cc37676ac88b0fc0",
+        "partId": "JHD"
+      },
+      "inertiaFull": null,
+      "inertiaSource": "missing",
+      "massKg": 0.01582393163101121,
+      "massSource": "metadata",
+      "materialName": "mat_be29252b30",
+      "meshName": "mesh_7c90a2f229d4",
+      "partName": "rack",
+      "rgba": [
+        0.615686274509804,
+        0.8117647058823529,
+        0.9294117647058824,
+        1.0
+      ]
+    },
+    {
+      "archiveMember": "Robot - Body.stl",
+      "centerOfMassM": null,
+      "geometrySha256": "016c6c846fd7aba192cf03588cf3ab1af14d7b17b96a0e885b6c1c6cbc1a163b",
+      "identity": {
+        "configuration": "default",
+        "documentId": "e91e36c63cca54bfbdc0405b",
+        "documentVersion": "",
+        "elementId": "121b72b74aacbcffed4d1ab2",
+        "isStandardContent": false,
+        "microversion": "1029afb2cc37676ac88b0fc0",
+        "partId": "JHD"
+      },
+      "inertiaFull": null,
+      "inertiaSource": "missing",
+      "massKg": 0.7160963112184602,
+      "massSource": "metadata",
+      "materialName": "mat_be29252b30",
+      "meshName": "mesh_a0319b408705",
+      "partName": "Body",
+      "rgba": [
+        0.615686274509804,
+        0.8117647058823529,
+        0.9294117647058824,
+        1.0
+      ]
+    },
+    {
+      "archiveMember": "Robot - TestComponent (2).stl",
+      "centerOfMassM": null,
+      "geometrySha256": "e1f93bd11f92da88528e1f63955d3d5b879054cd0e6707f14497a3b6a1aabd1c",
+      "identity": {
+        "configuration": "TestCheckbox=true",
+        "documentId": "642e071aced29f66b5c03e97",
+        "documentVersion": "1d26bec1e8e23ab57dc8f321",
+        "elementId": "60bd3f1b85c8e35cc203f0be",
+        "isStandardContent": false,
+        "microversion": "e7f30ec5ed65407333196a88",
+        "partId": "JHD"
+      },
+      "inertiaFull": null,
+      "inertiaSource": "missing",
+      "massKg": null,
+      "massSource": "missing",
+      "materialName": "mat_0331200fdc",
+      "meshName": "mesh_b00f2ba1c4c5",
+      "partName": "TestComponent",
+      "rgba": [
+        1.0,
+        0.7568627450980392,
+        0.054901960784313725,
+        1.0
+      ]
+    },
+    {
+      "archiveMember": "Robot - Wheel.stl",
+      "centerOfMassM": null,
+      "geometrySha256": "7df6080b025491e0523a64b2331cac97b45b43d93a427b242902b9582747645f",
+      "identity": {
+        "configuration": "List_U9vrYKEYNDO9zp=Default",
+        "documentId": "e91e36c63cca54bfbdc0405b",
+        "documentVersion": "",
+        "elementId": "3177f86693ebc69db9aedd58",
+        "isStandardContent": false,
+        "microversion": "1029afb2cc37676ac88b0fc0",
+        "partId": "JHD"
+      },
+      "inertiaFull": null,
+      "inertiaSource": "missing",
+      "massKg": 0.32831084327771876,
+      "massSource": "metadata",
+      "materialName": "mat_be29252b30",
+      "meshName": "mesh_d4ec896b8545",
+      "partName": "Wheel",
+      "rgba": [
+        0.615686274509804,
+        0.8117647058823529,
+        0.9294117647058824,
+        1.0
+      ]
+    },
+    {
+      "archiveMember": "Robot - Pinion.stl",
+      "centerOfMassM": [
+        -9.275898875493391e-05,
+        -6.568043558369108e-19,
+        -0.000158605697948374
+      ],
+      "geometrySha256": "9969bc64299f974a8996092ac8bcb8547b5aa64306f8e87298420a80ce42bc61",
+      "identity": {
+        "configuration": "default",
+        "documentId": "e91e36c63cca54bfbdc0405b",
+        "documentVersion": "",
+        "elementId": "751fd505884f0e10ec0376f3",
+        "isStandardContent": false,
+        "microversion": "1029afb2cc37676ac88b0fc0",
+        "partId": "JHD"
+      },
+      "inertiaFull": [
+        4.849589090565685e-06,
+        7.330444349231575e-06,
+        4.91951902648989e-06,
+        0.0,
+        6.215836475847608e-08,
+        0.0
+      ],
+      "inertiaSource": "metadata",
+      "massKg": 0.09071847360000002,
+      "massSource": "metadata",
+      "materialName": "mat_be29252b30",
+      "meshName": "mesh_f21c3fb7a40a",
+      "partName": "Pinion",
+      "rgba": [
+        0.615686274509804,
+        0.8117647058823529,
+        0.9294117647058824,
+        1.0
+      ]
+    }
+  ],
+  "mates": [
+    {
+      "child": "occ_0001",
+      "joint": null,
+      "mateType": "FASTENED",
+      "name": "Fastened 5",
+      "parent": "occ_0010"
+    },
+    {
+      "child": "occ_0002",
+      "joint": null,
+      "mateType": "FASTENED",
+      "name": "Fastened 3",
+      "parent": "occ_0006"
+    },
+    {
+      "child": "occ_0003",
+      "joint": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "jointType": "slide",
+        "limits": [
+          -0.1524,
+          0.0
+        ],
+        "position": [
+          3.938711082154659e-18,
+          -1.312903694051553e-18,
+          0.050800000000000005
+        ]
+      },
+      "mateType": "SLIDER",
+      "name": "dof_upper_rack",
+      "parent": "occ_0010"
+    },
+    {
+      "child": "occ_0006",
+      "joint": {
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "jointType": "hinge",
+        "limits": null,
+        "position": [
+          0.0,
+          -0.012700000000000001,
+          3.888253587292846e-18
+        ]
+      },
+      "mateType": "REVOLUTE",
+      "name": "dof_wheel_left",
+      "parent": "occ_0010"
+    },
+    {
+      "child": "occ_0007",
+      "joint": {
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "jointType": "hinge",
+        "limits": null,
+        "position": [
+          0.0,
+          -0.012700000000000001,
+          3.888253587292846e-18
+        ]
+      },
+      "mateType": "REVOLUTE",
+      "name": "dof_wheel_right",
+      "parent": "occ_0010"
+    },
+    {
+      "child": "occ_0008",
+      "joint": {
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "jointType": "hinge",
+        "limits": null,
+        "position": [
+          0.0,
+          0.006350000000000001,
+          7.776507174585694e-19
+        ]
+      },
+      "mateType": "REVOLUTE",
+      "name": "dof_pinion",
+      "parent": "occ_0010"
+    },
+    {
+      "child": "occ_0009",
+      "joint": null,
+      "mateType": "FASTENED",
+      "name": "Fastened 4",
+      "parent": "occ_0007"
+    },
+    {
+      "child": "occ_0012",
+      "joint": {
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "jointType": "hinge",
+        "limits": null,
+        "position": [
+          0.0,
+          0.006350000000000001,
+          3.888253587292847e-19
+        ]
+      },
+      "mateType": "REVOLUTE",
+      "name": "dof_secondary",
+      "parent": "occ_0010"
+    },
+    {
+      "child": "occ_0017",
+      "joint": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "jointType": "slide",
+        "limits": [
+          -0.045720000000000004,
+          0.0
+        ],
+        "position": [
+          3.938711082154659e-18,
+          -1.312903694051553e-18,
+          0.050800000000000005
+        ]
+      },
+      "mateType": "SLIDER",
+      "name": "dof_rack",
+      "parent": "occ_0010"
+    },
+    {
+      "child": "occ_0022",
+      "joint": null,
+      "mateType": "REVOLUTE",
+      "name": "Revolute 1",
+      "parent": "occ_0023"
+    }
+  ],
+  "occurrences": [
+    {
+      "asset": "mesh_7c90a2f229d4",
+      "key": "occ_0001",
+      "parent": "occ_0010",
+      "transform": [
+        0.9999999995491203,
+        3.002927327406965e-05,
+        1.1561492804500747e-11,
+        -0.06643867950953607,
+        3.0029273273649976e-05,
+        -0.999999999549123,
+        -1.1007791912214547e-09,
+        -0.008176829919014918,
+        1.1528190235322459e-11,
+        1.1007783433541504e-09,
+        -1.0000000000000013,
+        -0.030991140927881158,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "asset": "mesh_03fc3540d7ab",
+      "key": "occ_0002",
+      "parent": "occ_0006",
+      "transform": [
+        -1.1561308610743835e-11,
+        0.9999999995491213,
+        -3.0029273273649996e-05,
+        -0.07618188046164925,
+        1.1007787930422464e-09,
+        3.0029273273594485e-05,
+        0.9999999995491213,
+        0.06908967079427188,
+        1.0,
+        1.1528333780334879e-11,
+        -1.1007792352611436e-09,
+        -0.0014692230887621421,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "asset": "mesh_13d927eda8f7",
+      "key": "occ_0003",
+      "parent": "occ_0010",
+      "transform": [
+        -3.002927327356435e-05,
+        1.1560865355738188e-11,
+        -0.9999999995491209,
+        -0.07618051362598853,
+        0.9999999995491241,
+        -1.1007787546642467e-09,
+        -3.0029273274069592e-05,
+        0.023572877641065578,
+        -1.1007779067780988e-09,
+        -1.0000000000000004,
+        -1.1528550658941992e-11,
+        0.047102694885626746,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "asset": "mesh_67baacd971a0",
+      "key": "occ_0006",
+      "parent": "occ_0010",
+      "transform": [
+        0.9999999995491214,
+        -3.0029273273650023e-05,
+        -1.156130861074384e-11,
+        -0.07618149908987867,
+        3.0029273274069613e-05,
+        0.9999999995491223,
+        1.1007787930422468e-09,
+        0.05638967079999802,
+        1.1528499983158819e-11,
+        -1.1007787415388874e-09,
+        1.0000000000000004,
+        -0.0014692230747822554,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "asset": "mesh_d4ec896b8545",
+      "key": "occ_0007",
+      "parent": "occ_0010",
+      "transform": [
+        0.9999999995491203,
+        3.002927327406965e-05,
+        1.1561555587519232e-11,
+        -0.07617838404566339,
+        3.0029273273649976e-05,
+        -0.999999999549123,
+        -1.1007791912195694e-09,
+        -0.04734391560762227,
+        1.1528253018340972e-11,
+        1.1007783433541504e-09,
+        -1.0000000000000013,
+        -0.0014692229605945233,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "asset": "mesh_f21c3fb7a40a",
+      "key": "occ_0008",
+      "parent": "occ_0010",
+      "transform": [
+        -3.002927327367799e-05,
+        1.1562581722406104e-11,
+        -0.9999999995491327,
+        -0.0761799415681858,
+        0.9999999995491333,
+        -1.1007768416253603e-09,
+        -3.0029273273113333e-05,
+        0.004522877635674918,
+        -1.1007775933850158e-09,
+        -1.0,
+        -1.1529488657327436e-11,
+        0.034402694906596566,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "asset": "mesh_03fc3540d7ab",
+      "key": "occ_0009",
+      "parent": "occ_0007",
+      "transform": [
+        -1.1561470116554925e-11,
+        -0.999999999549118,
+        3.002927327460039e-05,
+        -0.07617800267389281,
+        1.1007781877429639e-09,
+        -3.002927327311926e-05,
+        -0.999999999549126,
+        -0.06004391560189613,
+        1.000000000000004,
+        -1.1528338459172157e-11,
+        1.1007793468333287e-09,
+        -0.0014692229466146435,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "asset": "mesh_a0319b408705",
+      "key": "occ_0010",
+      "parent": null,
+      "transform": [
+        -3.002927327365001e-05,
+        -0.999999999549121,
+        -1.156130861074384e-11,
+        -0.0761799415677711,
+        0.9999999995491219,
+        -3.00292732740696e-05,
+        1.1007787930422468e-09,
+        0.004522877596187875,
+        -1.100778741538887e-09,
+        -1.1528499983158812e-11,
+        1.0000000000000004,
+        -0.0014692230176883876,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "asset": "mesh_1fc8517ff83f",
+      "key": "occ_0012",
+      "parent": "occ_0010",
+      "transform": [
+        -3.0029273273514914e-05,
+        1.1560408336991948e-11,
+        -0.9999999995491176,
+        -0.08964992123786832,
+        0.9999999995491209,
+        -1.100779809298603e-09,
+        -3.0029273273409103e-05,
+        -0.008947911045703005,
+        -1.1007806423557508e-09,
+        -0.9999999999999998,
+        -1.152689268268815e-11,
+        0.034402694921269183,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "asset": "mesh_b00f2ba1c4c5",
+      "key": "occ_0013",
+      "parent": null,
+      "transform": [
+        0.9921184251037489,
+        0.12530375321456838,
+        -1.4375128028220409e-08,
+        -0.08417512172651823,
+        -0.1253037532145684,
+        0.992118425103749,
+        2.5435631032537356e-11,
+        -0.11389014560785025,
+        1.4265016572980351e-08,
+        1.7760222328704466e-09,
+        1.0,
+        -0.01929917882680136,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "asset": "mesh_13d927eda8f7",
+      "key": "occ_0017",
+      "parent": "occ_0010",
+      "transform": [
+        3.0029273273057774e-05,
+        -1.1561338254929247e-11,
+        -0.999999999549134,
+        -0.07618051362584102,
+        -0.9999999995491385,
+        1.100778754602384e-09,
+        -3.002927327406999e-05,
+        0.0235728776270857,
+        1.1007790002668424e-09,
+        1.0000000000000033,
+        -1.1535603827251018e-11,
+        0.03440269488562709,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "asset": "mesh_56b16ec6b833",
+      "key": "occ_0022",
+      "parent": "occ_0023",
+      "transform": [
+        0.8660254037844421,
+        0.5000000000000022,
+        -5.3028761936245494e-17,
+        0.04909861548580837,
+        -0.5000000000000022,
+        0.8660254037844421,
+        3.0616169978683984e-17,
+        -0.05091591479270181,
+        6.123233995736796e-17,
+        2.2364546261108774e-31,
+        1.0,
+        -0.00494112038944711,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "asset": "mesh_56b16ec6b833",
+      "key": "occ_0023",
+      "parent": null,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.04909861548580837,
+        0.0,
+        1.0,
+        0.0,
+        -0.05091591479270181,
+        0.0,
+        0.0,
+        1.0,
+        -0.030341120389447113,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "warnings": [
+    "Part name for '1f0efbc4c0af2bac61438350' came from the assembly instance.",
+    "Part 'Stud' (e91e36c63cca54bfbdc0405b/9dfac1a50de4d157865692b7/JHD) has no usable source mass; it is exported without mass instead of using a placeholder value.",
+    "Part 'TestComponent' (642e071aced29f66b5c03e97/60bd3f1b85c8e35cc203f0be/JHD) has no usable source mass; it is exported without mass instead of using a placeholder value.",
+    "Part 'TestComponent' (642e071aced29f66b5c03e97/24791aa70a2084328c001160/JKD) has no usable source mass; it is exported without mass instead of using a placeholder value.",
+    "Part 'TestComponent' (642e071aced29f66b5c03e97/60bd3f1b85c8e35cc203f0be/JHD) has no usable source mass; it is exported without mass instead of using a placeholder value.",
+    "Part 'Countersunk Bolt #10-24 x 0.25' (bcd39df52bab78c0b9f19c14/1f0efbc4c0af2bac61438350/JHD) has no usable source mass; it is exported without mass instead of using a placeholder value.",
+    "Unsupported mate relation 'Rack and pinion 1' of type 'RACK_AND_PINION' was not converted.",
+    "Unsupported mate relation 'Gear ratio' of type 'GEAR' was not converted.",
+    "Unsupported mate relation 'Linear 1' of type 'LINEAR' was not converted."
+  ]
+}

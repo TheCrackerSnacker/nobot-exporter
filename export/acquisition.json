@@ -1,0 +1,39 @@
+{
+  "geometry": {
+    "file": "Robot.zip",
+    "sha256": "3c279323083f952cce76eba997001e195c76000ed3c8c9c1c24ae0c2bad141ec",
+    "stlCount": 12
+  },
+  "outputs": {
+    "assembly": {
+      "file": "assembly.json",
+      "sha256": "0943e25fb6d6c331bd25e680ed1a2d889cad8930ae73bd3240d41220704f95e0"
+    },
+    "metadata": {
+      "file": "metadata.json",
+      "sha256": "1d74fb9303d4e3593e3f20aae8c603f821e9867c21da874abda682b63e9a6ce4"
+    }
+  },
+  "requests": [
+    {
+      "name": "assembly",
+      "params": {
+        "includeMateFeatures": "true"
+      },
+      "path": "/api/assemblies/d/e91e36c63cca54bfbdc0405b/w/75d71b4a23595941e0bd4c86/e/d906dc673fe307f1dceaff19"
+    },
+    {
+      "name": "metadata",
+      "params": {},
+      "path": "/api/metadata/d/e91e36c63cca54bfbdc0405b/w/75d71b4a23595941e0bd4c86/e/d906dc673fe307f1dceaff19/assembly-debug"
+    }
+  ],
+  "target": {
+    "configuration": null,
+    "documentId": "e91e36c63cca54bfbdc0405b",
+    "elementId": "d906dc673fe307f1dceaff19",
+    "url": "https://cad.onshape.com/documents/e91e36c63cca54bfbdc0405b/w/75d71b4a23595941e0bd4c86/e/d906dc673fe307f1dceaff19",
+    "wvmId": "75d71b4a23595941e0bd4c86",
+    "wvmType": "w"
+  }
+}

@@ -104,6 +104,48 @@ def write_mjcf(
     for values in children.values():
         values.sort()
 
+    subtree_mass_memo: dict[str, bool] = {}
+
+    def subtree_has_source_mass(key: str) -> bool:
+        known = subtree_mass_memo.get(key)
+        if known is not None:
+            return known
+        occurrence = occurrence_map[key]
+        has_mass = occurrence.asset is not None and occurrence.asset.mass is not None
+        if not has_mass:
+            has_mass = any(subtree_has_source_mass(child) for child in children.get(key, []))
+        subtree_mass_memo[key] = has_mass
+        return has_mass
+
+    missing_mass_assets: dict[str, dict[str, str]] = {}
+    missing_inertia_assets: dict[str, dict[str, str]] = {}
+    source_inertia_assets: dict[str, dict[str, str]] = {}
+    static_roots_without_mass: list[str] = []
+
+    for occurrence in occurrences:
+        asset = occurrence.asset
+        if asset is None:
+            continue
+        identity = (
+            f"{asset.identity.document_id}/{asset.identity.element_id}/"
+            f"{asset.identity.part_id}/{asset.identity.configuration}"
+        )
+        if asset.mass is None:
+            missing_mass_assets[asset.mesh_name] = {
+                "identity": identity,
+                "part": asset.name,
+            }
+        if asset.inertia is None:
+            missing_inertia_assets[asset.mesh_name] = {
+                "identity": identity,
+                "part": asset.name,
+            }
+        else:
+            source_inertia_assets[asset.mesh_name] = {
+                "identity": identity,
+                "part": asset.name,
+            }
+
     def add_body(parent_xml: ET.Element, key: str, parent_transform: np.ndarray | None) -> None:
         occurrence = occurrence_map[key]
         global_transform = occurrence.transform
@@ -121,27 +163,55 @@ def write_mjcf(
                 "quat": _fmt(quaternion_from_matrix(local_transform)),
             },
         )
+        asset = occurrence.asset
         if parent_transform is None and not root_bodies_static:
-            ET.SubElement(body, "freejoint")
+            if subtree_has_source_mass(key):
+                ET.SubElement(body, "freejoint")
+            else:
+                static_roots_without_mass.append(key)
+                model_data.warnings.append(
+                    f"Root body '{key}' has no source mass in its subtree; its free joint "
+                    "was omitted and it is exported static instead of inventing mass."
+                )
         mate = model_data.mate_for_child.get(key)
         if mate is not None and mate.mate_type is not MateType.FASTENED:
-            joint_attributes = _joint_attributes(mate, key)
-            if joint_attributes is not None:
-                ET.SubElement(body, "joint", joint_attributes)
-            else:
+            if asset is not None and asset.mass is None:
                 model_data.warnings.append(
-                    f"Mate '{mate.name}' was exported as a fixed attachment because "
-                    "the mate has no usable connector data."
+                    f"Joint for mate '{mate.name}' on body '{key}' was omitted because "
+                    f"part '{asset.name}' has no source mass; it is exported as a fixed attachment."
                 )
-        asset = occurrence.asset
+            else:
+                joint_attributes = _joint_attributes(mate, key)
+                if joint_attributes is not None:
+                    ET.SubElement(body, "joint", joint_attributes)
+                else:
+                    model_data.warnings.append(
+                        f"Mate '{mate.name}' was exported as a fixed attachment because "
+                        "the mate has no usable connector data."
+                    )
         if asset is not None:
+            if asset.inertia is not None and asset.mass is not None:
+                ET.SubElement(
+                    body,
+                    "inertial",
+                    {
+                        "pos": _fmt(asset.center_of_mass or (0.0, 0.0, 0.0)),
+                        "mass": f"{asset.mass:.12g}",
+                        "fullinertia": _fmt(asset.inertia),
+                    },
+                )
+                geom_mass = 0.0
+            elif asset.mass is not None:
+                geom_mass = asset.mass
+            else:
+                geom_mass = 0.0
             attributes = {
                 "name": "geom_" + key,
                 "type": "mesh",
                 "mesh": asset.mesh_name,
                 "contype": "0",
                 "conaffinity": "0",
-                "mass": f"{asset.mass:.12g}",
+                "mass": f"{geom_mass:.12g}",
                 "density": "0",
             }
             if asset.material_name:
@@ -149,11 +219,16 @@ def write_mjcf(
             ET.SubElement(body, "geom", attributes)
             if asset.mesh_name not in inertia_warnings:
                 inertia_warnings.add(asset.mesh_name)
-                mass_source = "fallback" if asset.mass_is_fallback else "source"
-                model_data.warnings.append(
-                    f"Inertia for part '{asset.name}' uses MuJoCo's "
-                    f"uniform mesh density assumption with the {mass_source} mass."
-                )
+                if asset.mass is None:
+                    model_data.warnings.append(
+                        f"Source mass is missing for part '{asset.name}'; "
+                        "its geometry is exported massless."
+                    )
+                elif asset.inertia is None:
+                    model_data.warnings.append(
+                        f"Source inertia is missing for part '{asset.name}'; MuJoCo approximates "
+                        "inertia from mesh geometry and the source mass."
+                    )
         for child_key in children.get(key, []):
             add_body(body, child_key, global_transform)
 
@@ -180,6 +255,10 @@ def write_mjcf(
         "occurrences_exported": len(occurrences),
         "unique_meshes": len(used_assets),
         "joints_exported": sum(1 for element in model.iter("joint")),
+        "missing_mass": [missing_mass_assets[key] for key in sorted(missing_mass_assets)],
+        "missing_inertia": [missing_inertia_assets[key] for key in sorted(missing_inertia_assets)],
+        "source_inertia": [source_inertia_assets[key] for key in sorted(source_inertia_assets)],
+        "static_roots_without_mass": sorted(static_roots_without_mass),
         "warnings": model_data.warnings,
     }
 
@@ -351,21 +430,146 @@ def write_scene(
     return scene_path
 
 
+def _validate_vector(element: ET.Element, attribute: str, size: int, label: str) -> None:
+    raw = element.get(attribute)
+    if raw is None:
+        raise ExportError(f"{label} is missing attribute '{attribute}'.")
+    try:
+        values = [float(value) for value in raw.split()]
+    except ValueError as exc:
+        raise ExportError(f"{label} attribute '{attribute}' is not numeric.") from exc
+    if len(values) != size or not all(math.isfinite(value) for value in values):
+        raise ExportError(
+            f"{label} attribute '{attribute}' must contain {size} finite numbers."
+        )
+
+
+def _validate_structure(root: ET.Element, xml_path: Path) -> None:
+    mesh_names: set[str] = set()
+    for mesh in root.findall("./asset/mesh"):
+        name = str(mesh.get("name") or "")
+        if not name:
+            raise ExportError("A mesh asset has no name.")
+        if name in mesh_names:
+            raise ExportError(f"Duplicate mesh asset name: '{name}'.")
+        mesh_names.add(name)
+        mesh_file = mesh.get("file")
+        if not mesh_file:
+            raise ExportError(f"Mesh '{name}' has no file path.")
+        path = (xml_path.parent / mesh_file).resolve()
+        if not path.is_file():
+            raise ExportError(f"Mesh file does not exist: '{path}'.")
+
+    material_names: set[str] = set()
+    for material in root.findall("./asset/material"):
+        name = str(material.get("name") or "")
+        if not name:
+            raise ExportError("A material asset has no name.")
+        if name in material_names:
+            raise ExportError(f"Duplicate material asset name: '{name}'.")
+        material_names.add(name)
+        if material.get("rgba") is not None:
+            _validate_vector(material, "rgba", 4, f"Material '{name}'")
+
+    body_names: set[str] = set()
+    for body in root.findall(".//body"):
+        name = str(body.get("name") or "")
+        if not name:
+            continue
+        if name in body_names:
+            raise ExportError(f"Duplicate body name: '{name}'.")
+        body_names.add(name)
+
+    geom_names: set[str] = set()
+    for geom in root.findall(".//geom"):
+        name = str(geom.get("name") or "")
+        if name:
+            if name in geom_names:
+                raise ExportError(f"Duplicate geom name: '{name}'.")
+            geom_names.add(name)
+        mesh_name = geom.get("mesh")
+        if mesh_name is not None and mesh_name not in mesh_names:
+            raise ExportError(
+                f"Geom '{name}' references unknown mesh asset '{mesh_name}'."
+            )
+        if geom.get("mass") is not None:
+            try:
+                mass = float(str(geom.get("mass")))
+            except ValueError as exc:
+                raise ExportError(f"Geom '{name}' has a non-numeric mass.") from exc
+            if not math.isfinite(mass) or mass < 0:
+                raise ExportError(f"Geom '{name}' mass must be finite and non-negative.")
+
+    for inertial in root.findall(".//inertial"):
+        pos = inertial.get("pos")
+        if pos is not None:
+            _validate_vector(inertial, "pos", 3, "Inertial")
+        mass_raw = inertial.get("mass")
+        try:
+            mass = float(str(mass_raw))
+        except (TypeError, ValueError) as exc:
+            raise ExportError("Inertial mass must be finite and positive.") from exc
+        if not math.isfinite(mass) or mass <= 0:
+            raise ExportError("Inertial mass must be finite and positive.")
+        if inertial.get("fullinertia") is not None:
+            _validate_vector(inertial, "fullinertia", 6, "Inertial")
+            ixx, iyy, izz = (
+                float(value) for value in str(inertial.get("fullinertia")).split()[:3]
+            )
+            if min(ixx, iyy, izz) <= 0:
+                raise ExportError("Inertial fullinertia diagonal must be positive.")
+            if ixx + iyy < izz or ixx + izz < iyy or iyy + izz < ixx:
+                raise ExportError("Inertial fullinertia violates the triangle inequality.")
+        elif inertial.get("diaginertia") is not None:
+            _validate_vector(inertial, "diaginertia", 3, "Inertial")
+            values = [float(value) for value in str(inertial.get("diaginertia")).split()]
+            if min(values) <= 0:
+                raise ExportError("Inertial diaginertia must be positive.")
+
+    joint_names: set[str] = set()
+    for joint in root.findall(".//joint"):
+        name = str(joint.get("name") or "")
+        if not name:
+            raise ExportError("A joint has no name.")
+        if name in joint_names:
+            raise ExportError(f"Duplicate joint name: '{name}'.")
+        joint_names.add(name)
+        joint_type = joint.get("type")
+        if joint_type not in {"hinge", "slide", "ball"}:
+            raise ExportError(f"Joint '{name}' has unsupported type '{joint_type}'.")
+        if joint_type in {"hinge", "slide"}:
+            _validate_vector(joint, "axis", 3, f"Joint '{name}'")
+            axis = [float(value) for value in str(joint.get("axis")).split()]
+            if sum(value * value for value in axis) <= 1e-18:
+                raise ExportError(f"Joint '{name}' has a zero axis.")
+        if joint.get("pos") is not None:
+            _validate_vector(joint, "pos", 3, f"Joint '{name}'")
+        if joint.get("limited") == "true" or joint.get("range") is not None:
+            _validate_vector(joint, "range", 2, f"Joint '{name}'")
+            low, high = (float(value) for value in str(joint.get("range")).split())
+            if low > high:
+                raise ExportError(f"Joint '{name}' has a range with low > high.")
+        elif joint.get("limited") not in (None, "false"):
+            raise ExportError(f"Joint '{name}' has invalid 'limited' value.")
+
+    for include in root.findall("./include"):
+        include_file = include.get("file")
+        if not include_file:
+            raise ExportError("Scene include has no file path.")
+        path = (xml_path.parent / include_file).resolve()
+        if not path.is_file():
+            raise ExportError(f"Included model does not exist: '{path}'.")
+
+
 def validate_xml(xml_path: Path) -> None:
-    """Check XML syntax and that every mesh reference has a local file."""
+    """Check MJCF structure, assets, joints, limits, and that mesh files exist."""
     try:
         root = ET.parse(xml_path).getroot()
     except (OSError, ET.ParseError) as exc:
         raise ExportError(f"Generated MJCF is not valid XML: {exc}") from exc
     if root.tag != "mujoco":
         raise ExportError("Generated XML root element is not mujoco.")
-    for mesh in root.findall("./asset/mesh"):
-        mesh_file = mesh.get("file")
-        if not mesh_file:
-            raise ExportError(f"Mesh '{mesh.get('name', '')}' has no file path.")
-        path = (xml_path.parent / mesh_file).resolve()
-        if not path.is_file():
-            raise ExportError(f"Mesh file does not exist: '{path}'.")
+    _validate_structure(root, xml_path)
     try:
         import mujoco  # type: ignore[import-not-found]
     except ImportError:

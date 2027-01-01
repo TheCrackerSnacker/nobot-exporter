@@ -1,8 +1,8 @@
 {
   "requestInfo": {
+    "partId": "",
     "documentId": "e91e36c63cca54bfbdc0405b",
     "elementId": "d906dc673fe307f1dceaff19",
-    "partId": "",
     "wvmType": "w",
     "wvmId": "75d71b4a23595941e0bd4c86",
     "itemId": null,
@@ -11,7 +11,7 @@
   },
   "propertyIdToValue": {
     "57f3fb8efa3416c06701d60d": "Robot",
-    "57f3fb8efa3416c06701d629": "2026-12-16T21:19:45.532Z",
+    "57f3fb8efa3416c06701d629": "2026-12-30T04:10:46.811Z",
     "57f3fb8efa3416c06701d62a": "[\"689138dd6e02aa60ec863f80\"]",
     "57f3fb8efa3416c06701d626": null
   },
@@ -30,9 +30,9 @@
   "children": [
     {
       "requestInfo": {
+        "partId": "JHD",
         "documentId": "e91e36c63cca54bfbdc0405b",
         "elementId": "121b72b74aacbcffed4d1ab2",
-        "partId": "JHD",
         "wvmType": "w",
         "wvmId": "75d71b4a23595941e0bd4c86",
         "itemId": null,
@@ -41,8 +41,8 @@
       },
       "propertyIdToValue": {
         "57f3fb8efa3416c06701d60d": "Body",
-        "57f3fb8efa3416c06701d615": "{\"id\":\"ABS\",\"libraryName\":\"Onshape Material Library\",\"libraryReference\":{\"elementId\":\"6bbab304a1f64e7d640a2d7d\",\"versionId\":\"7e0317fdf97739c9457998f0\",\"elementMicroversionId\":\"b722224aa714b6346c7e8278\",\"documentId\":\"2718281828459eacfeeda11f\"},\"properties\":[{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"COMPRESSIVE_YIELD_STRENGTH\",\"value\":\"0\",\"displayName\":\"Compressive Yield Strength\",\"units\":\"Pa\",\"description\":\"Compressive Yield Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"YOUNGS_MODULUS\",\"value\":\"2310000000\",\"displayName\":\"Young's Modulus\",\"units\":\"Pa\",\"description\":\"Young's Modulus\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"TENSILE_YIELD_STRENGTH\",\"value\":\"44800000\",\"displayName\":\"Tensile Yield Strength\",\"units\":\"Pa\",\"description\":\"Tensile Yield Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"DENS\",\"value\":\"1052\",\"displayName\":\"Density\",\"units\":\"kg/m^3\",\"description\":\"Density\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"ULTIMATE_COMPRESSIVE_STRENGTH\",\"value\":\"0\",\"displayName\":\"Ultimate Compressive Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Compressive Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"ULTIMATE_TENSILE_STRENGTH\",\"value\":\"40400000\",\"displayName\":\"Ultimate Tensile Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Tensile Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"POISSONS_RATIO\",\"value\":\"0.364\",\"displayName\":\"Poisson's Ratio\",\"units\":\"\",\"description\":\"Poisson's Ratio\"}],\"displayName\":\"ABS\"}",
-        "57f3fb8efa3416c06701d60c": "{\"isGenerated\":true,\"color\":{\"red\":157,\"green\":207,\"blue\":237},\"opacity\":255}",
+        "57f3fb8efa3416c06701d615": "{\"id\":\"ABS\",\"libraryName\":\"Onshape Material Library\",\"properties\":[{\"category\":\"Physical\",\"name\":\"COMPRESSIVE_YIELD_STRENGTH\",\"value\":\"0\",\"type\":\"REAL\",\"displayName\":\"Compressive Yield Strength\",\"units\":\"Pa\",\"description\":\"Compressive Yield Strength\"},{\"category\":\"Physical\",\"name\":\"YOUNGS_MODULUS\",\"value\":\"2310000000\",\"type\":\"REAL\",\"displayName\":\"Young's Modulus\",\"units\":\"Pa\",\"description\":\"Young's Modulus\"},{\"category\":\"Physical\",\"name\":\"TENSILE_YIELD_STRENGTH\",\"value\":\"44800000\",\"type\":\"REAL\",\"displayName\":\"Tensile Yield Strength\",\"units\":\"Pa\",\"description\":\"Tensile Yield Strength\"},{\"category\":\"Physical\",\"name\":\"DENS\",\"value\":\"1052\",\"type\":\"REAL\",\"displayName\":\"Density\",\"units\":\"kg/m^3\",\"description\":\"Density\"},{\"category\":\"Physical\",\"name\":\"ULTIMATE_COMPRESSIVE_STRENGTH\",\"value\":\"0\",\"type\":\"REAL\",\"displayName\":\"Ultimate Compressive Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Compressive Strength\"},{\"category\":\"Physical\",\"name\":\"ULTIMATE_TENSILE_STRENGTH\",\"value\":\"40400000\",\"type\":\"REAL\",\"displayName\":\"Ultimate Tensile Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Tensile Strength\"},{\"category\":\"Physical\",\"name\":\"POISSONS_RATIO\",\"value\":\"0.364\",\"type\":\"REAL\",\"displayName\":\"Poisson's Ratio\",\"units\":\"\",\"description\":\"Poisson's Ratio\"}],\"displayName\":\"ABS\",\"libraryReference\":{\"versionId\":\"7e0317fdf97739c9457998f0\",\"documentId\":\"2718281828459eacfeeda11f\",\"elementId\":\"6bbab304a1f64e7d640a2d7d\",\"elementMicroversionId\":\"b722224aa714b6346c7e8278\"}}",
+        "57f3fb8efa3416c06701d60c": "{\"isGenerated\":true,\"opacity\":255,\"color\":{\"red\":157,\"green\":207,\"blue\":237}}",
         "57f3fb8efa3416c06701d611": "0",
         "57f3fb8efa3416c06701d626": "{\"computed\":0.7160963112184602,\"useOverride\":false}"
       },
@@ -62,9 +62,9 @@
     },
     {
       "requestInfo": {
+        "partId": "JHD",
         "documentId": "e91e36c63cca54bfbdc0405b",
         "elementId": "04e9373af621278a01c09fde",
-        "partId": "JHD",
         "wvmType": "w",
         "wvmId": "75d71b4a23595941e0bd4c86",
         "itemId": null,
@@ -73,8 +73,8 @@
       },
       "propertyIdToValue": {
         "57f3fb8efa3416c06701d60d": "Rack",
-        "57f3fb8efa3416c06701d615": "{\"id\":\"ABS\",\"libraryName\":\"Onshape Material Library\",\"libraryReference\":{\"elementId\":\"6bbab304a1f64e7d640a2d7d\",\"versionId\":\"7e0317fdf97739c9457998f0\",\"elementMicroversionId\":\"b722224aa714b6346c7e8278\",\"documentId\":\"2718281828459eacfeeda11f\"},\"properties\":[{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"COMPRESSIVE_YIELD_STRENGTH\",\"value\":\"0\",\"displayName\":\"Compressive Yield Strength\",\"units\":\"Pa\",\"description\":\"Compressive Yield Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"YOUNGS_MODULUS\",\"value\":\"2310000000\",\"displayName\":\"Young's Modulus\",\"units\":\"Pa\",\"description\":\"Young's Modulus\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"TENSILE_YIELD_STRENGTH\",\"value\":\"44800000\",\"displayName\":\"Tensile Yield Strength\",\"units\":\"Pa\",\"description\":\"Tensile Yield Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"DENS\",\"value\":\"1052\",\"displayName\":\"Density\",\"units\":\"kg/m^3\",\"description\":\"Density\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"ULTIMATE_COMPRESSIVE_STRENGTH\",\"value\":\"0\",\"displayName\":\"Ultimate Compressive Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Compressive Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"ULTIMATE_TENSILE_STRENGTH\",\"value\":\"40400000\",\"displayName\":\"Ultimate Tensile Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Tensile Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"POISSONS_RATIO\",\"value\":\"0.364\",\"displayName\":\"Poisson's Ratio\",\"units\":\"\",\"description\":\"Poisson's Ratio\"}],\"displayName\":\"ABS\"}",
-        "57f3fb8efa3416c06701d60c": "{\"isGenerated\":true,\"color\":{\"red\":157,\"green\":207,\"blue\":237},\"opacity\":255}",
+        "57f3fb8efa3416c06701d615": "{\"id\":\"ABS\",\"libraryName\":\"Onshape Material Library\",\"properties\":[{\"category\":\"Physical\",\"name\":\"COMPRESSIVE_YIELD_STRENGTH\",\"value\":\"0\",\"type\":\"REAL\",\"displayName\":\"Compressive Yield Strength\",\"units\":\"Pa\",\"description\":\"Compressive Yield Strength\"},{\"category\":\"Physical\",\"name\":\"YOUNGS_MODULUS\",\"value\":\"2310000000\",\"type\":\"REAL\",\"displayName\":\"Young's Modulus\",\"units\":\"Pa\",\"description\":\"Young's Modulus\"},{\"category\":\"Physical\",\"name\":\"TENSILE_YIELD_STRENGTH\",\"value\":\"44800000\",\"type\":\"REAL\",\"displayName\":\"Tensile Yield Strength\",\"units\":\"Pa\",\"description\":\"Tensile Yield Strength\"},{\"category\":\"Physical\",\"name\":\"DENS\",\"value\":\"1052\",\"type\":\"REAL\",\"displayName\":\"Density\",\"units\":\"kg/m^3\",\"description\":\"Density\"},{\"category\":\"Physical\",\"name\":\"ULTIMATE_COMPRESSIVE_STRENGTH\",\"value\":\"0\",\"type\":\"REAL\",\"displayName\":\"Ultimate Compressive Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Compressive Strength\"},{\"category\":\"Physical\",\"name\":\"ULTIMATE_TENSILE_STRENGTH\",\"value\":\"40400000\",\"type\":\"REAL\",\"displayName\":\"Ultimate Tensile Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Tensile Strength\"},{\"category\":\"Physical\",\"name\":\"POISSONS_RATIO\",\"value\":\"0.364\",\"type\":\"REAL\",\"displayName\":\"Poisson's Ratio\",\"units\":\"\",\"description\":\"Poisson's Ratio\"}],\"displayName\":\"ABS\",\"libraryReference\":{\"versionId\":\"7e0317fdf97739c9457998f0\",\"documentId\":\"2718281828459eacfeeda11f\",\"elementId\":\"6bbab304a1f64e7d640a2d7d\",\"elementMicroversionId\":\"b722224aa714b6346c7e8278\"}}",
+        "57f3fb8efa3416c06701d60c": "{\"isGenerated\":true,\"opacity\":255,\"color\":{\"red\":157,\"green\":207,\"blue\":237}}",
         "57f3fb8efa3416c06701d611": "0",
         "57f3fb8efa3416c06701d626": "{\"computed\":0.017239191328000013,\"useOverride\":false}"
       },
@@ -94,9 +94,9 @@
     },
     {
       "requestInfo": {
+        "partId": "JHD",
         "documentId": "e91e36c63cca54bfbdc0405b",
         "elementId": "751fd505884f0e10ec0376f3",
-        "partId": "JHD",
         "wvmType": "w",
         "wvmId": "75d71b4a23595941e0bd4c86",
         "itemId": null,
@@ -107,9 +107,9 @@
         "57f3fb8efa3416c06701d628": "{\"useOverride\":false,\"override\":[4.849589090565685E-6,0,6.215836475847608E-8,0,7.330444349231575E-6,0,6.215836475847608E-8,0,4.91951902648989E-6]}",
         "57f3fb8efa3416c06701d626": "0.09071847360000002",
         "57f3fb8efa3416c06701d60d": "Pinion",
-        "57f3fb8efa3416c06701d615": "{\"id\":\"ABS\",\"libraryName\":\"Onshape Material Library\",\"libraryReference\":{\"elementId\":\"6bbab304a1f64e7d640a2d7d\",\"versionId\":\"7e0317fdf97739c9457998f0\",\"elementMicroversionId\":\"b722224aa714b6346c7e8278\",\"documentId\":\"2718281828459eacfeeda11f\"},\"properties\":[{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"COMPRESSIVE_YIELD_STRENGTH\",\"value\":\"0\",\"displayName\":\"Compressive Yield Strength\",\"units\":\"Pa\",\"description\":\"Compressive Yield Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"YOUNGS_MODULUS\",\"value\":\"2310000000\",\"displayName\":\"Young's Modulus\",\"units\":\"Pa\",\"description\":\"Young's Modulus\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"TENSILE_YIELD_STRENGTH\",\"value\":\"44800000\",\"displayName\":\"Tensile Yield Strength\",\"units\":\"Pa\",\"description\":\"Tensile Yield Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"DENS\",\"value\":\"1052\",\"displayName\":\"Density\",\"units\":\"kg/m^3\",\"description\":\"Density\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"ULTIMATE_COMPRESSIVE_STRENGTH\",\"value\":\"0\",\"displayName\":\"Ultimate Compressive Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Compressive Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"ULTIMATE_TENSILE_STRENGTH\",\"value\":\"40400000\",\"displayName\":\"Ultimate Tensile Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Tensile Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"POISSONS_RATIO\",\"value\":\"0.364\",\"displayName\":\"Poisson's Ratio\",\"units\":\"\",\"description\":\"Poisson's Ratio\"}],\"displayName\":\"ABS\"}",
+        "57f3fb8efa3416c06701d615": "{\"id\":\"ABS\",\"libraryName\":\"Onshape Material Library\",\"properties\":[{\"category\":\"Physical\",\"name\":\"COMPRESSIVE_YIELD_STRENGTH\",\"value\":\"0\",\"type\":\"REAL\",\"displayName\":\"Compressive Yield Strength\",\"units\":\"Pa\",\"description\":\"Compressive Yield Strength\"},{\"category\":\"Physical\",\"name\":\"YOUNGS_MODULUS\",\"value\":\"2310000000\",\"type\":\"REAL\",\"displayName\":\"Young's Modulus\",\"units\":\"Pa\",\"description\":\"Young's Modulus\"},{\"category\":\"Physical\",\"name\":\"TENSILE_YIELD_STRENGTH\",\"value\":\"44800000\",\"type\":\"REAL\",\"displayName\":\"Tensile Yield Strength\",\"units\":\"Pa\",\"description\":\"Tensile Yield Strength\"},{\"category\":\"Physical\",\"name\":\"DENS\",\"value\":\"1052\",\"type\":\"REAL\",\"displayName\":\"Density\",\"units\":\"kg/m^3\",\"description\":\"Density\"},{\"category\":\"Physical\",\"name\":\"ULTIMATE_COMPRESSIVE_STRENGTH\",\"value\":\"0\",\"type\":\"REAL\",\"displayName\":\"Ultimate Compressive Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Compressive Strength\"},{\"category\":\"Physical\",\"name\":\"ULTIMATE_TENSILE_STRENGTH\",\"value\":\"40400000\",\"type\":\"REAL\",\"displayName\":\"Ultimate Tensile Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Tensile Strength\"},{\"category\":\"Physical\",\"name\":\"POISSONS_RATIO\",\"value\":\"0.364\",\"type\":\"REAL\",\"displayName\":\"Poisson's Ratio\",\"units\":\"\",\"description\":\"Poisson's Ratio\"}],\"displayName\":\"ABS\",\"libraryReference\":{\"versionId\":\"7e0317fdf97739c9457998f0\",\"documentId\":\"2718281828459eacfeeda11f\",\"elementId\":\"6bbab304a1f64e7d640a2d7d\",\"elementMicroversionId\":\"b722224aa714b6346c7e8278\"}}",
         "57f3fb8efa3416c06701d627": "{\"useOverride\":false,\"override\":[-9.275898875493391E-5,-6.568043558369108E-19,-1.58605697948374E-4]}",
-        "57f3fb8efa3416c06701d60c": "{\"isGenerated\":true,\"color\":{\"red\":157,\"green\":207,\"blue\":237},\"opacity\":255}",
+        "57f3fb8efa3416c06701d60c": "{\"isGenerated\":true,\"opacity\":255,\"color\":{\"red\":157,\"green\":207,\"blue\":237}}",
         "57f3fb8efa3416c06701d611": "0"
       },
       "propertyIdToSourceType": {
@@ -130,9 +130,9 @@
     },
     {
       "requestInfo": {
+        "partId": "JHD",
         "documentId": "e91e36c63cca54bfbdc0405b",
         "elementId": "f3af82fb0a99afbafc918c7b",
-        "partId": "JHD",
         "wvmType": "w",
         "wvmId": "75d71b4a23595941e0bd4c86",
         "itemId": null,
@@ -141,8 +141,8 @@
       },
       "propertyIdToValue": {
         "57f3fb8efa3416c06701d60d": "Small Pinion",
-        "57f3fb8efa3416c06701d615": "{\"id\":\"ABS\",\"libraryName\":\"Onshape Material Library\",\"libraryReference\":{\"elementId\":\"6bbab304a1f64e7d640a2d7d\",\"versionId\":\"7e0317fdf97739c9457998f0\",\"elementMicroversionId\":\"b722224aa714b6346c7e8278\",\"documentId\":\"2718281828459eacfeeda11f\"},\"properties\":[{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"COMPRESSIVE_YIELD_STRENGTH\",\"value\":\"0\",\"displayName\":\"Compressive Yield Strength\",\"units\":\"Pa\",\"description\":\"Compressive Yield Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"YOUNGS_MODULUS\",\"value\":\"2310000000\",\"displayName\":\"Young's Modulus\",\"units\":\"Pa\",\"description\":\"Young's Modulus\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"TENSILE_YIELD_STRENGTH\",\"value\":\"44800000\",\"displayName\":\"Tensile Yield Strength\",\"units\":\"Pa\",\"description\":\"Tensile Yield Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"DENS\",\"value\":\"1052\",\"displayName\":\"Density\",\"units\":\"kg/m^3\",\"description\":\"Density\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"ULTIMATE_COMPRESSIVE_STRENGTH\",\"value\":\"0\",\"displayName\":\"Ultimate Compressive Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Compressive Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"POISSONS_RATIO\",\"value\":\"0.364\",\"displayName\":\"Poisson's Ratio\",\"units\":\"\",\"description\":\"Poisson's Ratio\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"ULTIMATE_TENSILE_STRENGTH\",\"value\":\"40400000\",\"displayName\":\"Ultimate Tensile Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Tensile Strength\"}],\"displayName\":\"ABS\"}",
-        "57f3fb8efa3416c06701d60c": "{\"isGenerated\":true,\"color\":{\"red\":157,\"green\":207,\"blue\":237},\"opacity\":255}",
+        "57f3fb8efa3416c06701d615": "{\"id\":\"ABS\",\"libraryName\":\"Onshape Material Library\",\"properties\":[{\"category\":\"Physical\",\"name\":\"COMPRESSIVE_YIELD_STRENGTH\",\"value\":\"0\",\"type\":\"REAL\",\"displayName\":\"Compressive Yield Strength\",\"units\":\"Pa\",\"description\":\"Compressive Yield Strength\"},{\"category\":\"Physical\",\"name\":\"YOUNGS_MODULUS\",\"value\":\"2310000000\",\"type\":\"REAL\",\"displayName\":\"Young's Modulus\",\"units\":\"Pa\",\"description\":\"Young's Modulus\"},{\"category\":\"Physical\",\"name\":\"TENSILE_YIELD_STRENGTH\",\"value\":\"44800000\",\"type\":\"REAL\",\"displayName\":\"Tensile Yield Strength\",\"units\":\"Pa\",\"description\":\"Tensile Yield Strength\"},{\"category\":\"Physical\",\"name\":\"DENS\",\"value\":\"1052\",\"type\":\"REAL\",\"displayName\":\"Density\",\"units\":\"kg/m^3\",\"description\":\"Density\"},{\"category\":\"Physical\",\"name\":\"ULTIMATE_COMPRESSIVE_STRENGTH\",\"value\":\"0\",\"type\":\"REAL\",\"displayName\":\"Ultimate Compressive Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Compressive Strength\"},{\"category\":\"Physical\",\"name\":\"POISSONS_RATIO\",\"value\":\"0.364\",\"type\":\"REAL\",\"displayName\":\"Poisson's Ratio\",\"units\":\"\",\"description\":\"Poisson's Ratio\"},{\"category\":\"Physical\",\"name\":\"ULTIMATE_TENSILE_STRENGTH\",\"value\":\"40400000\",\"type\":\"REAL\",\"displayName\":\"Ultimate Tensile Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Tensile Strength\"}],\"displayName\":\"ABS\",\"libraryReference\":{\"versionId\":\"7e0317fdf97739c9457998f0\",\"documentId\":\"2718281828459eacfeeda11f\",\"elementId\":\"6bbab304a1f64e7d640a2d7d\",\"elementMicroversionId\":\"b722224aa714b6346c7e8278\"}}",
+        "57f3fb8efa3416c06701d60c": "{\"isGenerated\":true,\"opacity\":255,\"color\":{\"red\":157,\"green\":207,\"blue\":237}}",
         "57f3fb8efa3416c06701d611": "0",
         "57f3fb8efa3416c06701d626": "{\"computed\":0.001656113416180397,\"useOverride\":false}"
       },
@@ -162,9 +162,9 @@
     },
     {
       "requestInfo": {
+        "partId": "JHD",
         "documentId": "e91e36c63cca54bfbdc0405b",
         "elementId": "3177f86693ebc69db9aedd58",
-        "partId": "JHD",
         "wvmType": "w",
         "wvmId": "75d71b4a23595941e0bd4c86",
         "itemId": null,
@@ -173,8 +173,8 @@
       },
       "propertyIdToValue": {
         "57f3fb8efa3416c06701d60d": "Wheel",
-        "57f3fb8efa3416c06701d615": "{\"id\":\"ABS\",\"libraryName\":\"Onshape Material Library\",\"libraryReference\":{\"elementId\":\"6bbab304a1f64e7d640a2d7d\",\"versionId\":\"7e0317fdf97739c9457998f0\",\"elementMicroversionId\":\"b722224aa714b6346c7e8278\",\"documentId\":\"2718281828459eacfeeda11f\"},\"properties\":[{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"COMPRESSIVE_YIELD_STRENGTH\",\"value\":\"0\",\"displayName\":\"Compressive Yield Strength\",\"units\":\"Pa\",\"description\":\"Compressive Yield Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"YOUNGS_MODULUS\",\"value\":\"2310000000\",\"displayName\":\"Young's Modulus\",\"units\":\"Pa\",\"description\":\"Young's Modulus\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"TENSILE_YIELD_STRENGTH\",\"value\":\"44800000\",\"displayName\":\"Tensile Yield Strength\",\"units\":\"Pa\",\"description\":\"Tensile Yield Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"DENS\",\"value\":\"1052\",\"displayName\":\"Density\",\"units\":\"kg/m^3\",\"description\":\"Density\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"ULTIMATE_COMPRESSIVE_STRENGTH\",\"value\":\"0\",\"displayName\":\"Ultimate Compressive Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Compressive Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"POISSONS_RATIO\",\"value\":\"0.364\",\"displayName\":\"Poisson's Ratio\",\"units\":\"\",\"description\":\"Poisson's Ratio\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"ULTIMATE_TENSILE_STRENGTH\",\"value\":\"40400000\",\"displayName\":\"Ultimate Tensile Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Tensile Strength\"}],\"displayName\":\"ABS\"}",
-        "57f3fb8efa3416c06701d60c": "{\"isGenerated\":true,\"color\":{\"red\":157,\"green\":207,\"blue\":237},\"opacity\":255}",
+        "57f3fb8efa3416c06701d615": "{\"id\":\"ABS\",\"libraryName\":\"Onshape Material Library\",\"properties\":[{\"category\":\"Physical\",\"name\":\"COMPRESSIVE_YIELD_STRENGTH\",\"value\":\"0\",\"type\":\"REAL\",\"displayName\":\"Compressive Yield Strength\",\"units\":\"Pa\",\"description\":\"Compressive Yield Strength\"},{\"category\":\"Physical\",\"name\":\"YOUNGS_MODULUS\",\"value\":\"2310000000\",\"type\":\"REAL\",\"displayName\":\"Young's Modulus\",\"units\":\"Pa\",\"description\":\"Young's Modulus\"},{\"category\":\"Physical\",\"name\":\"TENSILE_YIELD_STRENGTH\",\"value\":\"44800000\",\"type\":\"REAL\",\"displayName\":\"Tensile Yield Strength\",\"units\":\"Pa\",\"description\":\"Tensile Yield Strength\"},{\"category\":\"Physical\",\"name\":\"DENS\",\"value\":\"1052\",\"type\":\"REAL\",\"displayName\":\"Density\",\"units\":\"kg/m^3\",\"description\":\"Density\"},{\"category\":\"Physical\",\"name\":\"ULTIMATE_COMPRESSIVE_STRENGTH\",\"value\":\"0\",\"type\":\"REAL\",\"displayName\":\"Ultimate Compressive Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Compressive Strength\"},{\"category\":\"Physical\",\"name\":\"POISSONS_RATIO\",\"value\":\"0.364\",\"type\":\"REAL\",\"displayName\":\"Poisson's Ratio\",\"units\":\"\",\"description\":\"Poisson's Ratio\"},{\"category\":\"Physical\",\"name\":\"ULTIMATE_TENSILE_STRENGTH\",\"value\":\"40400000\",\"type\":\"REAL\",\"displayName\":\"Ultimate Tensile Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Tensile Strength\"}],\"displayName\":\"ABS\",\"libraryReference\":{\"versionId\":\"7e0317fdf97739c9457998f0\",\"documentId\":\"2718281828459eacfeeda11f\",\"elementId\":\"6bbab304a1f64e7d640a2d7d\",\"elementMicroversionId\":\"b722224aa714b6346c7e8278\"}}",
+        "57f3fb8efa3416c06701d60c": "{\"isGenerated\":true,\"opacity\":255,\"color\":{\"red\":157,\"green\":207,\"blue\":237}}",
         "57f3fb8efa3416c06701d611": "0",
         "57f3fb8efa3416c06701d626": "{\"computed\":0.32831084327771876,\"useOverride\":false}"
       },
@@ -194,9 +194,9 @@
     },
     {
       "requestInfo": {
+        "partId": "JHD",
         "documentId": "e91e36c63cca54bfbdc0405b",
         "elementId": "3177f86693ebc69db9aedd58",
-        "partId": "JHD",
         "wvmType": "w",
         "wvmId": "75d71b4a23595941e0bd4c86",
         "itemId": null,
@@ -205,8 +205,8 @@
       },
       "propertyIdToValue": {
         "57f3fb8efa3416c06701d60d": "Wheel",
-        "57f3fb8efa3416c06701d615": "{\"id\":\"ABS\",\"libraryName\":\"Onshape Material Library\",\"libraryReference\":{\"elementId\":\"6bbab304a1f64e7d640a2d7d\",\"versionId\":\"7e0317fdf97739c9457998f0\",\"elementMicroversionId\":\"b722224aa714b6346c7e8278\",\"documentId\":\"2718281828459eacfeeda11f\"},\"properties\":[{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"COMPRESSIVE_YIELD_STRENGTH\",\"value\":\"0\",\"displayName\":\"Compressive Yield Strength\",\"units\":\"Pa\",\"description\":\"Compressive Yield Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"YOUNGS_MODULUS\",\"value\":\"2310000000\",\"displayName\":\"Young's Modulus\",\"units\":\"Pa\",\"description\":\"Young's Modulus\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"TENSILE_YIELD_STRENGTH\",\"value\":\"44800000\",\"displayName\":\"Tensile Yield Strength\",\"units\":\"Pa\",\"description\":\"Tensile Yield Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"DENS\",\"value\":\"1052\",\"displayName\":\"Density\",\"units\":\"kg/m^3\",\"description\":\"Density\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"ULTIMATE_COMPRESSIVE_STRENGTH\",\"value\":\"0\",\"displayName\":\"Ultimate Compressive Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Compressive Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"POISSONS_RATIO\",\"value\":\"0.364\",\"displayName\":\"Poisson's Ratio\",\"units\":\"\",\"description\":\"Poisson's Ratio\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"ULTIMATE_TENSILE_STRENGTH\",\"value\":\"40400000\",\"displayName\":\"Ultimate Tensile Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Tensile Strength\"}],\"displayName\":\"ABS\"}",
-        "57f3fb8efa3416c06701d60c": "{\"isGenerated\":true,\"color\":{\"red\":157,\"green\":207,\"blue\":237},\"opacity\":255}",
+        "57f3fb8efa3416c06701d615": "{\"id\":\"ABS\",\"libraryName\":\"Onshape Material Library\",\"properties\":[{\"category\":\"Physical\",\"name\":\"COMPRESSIVE_YIELD_STRENGTH\",\"value\":\"0\",\"type\":\"REAL\",\"displayName\":\"Compressive Yield Strength\",\"units\":\"Pa\",\"description\":\"Compressive Yield Strength\"},{\"category\":\"Physical\",\"name\":\"YOUNGS_MODULUS\",\"value\":\"2310000000\",\"type\":\"REAL\",\"displayName\":\"Young's Modulus\",\"units\":\"Pa\",\"description\":\"Young's Modulus\"},{\"category\":\"Physical\",\"name\":\"TENSILE_YIELD_STRENGTH\",\"value\":\"44800000\",\"type\":\"REAL\",\"displayName\":\"Tensile Yield Strength\",\"units\":\"Pa\",\"description\":\"Tensile Yield Strength\"},{\"category\":\"Physical\",\"name\":\"DENS\",\"value\":\"1052\",\"type\":\"REAL\",\"displayName\":\"Density\",\"units\":\"kg/m^3\",\"description\":\"Density\"},{\"category\":\"Physical\",\"name\":\"ULTIMATE_COMPRESSIVE_STRENGTH\",\"value\":\"0\",\"type\":\"REAL\",\"displayName\":\"Ultimate Compressive Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Compressive Strength\"},{\"category\":\"Physical\",\"name\":\"POISSONS_RATIO\",\"value\":\"0.364\",\"type\":\"REAL\",\"displayName\":\"Poisson's Ratio\",\"units\":\"\",\"description\":\"Poisson's Ratio\"},{\"category\":\"Physical\",\"name\":\"ULTIMATE_TENSILE_STRENGTH\",\"value\":\"40400000\",\"type\":\"REAL\",\"displayName\":\"Ultimate Tensile Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Tensile Strength\"}],\"displayName\":\"ABS\",\"libraryReference\":{\"versionId\":\"7e0317fdf97739c9457998f0\",\"documentId\":\"2718281828459eacfeeda11f\",\"elementId\":\"6bbab304a1f64e7d640a2d7d\",\"elementMicroversionId\":\"b722224aa714b6346c7e8278\"}}",
+        "57f3fb8efa3416c06701d60c": "{\"isGenerated\":true,\"opacity\":255,\"color\":{\"red\":157,\"green\":207,\"blue\":237}}",
         "57f3fb8efa3416c06701d611": "0",
         "57f3fb8efa3416c06701d626": "{\"computed\":0.3283108432777188,\"useOverride\":false}"
       },
@@ -226,9 +226,9 @@
     },
     {
       "requestInfo": {
+        "partId": "JHD",
         "documentId": "e91e36c63cca54bfbdc0405b",
         "elementId": "9dfac1a50de4d157865692b7",
-        "partId": "JHD",
         "wvmType": "w",
         "wvmId": "75d71b4a23595941e0bd4c86",
         "itemId": null,
@@ -238,7 +238,7 @@
       "propertyIdToValue": {
         "57f3fb8efa3416c06701d60d": "Stud",
         "57f3fb8efa3416c06701d611": "0",
-        "57f3fb8efa3416c06701d60c": "{\"isGenerated\":true,\"color\":{\"red\":157,\"green\":207,\"blue\":237},\"opacity\":255}",
+        "57f3fb8efa3416c06701d60c": "{\"isGenerated\":true,\"opacity\":255,\"color\":{\"red\":157,\"green\":207,\"blue\":237}}",
         "57f3fb8efa3416c06701d626": ""
       },
       "propertyIdToSourceType": {
@@ -258,9 +258,9 @@
     },
     {
       "requestInfo": {
+        "partId": "JKD",
         "documentId": "642e071aced29f66b5c03e97",
         "elementId": "24791aa70a2084328c001160",
-        "partId": "JKD",
         "wvmType": "v",
         "wvmId": "eece5174431a2bcb4e7ab1b0",
         "itemId": null,
@@ -290,11 +290,11 @@
     },
     {
       "requestInfo": {
+        "partId": "JHD",
         "documentId": "642e071aced29f66b5c03e97",
         "elementId": "60bd3f1b85c8e35cc203f0be",
-        "partId": "JHD",
         "wvmType": "v",
-        "wvmId": "eece5174431a2bcb4e7ab1b0",
+        "wvmId": "1d26bec1e8e23ab57dc8f321",
         "itemId": null,
         "apiConfig": "TestCheckbox=true",
         "linkedDocumentId": ""
@@ -302,13 +302,13 @@
       "propertyIdToValue": {
         "57f3fb8efa3416c06701d60d": "TestComponent",
         "57f3fb8efa3416c06701d626": "",
-        "57f3fb8efa3416c06701d60c": "{\"color\":{\"red\":152,\"green\":45,\"blue\":13},\"isGenerated\":false,\"opacity\":255}",
+        "57f3fb8efa3416c06701d60c": "{\"color\":{\"red\":255,\"green\":193,\"blue\":14},\"isGenerated\":false,\"opacity\":255}",
         "57f3fb8efa3416c06701d611": "0"
       },
       "propertyIdToSourceType": {
         "57f3fb8efa3416c06701d60d": "UNCONFIGURED",
         "57f3fb8efa3416c06701d626": "COMPUTED",
-        "57f3fb8efa3416c06701d60c": "UNCONFIGURED"
+        "57f3fb8efa3416c06701d60c": "CONFIGURED"
       },
       "propertyIdToError": {
         "57f3fb8efa3416c06701d626": "No material assigned."
@@ -323,9 +323,9 @@
     },
     {
       "requestInfo": {
+        "partId": "JHD",
         "documentId": "e91e36c63cca54bfbdc0405b",
         "elementId": "35cfe484527bdeda83496410",
-        "partId": "JHD",
         "wvmType": "w",
         "wvmId": "75d71b4a23595941e0bd4c86",
         "itemId": null,
@@ -334,8 +334,8 @@
       },
       "propertyIdToValue": {
         "57f3fb8efa3416c06701d60d": "rack",
-        "57f3fb8efa3416c06701d615": "{\"id\":\"ABS\",\"libraryName\":\"Onshape Material Library\",\"libraryReference\":{\"elementId\":\"6bbab304a1f64e7d640a2d7d\",\"versionId\":\"7e0317fdf97739c9457998f0\",\"elementMicroversionId\":\"b722224aa714b6346c7e8278\",\"documentId\":\"2718281828459eacfeeda11f\"},\"properties\":[{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"COMPRESSIVE_YIELD_STRENGTH\",\"value\":\"0\",\"displayName\":\"Compressive Yield Strength\",\"units\":\"Pa\",\"description\":\"Compressive Yield Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"YOUNGS_MODULUS\",\"value\":\"2310000000\",\"displayName\":\"Young's Modulus\",\"units\":\"Pa\",\"description\":\"Young's Modulus\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"TENSILE_YIELD_STRENGTH\",\"value\":\"44800000\",\"displayName\":\"Tensile Yield Strength\",\"units\":\"Pa\",\"description\":\"Tensile Yield Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"DENS\",\"value\":\"1052\",\"displayName\":\"Density\",\"units\":\"kg/m^3\",\"description\":\"Density\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"ULTIMATE_COMPRESSIVE_STRENGTH\",\"value\":\"0\",\"displayName\":\"Ultimate Compressive Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Compressive Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"POISSONS_RATIO\",\"value\":\"0.364\",\"displayName\":\"Poisson's Ratio\",\"units\":\"\",\"description\":\"Poisson's Ratio\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"ULTIMATE_TENSILE_STRENGTH\",\"value\":\"40400000\",\"displayName\":\"Ultimate Tensile Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Tensile Strength\"}],\"displayName\":\"ABS\"}",
-        "57f3fb8efa3416c06701d60c": "{\"isGenerated\":true,\"color\":{\"red\":157,\"green\":207,\"blue\":237},\"opacity\":255}",
+        "57f3fb8efa3416c06701d615": "{\"id\":\"ABS\",\"libraryName\":\"Onshape Material Library\",\"properties\":[{\"category\":\"Physical\",\"name\":\"COMPRESSIVE_YIELD_STRENGTH\",\"value\":\"0\",\"type\":\"REAL\",\"displayName\":\"Compressive Yield Strength\",\"units\":\"Pa\",\"description\":\"Compressive Yield Strength\"},{\"category\":\"Physical\",\"name\":\"YOUNGS_MODULUS\",\"value\":\"2310000000\",\"type\":\"REAL\",\"displayName\":\"Young's Modulus\",\"units\":\"Pa\",\"description\":\"Young's Modulus\"},{\"category\":\"Physical\",\"name\":\"TENSILE_YIELD_STRENGTH\",\"value\":\"44800000\",\"type\":\"REAL\",\"displayName\":\"Tensile Yield Strength\",\"units\":\"Pa\",\"description\":\"Tensile Yield Strength\"},{\"category\":\"Physical\",\"name\":\"DENS\",\"value\":\"1052\",\"type\":\"REAL\",\"displayName\":\"Density\",\"units\":\"kg/m^3\",\"description\":\"Density\"},{\"category\":\"Physical\",\"name\":\"ULTIMATE_COMPRESSIVE_STRENGTH\",\"value\":\"0\",\"type\":\"REAL\",\"displayName\":\"Ultimate Compressive Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Compressive Strength\"},{\"category\":\"Physical\",\"name\":\"POISSONS_RATIO\",\"value\":\"0.364\",\"type\":\"REAL\",\"displayName\":\"Poisson's Ratio\",\"units\":\"\",\"description\":\"Poisson's Ratio\"},{\"category\":\"Physical\",\"name\":\"ULTIMATE_TENSILE_STRENGTH\",\"value\":\"40400000\",\"type\":\"REAL\",\"displayName\":\"Ultimate Tensile Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Tensile Strength\"}],\"displayName\":\"ABS\",\"libraryReference\":{\"versionId\":\"7e0317fdf97739c9457998f0\",\"documentId\":\"2718281828459eacfeeda11f\",\"elementId\":\"6bbab304a1f64e7d640a2d7d\",\"elementMicroversionId\":\"b722224aa714b6346c7e8278\"}}",
+        "57f3fb8efa3416c06701d60c": "{\"isGenerated\":true,\"opacity\":255,\"color\":{\"red\":157,\"green\":207,\"blue\":237}}",
         "57f3fb8efa3416c06701d611": "0",
         "57f3fb8efa3416c06701d626": "{\"computed\":0.01582393163101121,\"useOverride\":false}"
       },
@@ -355,9 +355,9 @@
     },
     {
       "requestInfo": {
+        "partId": "",
         "documentId": "e91e36c63cca54bfbdc0405b",
         "elementId": "52fa8fb2186baf1b2e20d32e",
-        "partId": "",
         "wvmType": "w",
         "wvmId": "75d71b4a23595941e0bd4c86",
         "itemId": null,
@@ -381,9 +381,9 @@
       "children": [
         {
           "requestInfo": {
+            "partId": "JHD",
             "documentId": "e91e36c63cca54bfbdc0405b",
             "elementId": "35cfe484527bdeda83496410",
-            "partId": "JHD",
             "wvmType": "w",
             "wvmId": "75d71b4a23595941e0bd4c86",
             "itemId": null,
@@ -392,8 +392,8 @@
           },
           "propertyIdToValue": {
             "57f3fb8efa3416c06701d60d": "rack",
-            "57f3fb8efa3416c06701d615": "{\"id\":\"ABS\",\"libraryName\":\"Onshape Material Library\",\"libraryReference\":{\"elementId\":\"6bbab304a1f64e7d640a2d7d\",\"versionId\":\"7e0317fdf97739c9457998f0\",\"elementMicroversionId\":\"b722224aa714b6346c7e8278\",\"documentId\":\"2718281828459eacfeeda11f\"},\"properties\":[{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"COMPRESSIVE_YIELD_STRENGTH\",\"value\":\"0\",\"displayName\":\"Compressive Yield Strength\",\"units\":\"Pa\",\"description\":\"Compressive Yield Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"YOUNGS_MODULUS\",\"value\":\"2310000000\",\"displayName\":\"Young's Modulus\",\"units\":\"Pa\",\"description\":\"Young's Modulus\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"TENSILE_YIELD_STRENGTH\",\"value\":\"44800000\",\"displayName\":\"Tensile Yield Strength\",\"units\":\"Pa\",\"description\":\"Tensile Yield Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"DENS\",\"value\":\"1052\",\"displayName\":\"Density\",\"units\":\"kg/m^3\",\"description\":\"Density\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"ULTIMATE_COMPRESSIVE_STRENGTH\",\"value\":\"0\",\"displayName\":\"Ultimate Compressive Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Compressive Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"POISSONS_RATIO\",\"value\":\"0.364\",\"displayName\":\"Poisson's Ratio\",\"units\":\"\",\"description\":\"Poisson's Ratio\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"ULTIMATE_TENSILE_STRENGTH\",\"value\":\"40400000\",\"displayName\":\"Ultimate Tensile Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Tensile Strength\"}],\"displayName\":\"ABS\"}",
-            "57f3fb8efa3416c06701d60c": "{\"isGenerated\":true,\"color\":{\"red\":157,\"green\":207,\"blue\":237},\"opacity\":255}",
+            "57f3fb8efa3416c06701d615": "{\"id\":\"ABS\",\"libraryName\":\"Onshape Material Library\",\"properties\":[{\"category\":\"Physical\",\"name\":\"COMPRESSIVE_YIELD_STRENGTH\",\"value\":\"0\",\"type\":\"REAL\",\"displayName\":\"Compressive Yield Strength\",\"units\":\"Pa\",\"description\":\"Compressive Yield Strength\"},{\"category\":\"Physical\",\"name\":\"YOUNGS_MODULUS\",\"value\":\"2310000000\",\"type\":\"REAL\",\"displayName\":\"Young's Modulus\",\"units\":\"Pa\",\"description\":\"Young's Modulus\"},{\"category\":\"Physical\",\"name\":\"TENSILE_YIELD_STRENGTH\",\"value\":\"44800000\",\"type\":\"REAL\",\"displayName\":\"Tensile Yield Strength\",\"units\":\"Pa\",\"description\":\"Tensile Yield Strength\"},{\"category\":\"Physical\",\"name\":\"DENS\",\"value\":\"1052\",\"type\":\"REAL\",\"displayName\":\"Density\",\"units\":\"kg/m^3\",\"description\":\"Density\"},{\"category\":\"Physical\",\"name\":\"ULTIMATE_COMPRESSIVE_STRENGTH\",\"value\":\"0\",\"type\":\"REAL\",\"displayName\":\"Ultimate Compressive Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Compressive Strength\"},{\"category\":\"Physical\",\"name\":\"POISSONS_RATIO\",\"value\":\"0.364\",\"type\":\"REAL\",\"displayName\":\"Poisson's Ratio\",\"units\":\"\",\"description\":\"Poisson's Ratio\"},{\"category\":\"Physical\",\"name\":\"ULTIMATE_TENSILE_STRENGTH\",\"value\":\"40400000\",\"type\":\"REAL\",\"displayName\":\"Ultimate Tensile Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Tensile Strength\"}],\"displayName\":\"ABS\",\"libraryReference\":{\"versionId\":\"7e0317fdf97739c9457998f0\",\"documentId\":\"2718281828459eacfeeda11f\",\"elementId\":\"6bbab304a1f64e7d640a2d7d\",\"elementMicroversionId\":\"b722224aa714b6346c7e8278\"}}",
+            "57f3fb8efa3416c06701d60c": "{\"isGenerated\":true,\"opacity\":255,\"color\":{\"red\":157,\"green\":207,\"blue\":237}}",
             "57f3fb8efa3416c06701d611": "0",
             "57f3fb8efa3416c06701d626": "{\"computed\":0.01582393163101121,\"useOverride\":false}"
           },
@@ -413,9 +413,9 @@
         },
         {
           "requestInfo": {
+            "partId": "JHD",
             "documentId": "e91e36c63cca54bfbdc0405b",
             "elementId": "04e9373af621278a01c09fde",
-            "partId": "JHD",
             "wvmType": "w",
             "wvmId": "75d71b4a23595941e0bd4c86",
             "itemId": null,
@@ -424,8 +424,8 @@
           },
           "propertyIdToValue": {
             "57f3fb8efa3416c06701d60d": "Rack",
-            "57f3fb8efa3416c06701d615": "{\"id\":\"ABS\",\"libraryName\":\"Onshape Material Library\",\"libraryReference\":{\"elementId\":\"6bbab304a1f64e7d640a2d7d\",\"versionId\":\"7e0317fdf97739c9457998f0\",\"elementMicroversionId\":\"b722224aa714b6346c7e8278\",\"documentId\":\"2718281828459eacfeeda11f\"},\"properties\":[{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"COMPRESSIVE_YIELD_STRENGTH\",\"value\":\"0\",\"displayName\":\"Compressive Yield Strength\",\"units\":\"Pa\",\"description\":\"Compressive Yield Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"YOUNGS_MODULUS\",\"value\":\"2310000000\",\"displayName\":\"Young's Modulus\",\"units\":\"Pa\",\"description\":\"Young's Modulus\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"TENSILE_YIELD_STRENGTH\",\"value\":\"44800000\",\"displayName\":\"Tensile Yield Strength\",\"units\":\"Pa\",\"description\":\"Tensile Yield Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"DENS\",\"value\":\"1052\",\"displayName\":\"Density\",\"units\":\"kg/m^3\",\"description\":\"Density\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"ULTIMATE_COMPRESSIVE_STRENGTH\",\"value\":\"0\",\"displayName\":\"Ultimate Compressive Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Compressive Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"ULTIMATE_TENSILE_STRENGTH\",\"value\":\"40400000\",\"displayName\":\"Ultimate Tensile Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Tensile Strength\"},{\"type\":\"REAL\",\"category\":\"Physical\",\"name\":\"POISSONS_RATIO\",\"value\":\"0.364\",\"displayName\":\"Poisson's Ratio\",\"units\":\"\",\"description\":\"Poisson's Ratio\"}],\"displayName\":\"ABS\"}",
-            "57f3fb8efa3416c06701d60c": "{\"isGenerated\":true,\"color\":{\"red\":157,\"green\":207,\"blue\":237},\"opacity\":255}",
+            "57f3fb8efa3416c06701d615": "{\"id\":\"ABS\",\"libraryName\":\"Onshape Material Library\",\"properties\":[{\"category\":\"Physical\",\"name\":\"COMPRESSIVE_YIELD_STRENGTH\",\"value\":\"0\",\"type\":\"REAL\",\"displayName\":\"Compressive Yield Strength\",\"units\":\"Pa\",\"description\":\"Compressive Yield Strength\"},{\"category\":\"Physical\",\"name\":\"YOUNGS_MODULUS\",\"value\":\"2310000000\",\"type\":\"REAL\",\"displayName\":\"Young's Modulus\",\"units\":\"Pa\",\"description\":\"Young's Modulus\"},{\"category\":\"Physical\",\"name\":\"TENSILE_YIELD_STRENGTH\",\"value\":\"44800000\",\"type\":\"REAL\",\"displayName\":\"Tensile Yield Strength\",\"units\":\"Pa\",\"description\":\"Tensile Yield Strength\"},{\"category\":\"Physical\",\"name\":\"DENS\",\"value\":\"1052\",\"type\":\"REAL\",\"displayName\":\"Density\",\"units\":\"kg/m^3\",\"description\":\"Density\"},{\"category\":\"Physical\",\"name\":\"ULTIMATE_COMPRESSIVE_STRENGTH\",\"value\":\"0\",\"type\":\"REAL\",\"displayName\":\"Ultimate Compressive Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Compressive Strength\"},{\"category\":\"Physical\",\"name\":\"ULTIMATE_TENSILE_STRENGTH\",\"value\":\"40400000\",\"type\":\"REAL\",\"displayName\":\"Ultimate Tensile Strength\",\"units\":\"Pa\",\"description\":\"Ultimate Tensile Strength\"},{\"category\":\"Physical\",\"name\":\"POISSONS_RATIO\",\"value\":\"0.364\",\"type\":\"REAL\",\"displayName\":\"Poisson's Ratio\",\"units\":\"\",\"description\":\"Poisson's Ratio\"}],\"displayName\":\"ABS\",\"libraryReference\":{\"versionId\":\"7e0317fdf97739c9457998f0\",\"documentId\":\"2718281828459eacfeeda11f\",\"elementId\":\"6bbab304a1f64e7d640a2d7d\",\"elementMicroversionId\":\"b722224aa714b6346c7e8278\"}}",
+            "57f3fb8efa3416c06701d60c": "{\"isGenerated\":true,\"opacity\":255,\"color\":{\"red\":157,\"green\":207,\"blue\":237}}",
             "57f3fb8efa3416c06701d611": "0",
             "57f3fb8efa3416c06701d626": "{\"computed\":0.017239191328000013,\"useOverride\":false}"
           },
@@ -447,11 +447,11 @@
     },
     {
       "requestInfo": {
+        "partId": "",
         "documentId": "642e071aced29f66b5c03e97",
         "elementId": "6c095d0328c7e1445e4102da",
-        "partId": "",
         "wvmType": "v",
-        "wvmId": "1c8de72f818b321eb2785592",
+        "wvmId": "1d26bec1e8e23ab57dc8f321",
         "itemId": null,
         "apiConfig": "default",
         "linkedDocumentId": ""

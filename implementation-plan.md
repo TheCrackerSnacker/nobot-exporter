@@ -5,8 +5,8 @@
 - Add `export/export_config.json` containing the `export_hidden` boolean.
 - Add a typed `ExportConfig` loader. `export_hidden` must be explicitly present; a missing key is an error.
 - Wire the config into the CLI and exporter entry points so hidden filtering is controlled in one place.
-- Update CLI defaults off the deleted `export/Robot(24).zip` path.
-- Keep offline operation as the default. Live Onshape acquisition remains explicit opt-in.
+- Update CLI defaults to the current `export/Robot.zip` fixture.
+- Keep export local-file and offline. Onshape acquisition remains an explicit command that fetches directly from the API.
 
 ## 2. Occurrence graph and hidden filtering
 
@@ -38,11 +38,13 @@
 ## 4. Mass handling
 
 - Use source-provided computed mass when available.
-- If a part identity has no usable mass:
-  - Assign the low fallback mass of 0.1 g (`0.0001` kg).
-  - Emit a warning identifying the part name and identity.
+- Use metadata-provided center of mass and inertia when they are finite and physically valid (symmetric positive-definite tensor).
+- If a part identity has no usable source mass, do not assign a placeholder:
+  - Export the geometry with zero mass contribution.
+  - Omit a free joint from a massless root subtree and omit movable joints on massless children, retaining rigid attachment instead.
+  - Emit a warning identifying the part name and identity and list the asset in the report/IR as missing mass.
 - Surface warnings in CLI output and any generated warning/report data.
-- Do not invent mass from geometry, volume, or another configuration.
+- Do not invent mass from geometry, volume, or another configuration. When source mass exists without source inertia, report the missing inertia and rely on MuJoCo's documented uniform-mesh-density approximation from that source mass.
 
 ## 5. Mate resolution and MJCF generation
 
@@ -56,7 +58,7 @@
   - `Rack and pinion 1` (`RACK_AND_PINION`)
   - `Gear ratio` (`GEAR`)
   - `Linear 1` (`LINEAR`)
-- Validate that `Revolute 1` resolves correctly once missing-mass handling produces valid bodies.
+- Validate that a movable mate whose child lacks source mass is omitted with a warning, and that masked geometry compiles without fabricated mass.
 
 ## 6. Validation and tests
 
@@ -67,7 +69,7 @@ Extend the tests to cover:
 - Configuration fallback for color/material.
 - Version isolation so metadata is not reused across versions.
 - Standard-content color fallback to `#898989`.
-- Missing-mass fallback to `0.0001` kg and warning generation.
+- Missing-mass reporting without placeholder mass, including omitted root free joints, omitted movable joints, and massless geometry.
 - Nested occurrence hidden propagation.
 - Hidden occurrence and mate removal under `export_hidden=false`.
 - Nested mate-path resolution, including `Fastened 6`.
@@ -75,16 +77,17 @@ Extend the tests to cover:
 - Fixture-level output counts for both `export_hidden` modes.
 - Consistency between STL files, the exported ZIP, manifest, and assembly references.
 
-Note: the current environment has no `uv`, no project virtual environment, and system Python lacks `numpy`/`mujoco`. Tests should be run in a prepared environment or the setup requirement should be documented.
+Run tests with `uv run pytest`; MuJoCo compilation tests run when the `simulation` extra is installed.
 
 ## 7. Documentation and fixture refresh
 
-- Update `README.md` for current counts, CLI usage, and the new config file.
+- Update `README.md` for current counts, CLI usage, direct acquisition/offline export, and the new config file.
 - Document:
   - `export/export_config.json` and `export_hidden`
   - metadata fallback rules
   - standard-content color handling
-  - 0.1 g fallback mass and warnings
+  - source-based mass/inertia handling and missing-property warnings
+  - deterministic IR serialization and expected IR fixture
   - unsupported mate relations and warnings
-- Check whether `export/metadata.json` needs a fresh fixture export to include the current linked `1d26bec1…` version. Do not make live API calls unless explicitly approved.
-- Review dirty working-tree artifacts (`export/Robot.zip`, extracted `export/Robot/`, deleted `export/Robot(24).zip`, updated JSON fixtures) and decide which generated files should be committed or ignored.
+- Refresh `export/metadata.json` from live acquisition for the target URL in `target.txt`, including the current linked version.
+- Keep `acquisition.json` and acquired response files secret-free. Generated `build/` output and extracted `export/Robot/` remain untracked; `export/Robot.zip` stays the geometry fixture.

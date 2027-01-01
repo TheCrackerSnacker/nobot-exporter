@@ -126,20 +126,13 @@ The implementation should distinguish between:
 
 Unsupported or ambiguous relationships should generate explicit warnings.
 
-## 6. Caching and reproducibility
+## 6. Acquisition and reproducibility
 
-The exporter should support both response caching and offline replay.
+Acquisition should fetch the two required responses directly from Onshape and write them as local files.
 
-Cache API responses using keys that incorporate:
-- Document and version identity
-- Endpoint
-- Relevant query parameters
-- Configuration
-- Other request fields that affect the response
+Authentication secrets must never be written to acquired files or `acquisition.json`.
 
-Authentication secrets must never be stored in cache records.
-
-An offline fixture should contain:
+A checked-in fixture should contain:
 - A manifest
 - Raw assembly response
 - Raw metadata response
@@ -149,9 +142,7 @@ An offline fixture should contain:
 - Expected MJCF output
 - Relevant hashes and version information
 
-Offline mode must prohibit network requests.
-
-The same inputs and configuration should produce deterministic output, including stable asset names, mesh processing, and MJCF serialization.
+Export mode must work from local inputs only and prohibit network requests. The same inputs and configuration should produce deterministic output, including stable asset names, mesh processing, and MJCF serialization.
 
 ## 7. Validation
 
@@ -181,8 +172,6 @@ Simulation success alone does not establish CAD accuracy. Structural comparisons
 onshape_mujoco/
     api/
         client.py
-        cache.py
-        replay.py
         endpoints.py
 
     acquisition/
@@ -229,7 +218,7 @@ tests/
 2. Deduplicate geometry at the asset level.
 3. Separate acquisition, intermediate representation, and conversion.
 4. Preserve full visual geometry independently of collision geometry.
-5. Make all processing deterministic and cacheable.
-6. Support complete offline reproduction.
+5. Make all processing deterministic and reproducible.
+6. Support complete offline export from local inputs.
 7. Report unsupported or missing information explicitly.
 8. Optimize for large assemblies rather than small demonstration models.

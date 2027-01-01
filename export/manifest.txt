@@ -7,3 +7,7 @@ It contains many of the things that we will want to support: gear relations, rac
 The assembly.json was exported from "/assemblies/d/d906dc673fe307f1dceaff19/w/75d71b4a23595941e0bd4c86/e/d906dc673fe307f1dceaff19/", with "includeMateFeatures" set to true. Suppressed instances should also not be exported.
 
 metadata.json was exported from "metadata/.../assembly-debug". This model has no top level configuration options, and so configuration was not set for this export.
+
+acquisition.json records the target URL, API request paths and parameters, response hashes, and the Robot.zip geometry hash for this checked-in fixture. Acquisition fetches fresh responses directly from Onshape; export runs offline from these local files.
+
+Robot.ir.json is the checked-in expected intermediate representation for the default export_hidden=false configuration. It records identity-keyed assets, geometry SHA-256 hashes, transforms, mates, and physical-property sources.
